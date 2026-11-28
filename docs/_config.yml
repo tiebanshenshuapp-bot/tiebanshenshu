@@ -38,3 +38,15 @@ defaults:
       type: "pages"
     values:
       layout: default
+
+  # 搜索引擎验证文件不应出现在 sitemap 里（它们不是给人读的页面）。
+  # 注意：这里只设 sitemap: false，**不设 layout** ——
+  # 若给静态 .html 设了 layout，文件内容会被包装成完整 HTML，验证会失败。
+  - scope:
+      path: "google3addbf4ab4ae7f7b.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "1458079c7b17fd5f115323379ab8112b.txt"
+    values:
+      sitemap: false
