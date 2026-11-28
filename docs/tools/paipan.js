@@ -135,6 +135,7 @@
     if (earlyZi === undefined) { earlyZi = true; }
     if (lateZiNextDay === undefined) { lateZiNextDay = true; }
 
+    var y0 = y, mo0 = mo, d0 = d, h0 = h;
     var hour = h, minute = mi, corr = 0;
 
     if (lon !== null && lon !== undefined) {
@@ -188,8 +189,10 @@
 
     return {
       solarCorrectionMinutes: Math.round(corr * 10) / 10,
+      inputDate: y0 + "-" + ("0" + mo0).slice(-2) + "-" + ("0" + d0).slice(-2),
       adjustedTime: ("0" + hour).slice(-2) + ":" + ("0" + minute).slice(-2),
       adjustedDate: y + "-" + ("0" + mo).slice(-2) + "-" + ("0" + d).slice(-2),
+      dateShifted: (y !== y0 || mo !== mo0 || d !== d0),
       pillars: { year: yearGz, month: monthGz, day: day, hour: hourGz },
       dayMaster: day.charAt(0),
       dayMasterWuxing: TG_WUXING[day.charAt(0)],
@@ -249,6 +252,14 @@
       html += '<p class="pp-meta"><strong>真太阳时校正</strong>：' +
               (r.solarCorrectionMinutes > 0 ? "+" : "") + r.solarCorrectionMinutes +
               ' 分钟 → ' + esc(r.adjustedTime) + '</p>';
+
+      /* 校正后跨日必须明确提示，否则用户会以为算错 */
+      if (r.dateShifted) {
+        html += '<p class="pp-shift">⚠️ <strong>校正后日期变为 ' + esc(r.adjustedDate) +
+                '</strong>（原输入 ' + esc(r.inputDate) + '）。' +
+                '因为你填的时刻接近子时边界，真太阳时校正把它推到了相邻的一天，' +
+                '<strong>日柱与时柱会因此改变</strong>。</p>';
+      }
     }
 
     html += '<details class="pp-detail"><summary>查看藏干与十神明细</summary>';
@@ -266,7 +277,12 @@
     html += '<p><a class="pp-btn" href="https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=paipan_cta" target="_blank" rel="noopener">去官网看完整命书 →</a></p>';
     html += "</div>";
 
-    html += '<p class="pp-note">本排盘只做公开历法换算，不含起数、考刻定分或任何条文内容，' +
+    html += '<p class="pp-note"><strong>为什么可能和别的软件不一样？</strong>' +
+            '三处常见差异：① 本工具默认做真太阳时校正（按出生地经度），' +
+            '很多软件不做 —— 若想对照，请取消勾选「启用真太阳时校正」；' +
+            '② 年柱以立春为界，部分软件按元旦或正月初一；' +
+            '③ 23:00–24:00 算当日（早子）还是次日（晚子），各派不同，本页可切换。<br><br>' +
+            '本排盘只做公开历法换算，不含起数、考刻定分或任何条文内容，' +
             '不构成命运预测依据。节气时刻误差约 5–10 分钟，临界时刻请用专业天文历复核。</p>';
     html += "</div>";
 

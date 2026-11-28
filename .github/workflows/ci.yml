@@ -52,8 +52,11 @@ jobs:
         uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: "20"
-      - name: 网页版与命令行版结果一致性
+      - name: 工具结果一致性（干支/甲子/术语等）
         run: python tests/test_js_python_parity.py
+
+      - name: 排盘结果一致性（四柱/藏干/十神）
+        run: python tests/test_paipan_parity.py
 
   safety:
     name: 公开发布安全门
