@@ -35,6 +35,7 @@
 | 📖 | **[入门总览](docs/zh-hans/index.md)** | 铁板神数是什么、与八字的区别、源流哪些清楚哪些不清楚 |
 | 🔤 | **[术语表](docs/zh-hans/glossary.md)** | 考刻 / 定分 / 条文 / 太玄数，每条标注**证据层级** |
 | 🛠 | **[网页教学工具](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/tools/)** | **无需安装**，浏览器直接算：干支 / 甲子 / 术语 / 编号校验 / 引用 / 繁简 / 干支关系 |
+| 🔯 | **[四柱排盘（免费在线）](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/paipan/)** | 输入生日+时辰+出生地，自动算四柱、真太阳时、藏干、十神 |
 | 💻 | **[命令行工具](demo/README.md)** | 零依赖 Python，7 个命令，可离线批量调用 |
 | 📚 | **[源流与争议](docs/zh-hans/history.md)** | 时间线、杨慎的批评、哪些问题至今无解 |
 | 🔬 | **[研究方法](docs/zh-hans/research-methods.md)** | 我们的判断标准、引用规范、如何评价我们的可信度 |
