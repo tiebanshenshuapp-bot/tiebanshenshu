@@ -53,9 +53,11 @@
 
 input[type="text"],
 input[type="number"],
+select,
 textarea {
   font: inherit;
-  /* 必须 >= 16px：iOS Safari 对小于 16px 的输入框会自动放大页面 */
+  /* 必须 >= 16px：iOS Safari 对小于 16px 的输入控件会自动放大页面。
+     select 也必须包含，否则下拉框在 iOS 上会触发缩放。 */
   font-size: 16px;
   padding: 8px 11px;
   border: 1px solid #cfc0a4;
