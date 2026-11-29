@@ -236,7 +236,7 @@ We provide **free online tools** to see the basic derivation yourself:
 
 | Tool | Purpose |
 |---|---|
-| [Online teaching tools](../tools/index.html) | Ganzhi conversion, 60-cycle, term lookup, ID format check |
+| [Online teaching tools](/tiebanshenshu/tools/) | Ganzhi conversion, 60-cycle, term lookup, ID format check |
 | [How it is calculated](how-to-calculate.md) | The full five-step procedure |
 | [Kaoke explained](kaoke.md) | The core step |
 | [Glossary](glossary.md) | Meaning and evidence level of each term |

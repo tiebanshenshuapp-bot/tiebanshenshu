@@ -111,19 +111,19 @@ description: "鐵板神數是按數取條的傳統術數體系。香港與台灣
 | 了解源流爭議 | [源流與爭議](history.md) |
 | 了解研究方法 | [研究方法](research-methods.md) |
 | 常見疑問 | [常見問題](faq.md) |
-| 🔧 線上教學工具 | [7 個工具，瀏覽器直接計](../tools/index.html)（唔使裝，唔上傳資料） |
+| 🔧 線上教學工具 | [7 個工具，瀏覽器直接計](/tiebanshenshu/tools/)（唔使裝，唔上傳資料） |
 | 準唔準？ | [準唔準：一個誠實嘅分析](accuracy.md) |
 | 考刻係乜？ | [考刻定分詳解](kaoke.md) |
 | 皇極經世係乜？ | [邵雍元會運世詳解](huangji-jingshi.md) |
 | 同八字/紫微有乜唔同？ | [三大體系對比](comparison.md) |
 | 命書點睇？ | [逐欄解析與閲讀方法](reading-a-report.md) |
-| 🔯 想自己排盤？ | [四柱排盤 · 免費線上（含真太陽時）](../paipan/) |
+| 🔯 想自己排盤？ | [四柱排盤 · 免費線上（含真太陽時）](/tiebanshenshu/paipan/) |
 | 12000 條係乜？ | [條文數目與來歷](tiaowen-12000.md) |
 | 鐵板神數點計？ | [五步完整流程](how-to-calculate.md) |
 | 快速上手 | [快速上手](getting-started.md) |
 
 > 📌 **翻譯進度**：本語言版本的入門總覽與術語表已完成。
-> 部分進階篇目仍在整理中，可先參閱[簡體版](../zh-hans/index.md)或[英文版](../en/index.md)。
+> 部分進階篇目仍在整理中，可先參閱[簡體版](/tiebanshenshu/)或[英文版](/tiebanshenshu/en/)。
 > 我們不會用機器翻譯充數，寧可標明「尚未完成」。
 
 ---

@@ -198,7 +198,7 @@ description: "考刻定分是铁板神数区别于其他术数的核心环节。
 | 2 | 理解争议：[准不准](accuracy.md)、[源流](history.md) |
 | 3 | 掌握方法论：[研究方法](research-methods.md) |
 | 4 | 查文献：找清代刊本原文，**不要只看二手转述** |
-| 5 | 用工具：[在线工具](../tools/index.html) 做基础换算 |
+| 5 | 用工具：[在线工具](/tiebanshenshu/tools/) 做基础换算 |
 
 ### 查文献时要注意
 
