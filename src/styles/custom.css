@@ -1,0 +1,74 @@
+/* 铁板神数 · 公开研究知识库
+ *
+ * 基于 Starlight 默认主题，只覆盖配色与字体，不重写布局。
+ * 设计原则：东方出版物感（米白/墨色/朱砂/铜金），克制，不花哨。
+ */
+
+:root {
+  /* 品牌色：铜金（主）+ 朱砂（强调） */
+  --sl-color-accent-low: #f3ebda;
+  --sl-color-accent: #855c1e;
+  --sl-color-accent-high: #5f4212;
+
+  /* 中文字体栈：优先宋体，回退系统 */
+  --sl-font: "Songti SC", "SimSun", "Noto Serif SC", "Source Han Serif SC",
+             Georgia, serif;
+  --sl-font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+}
+
+/* 浅色：宣纸底 */
+:root[data-theme='light'] {
+  --sl-color-bg: #fdfaf2;
+  --sl-color-bg-nav: #fbf6ec;
+  --sl-color-bg-sidebar: #fbf6ec;
+  --sl-color-hairline-shade: #e3d7c0;
+  --sl-color-text: #2b2118;
+  --sl-color-text-accent: #855c1e;
+}
+
+/* 深色：墨底 */
+:root[data-theme='dark'] {
+  --sl-color-accent-low: #3a2d16;
+  --sl-color-accent: #c9a961;
+  --sl-color-accent-high: #e8d4a8;
+  --sl-color-bg: #1a1713;
+  --sl-color-bg-nav: #211d18;
+  --sl-color-bg-sidebar: #211d18;
+  --sl-color-hairline-shade: #3a332a;
+  --sl-color-text: #e8e2d4;
+}
+
+/* H1：加大，但不过分 */
+h1 {
+  letter-spacing: 0.02em;
+}
+
+/* 正文行高：中文需要更松 */
+.sl-markdown-content {
+  line-height: 1.85;
+}
+
+/* 首屏 hero（Starlight 内置 hero 组件）微调 */
+.hero h1 {
+  letter-spacing: 0.04em;
+}
+
+/* 表格：中文表格需要更宽的单元格内边距 */
+.sl-markdown-content table th,
+.sl-markdown-content table td {
+  padding: 0.6em 0.9em;
+}
+
+/* 引用块：去掉粗左侧竖条（AI 味），改用细线与浅底 */
+.sl-markdown-content blockquote {
+  border-inline-start: 1px solid var(--sl-color-hairline-shade);
+  background: var(--sl-color-bg-sidebar);
+  border-radius: 0 4px 4px 0;
+}
+
+/* 移动端：保证触控目标 */
+@media (max-width: 50rem) {
+  .sl-markdown-content a {
+    padding-block: 0.15em;
+  }
+}

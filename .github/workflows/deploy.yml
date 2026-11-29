@@ -1,0 +1,66 @@
+name: Deploy 知识库站
+
+# 用 GitHub 官方 Pages 流程替代「main /docs + Jekyll 自动构建」。
+# 构建产物由 Astro + Starlight 生成（全站搜索 / 多语言 / 侧边栏 / 深色模式）。
+on:
+  push:
+    branches: [main]
+    paths:
+      - "src/**"
+      - "public/**"
+      - "astro.config.mjs"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/deploy.yml"
+  workflow_dispatch:
+
+# 最小权限：只读代码，写 Pages，OIDC 取部署令牌。
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# 同一时间只允许一次 Pages 部署，排队而非中断。
+concurrency:
+  group: pages-deploy
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: 构建站点
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+
+      - name: 设置 Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      # 不用 npm ci：lockfile 在 Windows 生成，缺少 Linux 平台的 optional
+      # 依赖（@img/sharp-linuxmusl-x64），npm ci 会因不同步直接失败。
+      # npm install 会沿用 lockfile 版本并补齐当前平台所需包。
+      - name: 安装依赖
+        run: npm install --no-audit --no-fund
+
+      - name: 构建
+        run: npm run build
+
+      - name: 上传 Pages 产物
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    name: 部署
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 发布到 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

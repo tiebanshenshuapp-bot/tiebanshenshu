@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>四柱排盘 · 免费在线 · 真太阳时校正 | 铁板神数</title>
+<meta name="description" content="免费在线四柱排盘：输入公历生日与时辰，自动换算年月日时四柱，含真太阳时校正、地支藏干、十神。全部浏览器本地运行，不上传任何数据。">
+<link rel="stylesheet" href="/tiebanshenshu/tools/tools.css">
+<script defer src="/tiebanshenshu/tools/paipan.js"></script>
+</head>
+<body>
+<div class="site-nav">
+  <a href="/tiebanshenshu/">← 知识库首页</a>
+  <a href="/tiebanshenshu/paipan/">四柱排盘</a>
+  <a href="/tiebanshenshu/tools/">在线工具</a>
+  <a href="/tiebanshenshu/glossary/">术语索引</a>
+  <a href="/tiebanshenshu/how-to-calculate/">怎么算</a>
+</div>
+<div class="pp-wrap">
+
+<h1>四柱排盘</h1>
+
+<blockquote>
+  <strong>免费、无需安装、不上传任何数据。</strong>
+  只做公开历法换算：四柱 + 真太阳时 + 藏干 + 十神。
+  <strong>不含起数、考刻定分或任何条文内容</strong>，不构成命运预测依据。
+</blockquote>
+
+<section class="tool" id="pp">
+  <h2>输入出生信息</h2>
+
+  <div class="row">
+    <label>公历年 <input type="number" id="ppYear" min="1901" max="2099" placeholder="如 1984"></label>
+    <label>月 <input type="number" id="ppMonth" min="1" max="12"></label>
+    <label>日 <input type="number" id="ppDay" min="1" max="31"></label>
+  </div>
+
+  <div class="row">
+    <label>时（0–23） <input type="number" id="ppHour" min="0" max="23"></label>
+    <label>分 <input type="number" id="ppMinute" min="0" max="59" value="0"></label>
+    <label>出生地 <select id="ppCity"></select></label>
+  </div>
+
+  <div class="row">
+    <label style="flex-direction:row;align-items:center;gap:8px">
+      <input type="checkbox" id="ppSolar" checked style="width:auto">
+      <span>启用真太阳时校正（按出生地经度 + 均时差）</span>
+    </label>
+  </div>
+
+  <div class="row">
+    <label style="flex-direction:row;align-items:center;gap:8px">
+      <input type="checkbox" id="ppEarlyZi" checked style="width:auto">
+      <span>早子时（23:00–24:00 算当日，最常用）</span>
+    </label>
+  </div>
+
+  <div class="row">
+    <button type="button" data-act="paipan">开始排盘</button>
+  </div>
+
+  <div class="out" id="paipanOut" aria-live="polite"></div>
+
+  <p class="warn">
+    ⚠️ <strong>为什么需要真太阳时？</strong>
+    北京时间是东经 120° 的标准时。出生地经度不同，当地真实太阳时也不同：
+    每偏离 1 经度差 4 分钟。乌鲁木齐（东经 87.6°）与北京时间差约 <strong>2 小时 10 分</strong>，
+    足以改变时辰。
+  </p>
+</section>
+
+<section class="tool">
+  <h2>这个工具做了什么 / 没做什么</h2>
+
+  <table>
+    <thead><tr><th>做了</th><th>没做</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>公历 → 四柱（年柱以<strong>立春</strong>为界，月柱以<strong>十二节</strong>为界）</td>
+        <td><strong>起数</strong>（由四柱推导条文编号）</td>
+      </tr>
+      <tr>
+        <td>真太阳时校正（经度差 + 均时差）</td>
+        <td><strong>考刻定分</strong>（把时辰细分并借六亲校验）</td>
+      </tr>
+      <tr>
+        <td>地支藏干、十神（相对日主）</td>
+        <td><strong>任何条文内容</strong></td>
+      </tr>
+      <tr>
+        <td>早子 / 晚子两种规则可切换</td>
+        <td><strong>命书生成</strong>或命运判断</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p class="hint">
+    为什么后半段不做？因为它属于商业产品的核心实现，且条文涉及权利问题。
+    我们选择把<strong>可以公开验证的部分</strong>免费做扎实，把<strong>不能公开的部分</strong>说明白边界。
+  </p>
+</section>
+
+<section class="tool">
+  <h2>算法依据（全部公开，可自行核对）</h2>
+
+  <table>
+    <thead><tr><th>环节</th><th>依据</th></tr></thead>
+    <tbody>
+      <tr><td>干支纪日</td><td>儒略日 + 固定偏移（用已知案例标定并验证）</td></tr>
+      <tr><td>年柱分界</td><td><strong>立春</strong>（不是元旦，不是正月初一）</td></tr>
+      <tr><td>月柱分界</td><td><strong>十二节</strong>：立春→寅月、惊蛰→卯月、清明→辰月…</td></tr>
+      <tr><td>月干</td><td><strong>五虎遁</strong>：甲己之年丙作首，乙庚之岁戊为头…</td></tr>
+      <tr><td>时柱</td><td><strong>五鼠遁</strong>：甲己还加甲，乙庚丙作初…</td></tr>
+      <tr><td>太阳黄经</td><td>Meeus《Astronomical Algorithms》简化式</td></tr>
+      <tr><td>真太阳时</td><td>经度差 × 4 分钟/度 + 均时差</td></tr>
+    </tbody>
+  </table>
+
+  <p class="warn">
+    <strong>精度说明</strong>：节气时刻误差约 <strong>5–10 分钟</strong>（Meeus 简化式）。
+    若出生时刻恰好落在节气当天，建议用专业天文历复核。
+  </p>
+</section>
+
+<section class="tool">
+  <h2>算法已验证</h2>
+
+  <p class="hint">我们用已知案例核对过，并做了网页版与命令行版的自动一致性测试。</p>
+
+  <table>
+    <thead><tr><th>验证项</th><th>结果</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>已知案例：1984-06-15 00:00</td>
+        <td>本算法 <code>甲子 / 庚午 / 庚辰 / 丙子</code>，与第三方在线系统实测一致</td>
+      </tr>
+      <tr>
+        <td>2024 立春时刻</td>
+        <td>本算法 <code>2/4 16:21</code>（天文历 16:27，误差 6 分钟）</td>
+      </tr>
+      <tr>
+        <td>立春前后年柱切换</td>
+        <td>2/4 12:00 → 癸卯年；2/4 20:00 → 甲辰年 ✅</td>
+      </tr>
+      <tr>
+        <td>早子 / 晚子</td>
+        <td>23:30 早子 → 当日日柱；晚子 → 次日日柱 ✅</td>
+      </tr>
+      <tr>
+        <td>网页版 vs 命令行版</td>
+        <td>12 组案例 × 15 项 = <strong>全部一致</strong>（CI 自动跑）</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="tool">
+  <h2>想继续看命书？</h2>
+
+  <p>
+    四柱是铁板神数的起点，但完整命书还需要：
+    <strong>起数 → 考刻定分 → 取条文</strong>。这部分属商业核心，不在本工具范围。
+  </p>
+
+  <p>
+    <a class="pp-btn" href="https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=paipan_page_cta" target="_blank" rel="noopener">去官网免费试算 →</a>
+  </p>
+
+  <p class="hint">
+    你也可以先读我们的公开研究：
+    <a href="/tiebanshenshu/zh-hans/kaoke.html">考刻定分详解</a> ·
+    <a href="/tiebanshenshu/zh-hans/accuracy.html">准不准：一个诚实的分析</a> ·
+    <a href="/tiebanshenshu/tools/">其他在线工具</a>
+  </p>
+</section>
+
+<section class="tool">
+  <h2>命令行版本</h2>
+
+  <pre><code>git clone https://github.com/tiebanshenshuapp-bot/tiebanshenshu.git
+cd tiebanshenshu/demo
+python -c "import paipan, json; print(json.dumps(paipan.cast(1984,6,15,0,0,lon=114.17), ensure_ascii=False, indent=2))"</code></pre>
+
+  <p class="hint">网页版与命令行版使用同一套算法，有自动一致性测试保证结果相同。</p>
+</section>
+
+<style>
+.pp-pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.pp-pillar{background:#fffdf8;border:1px solid #e3d7c0;border-radius:4px;padding:12px 8px;text-align:center}
+.pp-label{font-size:13px;color:#6b5a45;margin-bottom:6px}
+.pp-gz{font-size:30px;font-weight:700;color:#8c2b22;letter-spacing:2px;font-family:"Songti SC",SimSun,serif}
+.pp-ss{font-size:13px;color:#855c1e;margin-top:4px}
+.pp-cg{margin-top:8px;font-size:12.5px;color:#6b5a45;line-height:1.7}
+.pp-cg-item{display:inline-block;margin:0 3px}
+.pp-cg-item em{font-style:normal;color:#9a8a70;font-size:11.5px}
+.pp-meta{margin:8px 0;font-size:14.5px;color:#3a3a3a}
+.pp-shift{margin:10px 0;padding:12px 14px;background:#fdf6e6;border:1px solid #e8d4a8;border-radius:4px;font-size:14px;color:#7a4a0a;line-height:1.75}
+.pp-shift strong{color:#6b3f06}
+.pp-detail{margin:14px 0}
+.pp-cta{margin-top:18px;padding:16px 18px;background:#f8f2e6;border:1px solid #e9dcc4;border-radius:4px}
+.pp-cta p{margin:0 0 10px}
+.pp-btn{display:inline-block;padding:10px 20px;background:#855c1e;color:#fff !important;text-decoration:none;border-radius:3px;font-weight:600}
+.pp-btn:hover{background:#6d4a16}
+.pp-note{font-size:12.5px;color:#8a8a8a;margin-top:14px;line-height:1.7}
+#paipanOut table{font-size:13.5px}
+@media (max-width:640px){
+  .pp-pillars{grid-template-columns:repeat(2,1fr)}
+  .pp-gz{font-size:26px}
+}
+</style>
+</div>
+</body>
+</html>

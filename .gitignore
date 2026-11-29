@@ -45,3 +45,9 @@ _preview/
 
 # 构建产物（Release 附件另行上传）
 dist/
+
+# ===== Astro / Starlight 构建 =====
+node_modules/
+.astro/
+dist/
+.pnpm-store/
