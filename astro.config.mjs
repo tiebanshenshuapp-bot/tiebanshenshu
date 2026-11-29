@@ -77,6 +77,26 @@ export default defineConfig({
           tag: 'meta',
           attrs: { name: 'author', content: 'Tieban Shenshu Community' },
         },
+        {
+          // Pagefind 首次搜索要现场下载 215KB（含 55KB WASM）并编译，
+          // 跨境网络下用户要等约 3.5 秒才看到结果。空闲时提前预热。
+          tag: 'script',
+          attrs: { 'data-pagefind-preload': 'true' },
+          content: `(function () {
+  var B = '/tiebanshenshu/pagefind/';
+  function warm() {
+    import(B + 'pagefind.js').then(function (m) {
+      if (m && m.options) { m.options({ basePath: B }); }
+      if (m && m.init) { return m.init(); }
+    }).catch(function () { /* 预热失败不影响正常搜索 */ });
+  }
+  if ('requestIdleCallback' in window) {
+    requestIdleCallback(warm, { timeout: 4000 });
+  } else {
+    window.addEventListener('load', function () { setTimeout(warm, 2000); });
+  }
+})();`,
+        },
       ],
     }),
   ],
