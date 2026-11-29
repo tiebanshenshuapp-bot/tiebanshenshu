@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  24 篇四語文件 · 6 個教學指令 · 26 項單元測試 · 5 項 CI 檢查
+  52 篇四語文件 · 6 個教學指令 · 26 項單元測試 · 6 項 CI 檢查
 </p>
 
 🌐 **線上知識庫（GitHub Pages）**：[立即閱讀](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/) —— 四語 25 頁，無需克隆倉庫。
@@ -32,12 +32,12 @@
 
 | | 入口 | 說明 |
 |---|---|---|
-| 📖 | **[入門總覽](docs/zh-hk/index.md)** | 鐵板神數是甚麼、與八字的區別、源流哪些清楚哪些不清楚 |
-| 🔤 | **[術語表](docs/zh-hk/glossary.md)** | 考刻 / 定分 / 條文 / 太玄數，每條標註**證據層級** |
+| 📖 | **[入門總覽](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/)** | 鐵板神數是甚麼、與八字的區別、源流哪些清楚哪些不清楚 |
+| 🔤 | **[術語表](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/glossary/)** | 考刻 / 定分 / 條文 / 太玄數，每條標註**證據層級** |
 | 🛠 | **[網頁教學工具](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/tools/)** | **無需安裝**，瀏覽器直接算：干支 / 甲子 / 術語 / 編號校驗 / 引用 / 繁簡 / 干支關係 |
 | 💻 | **[命令列工具](demo/README.md)** | 零依賴 Python，7 個指令，可離線批次呼叫 |
-| 📚 | **[源流與爭議](docs/zh-hk/history.md)** | 時間線、楊慎的批評、哪些問題至今無解 |
-| 🔬 | **[研究方法](docs/zh-hk/research-methods.md)** | 我們的判斷標準、引用規範、如何評價我們的可信度 |
+| 📚 | **[源流與爭議](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/history/)** | 時間線、楊慎的批評、哪些問題至今無解 |
+| 🔬 | **[研究方法](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/research-methods/)** | 我們的判斷標準、引用規範、如何評價我們的可信度 |
 | 🌍 | **[公開項目調查](research/README.md)** | 19 個 GitHub 相關項目的許可分析（可重現） |
 
 <p align="center">
@@ -117,12 +117,12 @@ python tieban_open_tools.py cite "皇極經世"
 
 | 文件 | 繁體（香港） |
 |---|---|
-| 入門總覽 | [docs/zh-hk/index.md](docs/zh-hk/index.md) |
-| 快速上手 | [docs/zh-hk/getting-started.md](docs/zh-hk/getting-started.md) |
-| 術語表 | [docs/zh-hk/glossary.md](docs/zh-hk/glossary.md) |
-| 源流與爭議 | [docs/zh-hk/history.md](docs/zh-hk/history.md) |
-| 研究方法 | [docs/zh-hk/research-methods.md](docs/zh-hk/research-methods.md) |
-| 常見問題 | [docs/zh-hk/faq.md](docs/zh-hk/faq.md) |
+| 入門總覽 | [docs/zh-hk/index.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/) |
+| 快速上手 | [docs/zh-hk/getting-started.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/getting-started/) |
+| 術語表 | [docs/zh-hk/glossary.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/glossary/) |
+| 源流與爭議 | [docs/zh-hk/history.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/history/) |
+| 研究方法 | [docs/zh-hk/research-methods.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/research-methods/) |
+| 常見問題 | [docs/zh-hk/faq.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/faq/) |
 
 其他語言：[简体中文](README.md) ｜ [正體中文（台灣）](README.zh-TW.md) ｜ [English](README.en.md)
 
@@ -184,7 +184,7 @@ A：官網 https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&ut
 **Q：工具準不準？**
 A：工具只做**可公開核查的確定性計算**（干支換算、序號查詢、格式檢查）。它不實作私有取數鏈，不給出任何個人命運結論。
 
-更多問題見 [常見問題](docs/zh-hk/faq.md)。
+更多問題見 [常見問題](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/faq/)。
 
 ---
 
@@ -193,7 +193,7 @@ A：工具只做**可公開核查的確定性計算**（干支換算、序號查
 | 项目 | 值 |
 |---|---|
 | 社区版版本 | **v0.1.0**（独立编号，与商业软件版本无关） |
-| 文档 | 24 篇（简体 6 / 香港 6 / 台湾 6 / 英文 6） |
+| 文档 | 52 篇（简体 13 / 香港 13 / 台湾 13 / 英文 13） |
 | 教学工具 | 6 个命令，零外部依赖 |
 | 测试 | 26 项，全部通过 |
 | CI | 5 项检查（测试 / 安全门 / Markdown / 文档 / 链接） |

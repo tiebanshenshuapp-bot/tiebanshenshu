@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  24 篇四语文档 · 6 个教学命令 · 26 项单元测试 · 5 项 CI 检查
+  52 篇四语文档 · 6 个教学命令 · 26 项单元测试 · 6 项 CI 检查
 </p>
 
 🌐 **在线知识库（GitHub Pages）**：[立即阅读](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/) —— 四语 25 页，无需克隆仓库。
@@ -32,13 +32,13 @@
 
 | | 入口 | 说明 |
 |---|---|---|
-| 📖 | **[入门总览](docs/zh-hans/index.md)** | 铁板神数是什么、与八字的区别、源流哪些清楚哪些不清楚 |
-| 🔤 | **[术语表](docs/zh-hans/glossary.md)** | 考刻 / 定分 / 条文 / 太玄数，每条标注**证据层级** |
+| 📖 | **[入门总览](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/)** | 铁板神数是什么、与八字的区别、源流哪些清楚哪些不清楚 |
+| 🔤 | **[术语表](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/glossary/)** | 考刻 / 定分 / 条文 / 太玄数，每条标注**证据层级** |
 | 🛠 | **[网页教学工具](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/tools/)** | **无需安装**，浏览器直接算：干支 / 甲子 / 术语 / 编号校验 / 引用 / 繁简 / 干支关系 |
 | 🔯 | **[四柱排盘（免费在线）](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/paipan/)** | 输入生日+时辰+出生地，自动算四柱、真太阳时、藏干、十神 |
 | 💻 | **[命令行工具](demo/README.md)** | 零依赖 Python，7 个命令，可离线批量调用 |
-| 📚 | **[源流与争议](docs/zh-hans/history.md)** | 时间线、杨慎的批评、哪些问题至今无解 |
-| 🔬 | **[研究方法](docs/zh-hans/research-methods.md)** | 我们的判断标准、引用规范、如何评价我们的可信度 |
+| 📚 | **[源流与争议](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/history/)** | 时间线、杨慎的批评、哪些问题至今无解 |
+| 🔬 | **[研究方法](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/research-methods/)** | 我们的判断标准、引用规范、如何评价我们的可信度 |
 | 🌍 | **[公开项目调查](research/README.md)** | 19 个 GitHub 相关项目的许可分析（可复现） |
 
 <p align="center">
@@ -116,12 +116,12 @@ python tieban_open_tools.py cite "皇极经世"
 
 | 文档 | 简体 | 香港 | 台湾 | 英文 |
 |---|---|---|---|---|
-| 入门总览 | [docs/zh-hans/index.md](docs/zh-hans/index.md) | [docs/zh-hk/index.md](docs/zh-hk/index.md) | [docs/zh-tw/index.md](docs/zh-tw/index.md) | [docs/en/index.md](docs/en/index.md) |
-| 快速上手 | [getting-started](docs/zh-hans/getting-started.md) | [快速上手](docs/zh-hk/getting-started.md) | [快速上手](docs/zh-tw/getting-started.md) | [getting-started](docs/en/getting-started.md) |
-| 术语表 | [glossary](docs/zh-hans/glossary.md) | [術語表](docs/zh-hk/glossary.md) | [術語表](docs/zh-tw/glossary.md) | [glossary](docs/en/glossary.md) |
-| 源流与争议 | [history](docs/zh-hans/history.md) | [源流](docs/zh-hk/history.md) | [源流](docs/zh-tw/history.md) | [history](docs/en/history.md) |
-| 研究方法 | [research-methods](docs/zh-hans/research-methods.md) | [研究方法](docs/zh-hk/research-methods.md) | [研究方法](docs/zh-tw/research-methods.md) | [research-methods](docs/en/research-methods.md) |
-| 常见问题 | [faq](docs/zh-hans/faq.md) | [常見問題](docs/zh-hk/faq.md) | [常見問題](docs/zh-tw/faq.md) | [faq](docs/en/faq.md) |
+| 入门总览 | [docs/zh-hans/index.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/) | [docs/zh-hk/index.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/) | [docs/zh-tw/index.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-tw/) | [docs/en/index.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/) |
+| 快速上手 | [getting-started](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/getting-started/) | [快速上手](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/getting-started/) | [快速上手](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-tw/getting-started/) | [getting-started](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/getting-started/) |
+| 术语表 | [glossary](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/glossary/) | [術語表](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/glossary/) | [術語表](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-tw/glossary/) | [glossary](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/glossary/) |
+| 源流与争议 | [history](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/history/) | [源流](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/history/) | [源流](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-tw/history/) | [history](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/history/) |
+| 研究方法 | [research-methods](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/research-methods/) | [研究方法](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/research-methods/) | [研究方法](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-tw/research-methods/) | [research-methods](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/research-methods/) |
+| 常见问题 | [faq](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/faq/) | [常見問題](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/faq/) | [常見問題](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-tw/faq/) | [faq](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/faq/) |
 
 ---
 
@@ -181,7 +181,7 @@ A：官网 https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&ut
 **Q：工具准不准？**
 A：工具只做**可公开核查的确定性计算**（干支换算、序数查询、格式校验）。它不实现私有取数链，不给出任何个人命运结论。
 
-更多问题见 [FAQ](docs/zh-hans/faq.md)。
+更多问题见 [FAQ](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/faq/)。
 
 ---
 
@@ -190,7 +190,7 @@ A：工具只做**可公开核查的确定性计算**（干支换算、序数查
 | 项目 | 值 |
 |---|---|
 | 社区版版本 | **v0.1.0**（独立编号，与商业软件版本无关） |
-| 文档 | 24 篇（简体 6 / 香港 6 / 台湾 6 / 英文 6） |
+| 文档 | 52 篇（简体 13 / 香港 13 / 台湾 13 / 英文 13） |
 | 教学工具 | 6 个命令，零外部依赖 |
 | 测试 | 26 项，全部通过 |
 | CI | 5 项检查（测试 / 安全门 / Markdown / 文档 / 链接） |

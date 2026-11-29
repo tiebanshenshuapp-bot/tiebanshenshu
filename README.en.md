@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  24 documents in 4 languages · 6 CLI commands · 26 unit tests · 5 CI checks
+  52 documents in 4 languages · 6 CLI commands · 26 unit tests · 6 CI jobs
 </p>
 
 🌐 **Online knowledge base (GitHub Pages)**: [read now](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/) — 25 pages in 4 languages, no clone needed.
@@ -32,12 +32,12 @@
 
 | | Entry | What it is |
 |---|---|---|
-| 📖 | **[Overview](docs/en/index.md)** | What Tieban Shenshu is, how it differs from BaZi, what is known vs unknown |
-| 🔤 | **[Glossary](docs/en/glossary.md)** | *Kaoke*, *dingfen*, *tiaowen*, *taixuan* — each labelled by **evidence level** |
+| 📖 | **[Overview](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/)** | What Tieban Shenshu is, how it differs from BaZi, what is known vs unknown |
+| 🔤 | **[Glossary](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/glossary/)** | *Kaoke*, *dingfen*, *tiaowen*, *taixuan* — each labelled by **evidence level** |
 | 🛠 | **[Web tools](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/tools/)** | **No installation** — runs in your browser: ganzhi / 60-cycle / terms / ID check / citation / script diff / relations |
 | 💻 | **[CLI tools](demo/README.md)** | Zero-dependency Python, 7 commands, scriptable offline |
-| 📚 | **[History & debates](docs/en/history.md)** | Timeline, Yang Shen's criticism, open questions |
-| 🔬 | **[Research methods](docs/en/research-methods.md)** | How we judge, how we cite, how to evaluate our credibility |
+| 📚 | **[History & debates](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/history/)** | Timeline, Yang Shen's criticism, open questions |
+| 🔬 | **[Research methods](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/research-methods/)** | How we judge, how we cite, how to evaluate our credibility |
 | 🌍 | **[Public project survey](research/README.md)** | Licence analysis of 19 related GitHub projects (reproducible) |
 
 <p align="center">
@@ -117,12 +117,12 @@ The tool runs **entirely locally**. It makes no network calls, uploads nothing, 
 
 | Topic | English |
 |---|---|
-| Overview | [docs/en/index.md](docs/en/index.md) |
-| Getting started | [docs/en/getting-started.md](docs/en/getting-started.md) |
-| Glossary | [docs/en/glossary.md](docs/en/glossary.md) |
-| History and debates | [docs/en/history.md](docs/en/history.md) |
-| Research methods | [docs/en/research-methods.md](docs/en/research-methods.md) |
-| FAQ | [docs/en/faq.md](docs/en/faq.md) |
+| Overview | [docs/en/index.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/) |
+| Getting started | [docs/en/getting-started.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/getting-started/) |
+| Glossary | [docs/en/glossary.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/glossary/) |
+| History and debates | [docs/en/history.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/history/) |
+| Research methods | [docs/en/research-methods.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/research-methods/) |
+| FAQ | [docs/en/faq.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/faq/) |
 
 Other languages: [简体中文](README.md) ｜ [繁體中文（香港／澳門）](README.zh-HK.md) ｜ [正體中文（台灣）](README.zh-TW.md)
 
@@ -184,7 +184,7 @@ A: https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campai
 **Q: Is the tool accurate?**
 A: The tool performs only **publicly verifiable deterministic computation** (sexagenary conversion, index lookup, format checking). It does not implement the private derivation chain and produces no personal readings.
 
-More in the [FAQ](docs/en/faq.md).
+More in the [FAQ](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/faq/).
 
 ---
 
@@ -193,7 +193,7 @@ More in the [FAQ](docs/en/faq.md).
 | Item | Value |
 |---|---|
 | Community edition | **v0.1.0** (independent numbering, unrelated to the commercial product) |
-| Documentation | 24 documents (6 each: zh-Hans / zh-HK / zh-TW / en) |
+| Documentation | 52 documents (13 each: zh-Hans / zh-HK / zh-TW / en) |
 | Educational tool | 6 commands, zero external dependencies |
 | Tests | 26, all passing |
 | CI | 5 checks (tests / safety / markdown / docs / links) |
