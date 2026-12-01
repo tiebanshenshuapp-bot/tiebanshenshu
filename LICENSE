@@ -19,30 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-## 范围说明 / Scope
-
-本 MIT 许可适用于本仓库中**由本项目自行编写**的代码：
-`demo/`、`scripts/`、`tests/`、`src/`、`public/tools/` 中的 JavaScript。
-
-文本文档（`src/content/docs/`、`README*.md`、`research/`、`samples/`）
-适用 [CC BY 4.0](LICENSE-DOCS)，不是本文件。
-
-本许可证**不适用于**（这些内容根本不在本仓库内）：
-
-- 铁板神数完整条文库
-- 考刻定分算法
-- 商业软件源码与安装包
-
-商业产品见 https://tiebanshenshuapp.com 。
-
-清代及以前的古籍原文属公有领域，本项目不对其主张任何权利。
-
----
-
-This MIT license covers code written by this project only.
-Documentation uses CC BY 4.0 (see LICENSE-DOCS).
-The commercial product (verse corpus, kaoke algorithm, application source)
-is not in this repository and is not licensed here.
