@@ -1,0 +1,74 @@
+name: IndexNow 推送
+
+# 每次站点部署后，把 sitemap 里的全部 URL 主动推给 Bing / Yandex / DuckDuckGo。
+# Google 不吃 IndexNow，它有 Search Console，靠 sitemap + URL Inspection。
+# 这个 workflow 解决的是「Bing 那边永远不知道你更新了」的问题。
+on:
+  workflow_run:
+    workflows: ["Deploy 知识库站"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  submit:
+    name: 推送 URL 到 IndexNow
+    # 只在上游部署成功时跑
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: 读取 sitemap 并提交
+        env:
+          INDEXNOW_KEY: "1458079c7b17fd5f115323379ab8112b"
+          SITE_BASE: "https://tiebanshenshuapp-bot.github.io/tiebanshenshu"
+          SITE_HOST: "tiebanshenshuapp-bot.github.io"
+        run: |
+          set -euo pipefail
+
+          # Pages 刚部署完时 CDN 可能还没同步，给几次重试
+          for i in 1 2 3 4 5; do
+            if curl -sf "$SITE_BASE/sitemap-0.xml" -o /tmp/sm0.xml; then break; fi
+            echo "sitemap 暂不可达，等待重试 ($i/5)"; sleep 15
+          done
+          curl -sf "$SITE_BASE/sitemap-extra.xml" -o /tmp/smx.xml || echo "" > /tmp/smx.xml
+
+          python3 - <<'PY'
+          import json, os, re, urllib.request
+
+          base = os.environ["SITE_BASE"]
+          key = os.environ["INDEXNOW_KEY"]
+          host = os.environ["SITE_HOST"]
+
+          urls = []
+          for f in ("/tmp/sm0.xml", "/tmp/smx.xml"):
+              try:
+                  urls += re.findall(r"<loc>([^<]+)</loc>", open(f, encoding="utf-8").read())
+              except OSError:
+                  pass
+          urls = list(dict.fromkeys(urls))
+          if not urls:
+              raise SystemExit("没有可用 URL，中止")
+
+          body = json.dumps({
+              "host": host,
+              "key": key,
+              "keyLocation": f"{base}/{key}.txt",
+              "urlList": urls,
+          }).encode("utf-8")
+
+          for endpoint in ("https://api.indexnow.org/indexnow",
+                           "https://www.bing.com/indexnow"):
+              req = urllib.request.Request(
+                  endpoint, data=body,
+                  headers={"Content-Type": "application/json; charset=utf-8"},
+                  method="POST")
+              try:
+                  r = urllib.request.urlopen(req, timeout=45)
+                  print(f"  {r.status}  {endpoint}  ({len(urls)} URLs)")
+              except Exception as e:
+                  print(f"  ! {endpoint} -> {e}")
+
+          print(f"提交完成，共 {len(urls)} 个 URL")
+          PY

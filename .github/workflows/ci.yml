@@ -113,10 +113,12 @@ jobs:
               exit 1
             fi
           }
-          check_h1 README.md       "铁板神数软件"
-          check_h1 README.zh-HK.md "鐵板神數軟件"
-          check_h1 README.zh-TW.md "鐵板神數軟體"
-          check_h1 README.en.md    "Tieban Shenshu"
+          # 标题从「软件」改为「公开研究知识库」——仓库的定位就是这个，
+          # 说「软件」会误导访客以为这里是软件下载站。
+          check_h1 README.md       "铁板神数 · 公开研究知识库"
+          check_h1 README.zh-HK.md "鐵板神數 · 公開研究知識庫"
+          check_h1 README.zh-TW.md "鐵板神數 · 公開研究知識庫"
+          check_h1 README.en.md    "Tieban Shenshu · Open Research Knowledge Base"
           echo "OK: 四语标题正确"
 
           # 品牌横幅必须存在且被引用
