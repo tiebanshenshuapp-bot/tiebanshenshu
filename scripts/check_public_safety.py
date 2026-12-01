@@ -92,6 +92,10 @@ KEYWORD_EXEMPT_PATHS = {
     # 这些样本是虚构的，不是真实凭据；该文件本身受 PR review 监督。
     "tests/test_safety_gate.py",
     "demo/tests/test_tools.py",
+    # 许可证文件必须明确写出「本许可不适用于完整条文库/算法/商业源码」，
+    # 这是法律边界声明，不是资产位置泄露。
+    "LICENSE",
+    "LICENSE-DOCS",
     "THIRD_PARTY_NOTICES.md",
     "SECURITY.md",
     "docs/QUALITY_BASELINE.md",

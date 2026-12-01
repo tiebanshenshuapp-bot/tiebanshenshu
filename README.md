@@ -72,7 +72,7 @@
 ## 如果你想更深入了解
 
 - 🌍 **[公开项目调查](research/README.md)** —— 19 个 GitHub 相关仓库的许可证分析（可复现，附证据）
-- 📋 **[质量标准](QUALITY_BASELINE.html)** —— 我们给自己定的门槛
+- 📋 **[质量基线](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/quality-baseline/)** —— 我们给自己定的门槛，含不及格记录
 - 🤝 **[参与贡献](CONTRIBUTING.md)** —— 纠错、补文献出处、贡献译文都欢迎
 - ❓ **[常见问题](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/faq/)**
 
@@ -84,8 +84,11 @@
 **不公开的**：完整条文库、考刻定分算法、商业软件源码。
 这些属于商业产品的核心，公开了就没有独立开发者能靠它吃饭。
 
-本仓库采用 **PolyForm Noncommercial 1.0.0**：
-可以自由阅读、复制、修改、用于研究和个人使用，**不可用于商业目的**。
+**代码 MIT，文档 CC BY 4.0 —— 都可以商用。**
+
+代码随便用，文档随便转载，唯一要求是**注明来源**。
+我们不需要用许可去保护什么：真正的商业核心（完整条文库、
+考刻定分算法、商业软件）根本不在这个仓库里。
 
 商业版本与完整功能见官网 ——
 <a href="https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link">tiebanshenshuapp.com</a>
@@ -224,7 +227,7 @@ python tieban_open_tools.py cite "皇极经世"
 A：没有。本仓库只收录**极少量**有来源标注的公开示例（累计上限 30 条），并严格标注出处。完整条文库属商业私有资产。
 
 **Q：这个仓库的代码能商用吗？**
-A：不能。本项目自有新增代码采用 **PolyForm Noncommercial 1.0.0**（源码公开、非商业使用），文档采用 **CC BY-NC 4.0**。详见下方许可证章节。注意这是 **Source Available**，不是 OSI 定义的开源许可。
+A：可以。代码是 **MIT**，文档是 **CC BY 4.0**，都允许商业使用，只要保留署名。详见下方许可证章节。
 
 **Q：那和官网是什么关系？**
 A：官网 https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link 是提供完整商业服务的唯一正式入口。本仓库是独立的知识与研究项目，不是商业完整版，也不是第二个算命网站。
@@ -258,14 +261,13 @@ A：工具只做**可公开核查的确定性计算**（干支换算、序数查
 
 | 内容 | 许可 | 能否商用 |
 |---|---|---|
-| 本项目自有代码（`demo/`、`scripts/`） | [PolyForm Noncommercial 1.0.0](LICENSE) | ❌ 禁止商业使用 |
-| 本项目自有文档（`docs/`、README） | [CC BY-NC 4.0](LICENSE-DOCS) | ❌ 禁止商业使用 |
+| 本项目自有代码（`demo/`、`scripts/`、`src/`） | [MIT](LICENSE) | ✅ 可用，保留版权声明 |
+| 本项目自有文档（`src/content/docs/`、README） | [CC BY 4.0](LICENSE-DOCS) | ✅ 可用，须署名 |
 | 清代公版古籍原文 | 公有领域 | ✅ 可自由使用 |
 | 第三方素材 | 见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) | 按其原许可 |
 
-> **重要**：本项目的自有新增成果采用 **Source Available（源码公开、非商业许可）**，**不是** OSI 标准开源。MIT / Apache / GPL 等标准开源许可允许商业使用，本项目不采用。
->
-> 公有领域的古籍原文本身不受版权保护，我们不对其主张任何独占权利。
+> **说明**：代码采用 **MIT**，文档采用 **CC BY 4.0** —— 两者都是 OSI / CC 认可的标准许可，都允许商业使用。
+> 唯一的义务是保留署名。我们不对公有领域的古籍原文主张任何独占权利。
 
 ---
 

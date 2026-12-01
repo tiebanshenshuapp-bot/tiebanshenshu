@@ -1,40 +1,55 @@
 # 文档许可 / Documentation License
 
-本仓库的**自有原创文档**（`docs/`、`README*.md`、`research/`、`samples/` 中的编者说明部分）
-采用 **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**。
+本仓库的**自有原创文档**采用
+**Creative Commons Attribution 4.0 International (CC BY 4.0)**。
 
 This repository's **original documentation** is licensed under
-**Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**.
+**Creative Commons Attribution 4.0 International (CC BY 4.0)**.
 
-- 许可全文 / Full text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
-- 人类可读摘要 / Human-readable summary: https://creativecommons.org/licenses/by-nc/4.0/
+- 许可全文 / Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+- 人类可读摘要 / Summary: https://creativecommons.org/licenses/by/4.0/
 
 ## 你可以 / You may
 
-- **共享** — 以任何媒介或格式复制、发行本作品
-- **演绎** — 修改、转换、以本作品为基础进行创作（非商业目的）
+- **共享** — 以任何媒介或格式复制、发行本作品，**包括商业用途**
+- **演绎** — 修改、转换、以本作品为基础进行创作，**包括商业用途**
 
-前提是：
+## 你必须 / You must
 
-- **署名** — 注明来源、附上许可链接、标明是否作了修改
-- **非商业性使用** — 不得将本作品用于商业目的
+- **署名** — 必须注明来源、附上许可链接，并说明是否做了修改。
+  建议的署名写法见下。
+
+## 为什么用 CC BY 而不是 CC BY-NC
+
+禁止商用（NC）看起来更"安全"，实际上它挡住了所有真正有用的传播：
+学术目录、开源清单、教学材料、翻译项目一律不敢引用，
+因为这些场景常常无法判断自己算不算"商业"。
+
+CC BY 允许别人用，但**强制他们署名**。结果是：每一次转载、每一份
+教学材料、每一个衍生译本，都必须写上「来源：铁板神数公开研究知识库」。
+这比禁止更有价值 —— 它让引用变成宣传。
+
+真正的商业护城河（完整条文库、考刻定分算法、商业软件）不在这里，
+也就不需要靠许可协议去保护。
+
+## 建议署名格式 / Suggested attribution
+
+```
+来源：铁板神数 · 公开研究知识库
+https://tiebanshenshuapp-bot.github.io/tiebanshenshu/
+许可：CC BY 4.0
+```
+
+Source: Tieban Shenshu Open Research Knowledge Base
+https://tiebanshenshuapp-bot.github.io/tiebanshenshu/ — CC BY 4.0
 
 ## 不适用本许可的内容 / Not covered
 
 | 内容 | 状态 |
 |---|---|
-| 本项目自有**代码**（`demo/`、`scripts/`） | 适用 [PolyForm Noncommercial 1.0.0](LICENSE) |
 | **清代及以前的古籍原文** | 属**公有领域**（Public Domain），不受版权保护 |
-| **第三方素材** | 按其原始许可，见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) |
+| **第三方素材** | 按其原许可，见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) |
+| **商业产品的条文、算法、源码** | 不在本仓库内，不适用 |
 
-> 公有领域的古籍原文本身不产生著作权，本许可**不对其主张任何独占权利**。
-> Public-domain classical text is not itself copyrightable, and this license claims no exclusive rights over it.
-
-## 商业使用 / Commercial use
-
-如需商业授权，请通过官方网站的联系方式洽谈：
-https://tiebanshenshuapp.com
-
----
-
-*本许可方案尚待 OWNER 最终确认。确认前，本文件代表项目的当前声明。*
+> Public-domain classical text is not itself copyrightable, and this license
+> claims no exclusive rights over it.

@@ -71,7 +71,7 @@
 ## 想再深入啲
 
 - 🌍 **[公開項目調查](research/README.md)** —— 19 個 GitHub 相關倉庫嘅許可證分析（可複現，附證據）
-- 📋 **[質量標準](QUALITY_BASELINE.html)** —— 我哋俾自己定嘅門檻
+- 📋 **[質量基線](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/quality-baseline/)** —— 我哋俾自己定嘅門檻，含唔合格記錄
 - 🤝 **[參與貢獻](CONTRIBUTING.md)** —— 糾錯、補文獻出處、貢獻譯文都歡迎
 - ❓ **[常見問題](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/faq/)**
 
@@ -83,8 +83,11 @@
 **唔公開嘅**：完整條文庫、考刻定分算法、商業軟件源碼。
 呢啲屬於商業產品嘅核心，公開咗就冇獨立開發者可以靠佢搵食。
 
-本倉庫採用 **PolyForm Noncommercial 1.0.0**：
-可以自由閱讀、複製、修改、用於研究同個人使用，**不可用於商業目的**。
+**程式碼 MIT，文件 CC BY 4.0 —— 兩樣都可以商用。**
+
+程式碼隨便用，文件隨便轉載，唯一要求係**註明來源**。
+我哋唔需要用許可去保護啲咩：真正嘅商業核心（完整條文庫、
+考刻定分算法、商業軟件）根本唔喺呢個倉庫入面。
 
 商業版本同完整功能見官網 ——
 <a href="https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link">tiebanshenshuapp.com</a>
@@ -227,7 +230,7 @@ python tieban_open_tools.py cite "皇極經世"
 A：沒有。本儲存庫只收錄**極少量**有來源標註的公開示例（累計上限 30 條），並嚴格標註出處。完整條文庫屬商業私有資產。
 
 **Q：這個儲存庫的程式碼可以商用嗎？**
-A：不可以。本項目自有新增程式碼採用 **PolyForm Noncommercial 1.0.0**（原始碼公開、非商業使用），文件採用 **CC BY-NC 4.0**。請注意這是 **Source Available**，不是 OSI 定義的開源許可。
+A：可以。程式碼係 **MIT**，文件係 **CC BY 4.0**，兩樣都容許商業使用，只要保留署名。
 
 **Q：那和官網是甚麼關係？**
 A：官網 https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link 是提供完整商業服務的唯一正式入口。本儲存庫是獨立的知識與研究項目，不是商業完整版，也不是第二個算命網站。
@@ -261,12 +264,12 @@ A：工具只做**可公開核查的確定性計算**（干支換算、序號查
 
 | 內容 | 許可 | 可否商用 |
 |---|---|---|
-| 本項目自有程式碼（`demo/`、`scripts/`） | [PolyForm Noncommercial 1.0.0](LICENSE) | ❌ 禁止商業使用 |
-| 本項目自有文件（`docs/`、README） | [CC BY-NC 4.0](LICENSE-DOCS) | ❌ 禁止商業使用 |
+| 本項目自有程式碼（`demo/`、`scripts/`、`src/`） | [MIT](LICENSE) | ✅ 可用，保留版權聲明 |
+| 本項目自有文件（`src/content/docs/`、README） | [CC BY 4.0](LICENSE-DOCS) | ✅ 可用，須署名 |
 | 清代公版古籍原文 | 公有領域 | ✅ 可自由使用 |
 | 第三方素材 | 見 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) | 按其原許可 |
 
-> **重要**：本項目的自有新增成果採用 **Source Available（原始碼公開、非商業許可）**，**不是** OSI 標準開源。MIT / Apache / GPL 等標準開源許可允許商業使用，本項目不採用。
+> **說明**：程式碼採用 **MIT**，文件採用 **CC BY 4.0** —— 兩者都是 OSI / CC 認可的標準許可，都容許商業使用。唯一的義務是保留署名。
 >
 > 公有領域的古籍原文本身不受版權保護，我們不對其主張任何獨佔權利。
 

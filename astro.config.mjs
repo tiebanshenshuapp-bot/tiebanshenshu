@@ -93,8 +93,12 @@ export default defineConfig({
           label: '在线工具',
           translations: { 'zh-HK': '線上工具', 'zh-TW': '線上工具', en: 'Online tools' },
           items: [
-            { label: '四柱排盘（免费）', translations: { 'zh-HK': '四柱排盤（免費）', 'zh-TW': '四柱排盤（免費）', en: 'Four Pillars chart (free)' }, link: '/paipan/' },
-            { label: '七件教学工具', translations: { 'zh-HK': '七件教學工具', 'zh-TW': '七件教學工具', en: 'Seven teaching tools' }, link: '/tools/' },
+            // 这两页是 public/ 下的静态页，只有一份（中文），
+            // 没有 /en/tools/ 这样的多语言版本。
+            // Starlight 会给站内相对 link 自动加语言前缀，导致英文页面上
+            // 的侧边栏指向 /en/tools/（404）。用完整 URL 绕开加前缀逻辑。
+            { label: '四柱排盘（免费）', translations: { 'zh-HK': '四柱排盤（免費）', 'zh-TW': '四柱排盤（免費）', en: 'Four Pillars chart (free)' }, link: SITE + '/paipan/' },
+            { label: '七件教学工具', translations: { 'zh-HK': '七件教學工具', 'zh-TW': '七件教學工具', en: 'Seven teaching tools' }, link: SITE + '/tools/' },
           ],
         },
       ],

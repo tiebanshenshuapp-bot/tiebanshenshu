@@ -71,7 +71,7 @@ Everything runs locally in your browser — **no sign-up, no data upload, no rea
 ## Going further
 
 - 🌍 **[Public project survey](research/README.md)** —— Licence analysis of 19 related GitHub repositories (reproducible, with evidence)
-- 📋 **[Quality baseline](QUALITY_BASELINE.html)** —— The bar we hold ourselves to
+- 📋 **[Quality baseline](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/quality-baseline/)** — The bar we hold ourselves to, including failures
 - 🤝 **[Contributing](CONTRIBUTING.md)** —— Corrections, missing citations and translations are all welcome
 - ❓ **[FAQ](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/faq/)**
 
@@ -83,8 +83,12 @@ Everything runs locally in your browser — **no sign-up, no data upload, no rea
 **Not public**: the complete verse corpus, the kaoke/dingfen algorithm, the commercial source code.
 These are the core of the commercial product; publishing them would leave no room for independent developers to make a living.
 
-This repository is licensed under **PolyForm Noncommercial 1.0.0**:
-free to read, copy, modify and use for research and personal use — **not for commercial purposes**.
+**Code is MIT, documentation is CC BY 4.0 — both may be used commercially.**
+
+Use the code freely. Republish the docs freely. The only requirement is
+**attribution**. We do not need a licence to protect anything: the real
+commercial core (the complete verse corpus, the kaoke algorithm, the
+application source) is not in this repository at all.
 
 The commercial edition and full functionality live at —
 <a href="https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link">tiebanshenshuapp.com</a>
@@ -227,7 +231,7 @@ For security reports, see [SECURITY.md](SECURITY.md).
 A: No. We include only a **very small number** of attributed public excerpts (cumulative cap: 30). The complete corpus is a private commercial asset.
 
 **Q: Can I use this code commercially?**
-A: No. Our own new code is under **PolyForm Noncommercial 1.0.0** (source-available, noncommercial), and our documentation is under **CC BY-NC 4.0**. Note this is **Source Available**, not an OSI-approved open source licence.
+A: Yes. Code is **MIT**, documentation is **CC BY 4.0** — commercial use is allowed with attribution. See the licence section below.
 
 **Q: How does this relate to the official website?**
 A: https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link is the sole official entry point for the full commercial service. This repository is an independent knowledge and research project — it is neither the commercial edition nor a second divination site.
@@ -262,12 +266,12 @@ More in the [FAQ](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/faq/).
 
 | Content | Licence | Commercial use |
 |---|---|---|
-| Our own code (`demo/`, `scripts/`) | [PolyForm Noncommercial 1.0.0](LICENSE) | ❌ Not permitted |
-| Our own documentation (`docs/`, README) | [CC BY-NC 4.0](LICENSE-DOCS) | ❌ Not permitted |
+| Our own code (`demo/`, `scripts/`, `src/`) | [MIT](LICENSE) | ✅ Allowed, keep the noticed |
+| Our own documentation (`src/content/docs/`, README) | [CC BY 4.0](LICENSE-DOCS) | ✅ Allowed, attribution required |
 | Qing-era public-domain classical text | Public domain | ✅ Free to use |
 | Third-party material | See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) | Per its original licence |
 
-> **Important**: Our own new work is released as **Source Available** (source public, noncommercial licence). It is **not** OSI-approved open source. Licences such as MIT, Apache, and GPL permit commercial use; this project does not use them.
+> **Note**: Code is **MIT**, documentation is **CC BY 4.0** — both are standard, recognised licences that permit commercial use. The only obligation is attribution. We claim no exclusive rights over public-domain classical text.
 >
 > Public-domain classical text is not itself copyrightable, and we claim no exclusive rights over it.
 
