@@ -106,6 +106,14 @@ export default defineConfig({
       customCss: ['./src/styles/custom.css'],
       social: [
         { icon: 'github', label: 'GitHub', href: 'https://github.com/tiebanshenshuapp-bot/tiebanshenshu' },
+        // 顶栏给一个显眼的官网入口。当前站是免费公开研究内容，
+        // 完整命书/考刻定分在官网 —— 让访客知道下一步去哪，
+        // 而不是读完就走。
+        {
+          icon: 'external',
+          label: '官方网站 · 完整版',
+          href: 'https://tiebanshenshuapp.com?utm_source=docs&utm_medium=header&utm_campaign=tieban_community',
+        },
       ],
       head: [
         {
