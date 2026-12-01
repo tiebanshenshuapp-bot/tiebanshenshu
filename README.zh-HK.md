@@ -1,16 +1,17 @@
 <p align="center">
-  <img src="assets/brand/banner.png" alt="鐵板神數軟件 · Tieban Shenshu Community Edition" width="100%">
+  <img src="assets/brand/banner.png" alt="鐵板神數 · 公開研究知識庫" width="100%">
 </p>
 
-<h1 align="center">鐵板神數軟件</h1>
-<p align="center"><strong>Tieban Shenshu Community Edition</strong></p>
+<h1 align="center">鐵板神數 · 公開研究知識庫</h1>
 
 <p align="center">
-  <a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/releases"><img src="https://img.shields.io/github/v/release/tiebanshenshuapp-bot/tiebanshenshu?label=release&color=855c1e" alt="Release"></a>
-  <a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20NC%201.0.0-9d2933" alt="License"></a>
-  <a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/actions"><img src="https://img.shields.io/github/actions/workflow/status/tiebanshenshuapp-bot/tiebanshenshu/ci.yml?label=CI" alt="CI"></a>
-  <a href="https://tiebanshenshuapp-bot.github.io/tiebanshenshu/tools/"><img src="https://img.shields.io/badge/web%20tools-7-2f6b3a" alt="Web tools"></a>
-  <a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/stargazers"><img src="https://img.shields.io/github/stars/tiebanshenshuapp-bot/tiebanshenshu?style=social" alt="Stars"></a>
+<strong>52 篇四語文件，每個講法都標明證據層級 ——<br>邊啲係古籍原文、邊啲只係師傳說法、邊啲到今日都未有答案。</strong>
+</p>
+
+<p align="center">
+  <a href="https://tiebanshenshuapp-bot.github.io/tiebanshenshu/"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%B7%9A%E9%96%B1%E8%AE%80-%E5%85%8D%E8%A3%9D%E5%8D%B3%E7%9C%8B-855c1e" alt="read"></a>
+  <a href="https://tiebanshenshuapp-bot.github.io/tiebanshenshu/tools/"><img src="https://img.shields.io/badge/7%20%E5%80%8B%E5%B7%A5%E5%85%B7-%E5%9C%96%E8%A6%BD%E5%99%A8%E5%85%A7%E5%9F%B7%E8%A1%8C-2f6b3a" alt="tools"></a>
+  <a href="https://tiebanshenshuapp-bot.github.io/tiebanshenshu/"><img src="https://img.shields.io/badge/4%20%E8%AA%9E%E8%A8%80-%E7%B0%A1%2F%E6%B8%AF%2F%E5%8F%B0%2FEN-4a6fa5" alt="langs"></a>
 </p>
 
 <p align="center">
@@ -21,30 +22,80 @@
 </p>
 
 <p align="center">
-  52 篇四語文件 · 6 個教學指令 · 26 項單元測試 · 6 項 CI 檢查
+  <a href="https://tiebanshenshuapp-bot.github.io/tiebanshenshu/"><strong>→ 即刻打開知識庫</strong></a>　·　
+  <a href="https://tiebanshenshuapp-bot.github.io/tiebanshenshu/paipan/"><strong>→ 免費四柱排盤</strong></a>
 </p>
-
-🌐 **線上知識庫（GitHub Pages）**：[立即閱讀](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/) —— 四語 25 頁，無需克隆倉庫。
 
 ---
 
-## 六大入口
+## 為咩要做呢個倉庫
 
-| | 入口 | 說明 |
+> 網上講鐵板神數嘅內容，九成都係重複同樣三句：
+>
+> 「邵雍親傳」「帝王秘傳」「準確率極高」。
+
+**呢三句都冇史料支持。**
+
+我哋唔做第四個複讀機。呢個倉庫淨係做一件事：
+將每個講法拆開，標清楚佢嘅證據嚟自邊度 ——
+係古籍原文、係民間師傳、係學術討論，定係我哋自己嘅推測。
+
+舉個例。你見到嘅「鐵板神數」呢個名，喺清代文獻裏面寫做「鐵版神數」。
+「版」同「板」邊個啱，歷代抄本都唔一致。呢種細節唔會令你算命更準，
+但會決定你讀到嘅嘢到底可唔可信。
+
+---
+
+## 你可以拎到咩
+
+| | 內容 | 說明 |
 |---|---|---|
-| 📖 | **[入門總覽](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/)** | 鐵板神數是甚麼、與八字的區別、源流哪些清楚哪些不清楚 |
-| 🔤 | **[術語表](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/glossary/)** | 考刻 / 定分 / 條文 / 太玄數，每條標註**證據層級** |
-| 🛠 | **[網頁教學工具](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/tools/)** | **無需安裝**，瀏覽器直接算：干支 / 甲子 / 術語 / 編號校驗 / 引用 / 繁簡 / 干支關係 |
-| 💻 | **[命令列工具](demo/README.md)** | 零依賴 Python，7 個指令，可離線批次呼叫 |
-| 📚 | **[源流與爭議](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/history/)** | 時間線、楊慎的批評、哪些問題至今無解 |
-| 🔬 | **[研究方法](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/research-methods/)** | 我們的判斷標準、引用規範、如何評價我們的可信度 |
-| 🌍 | **[公開項目調查](research/README.md)** | 19 個 GitHub 相關項目的許可分析（可重現） |
+| 📖 | **[入門總覽](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/)** | 鐵板神數係咩、同八字嘅分別、源流邊啲清楚邊啲唔清楚 |
+| 🔤 | **[術語索引](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/glossary/)** | 考刻 / 定分 / 條文 / 太玄數 —— 每條標明**證據層級** |
+| 📚 | **[源流與爭議](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/history/)** | 時間線、楊慎《升庵集》嘅原始批評、邊啲問題到今日都未有答案 |
+| ✅ | **[準唔準？一個誠實嘅分析](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/accuracy/)** | 巴納姆效應、確認偏誤、考刻嘅後事擬合 —— 唔吹亦唔踩 |
+| 🔬 | **[研究方法](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/research-methods/)** | 我哋嘅判斷標準、引用規範、你自己點驗我哋 |
+| 💻 | **[命令列工具](demo/README.md)** | 零依賴 Python，可離線批量調用 |
+
+## 你可以直接用，唔使裝任何嘢
+
+| | 工具 | 做到咩 |
+|---|---|---|
+| 🔯 | **[四柱排盤](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/paipan/)** | 輸入公曆生日 + 時辰 + 出生地，自動算年月日時四柱、真太陽時校正、地支藏干、十神。**兩種時間口徑都擺出嚟**等你自已取捨 |
+| 🛠 | **[七個教學工具](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/tools/)** | 公曆年轉干支 / 六十甲子查詢 / 術語檢索 / 條文編號格式校驗 / 文獻引用生成 / 繁簡對照 / 干支關係 |
+
+全部喺瀏覽器本機執行 —— **唔使註冊、唔上傳任何資料、唔問真實姓名**。
+
+---
+
+## 想再深入啲
+
+- 🌍 **[公開項目調查](research/README.md)** —— 19 個 GitHub 相關倉庫嘅許可證分析（可複現，附證據）
+- 📋 **[質量標準](QUALITY_BASELINE.html)** —— 我哋俾自己定嘅門檻
+- 🤝 **[參與貢獻](CONTRIBUTING.md)** —— 糾錯、補文獻出處、貢獻譯文都歡迎
+- ❓ **[常見問題](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hk/faq/)**
+
+---
+
+## 邊界說明（講清楚先，免得誤會）
+
+**公開嘅**：術語解釋、歷史源流、研究方法、公開曆法換算（四柱、干支）。
+**唔公開嘅**：完整條文庫、考刻定分算法、商業軟件源碼。
+呢啲屬於商業產品嘅核心，公開咗就冇獨立開發者可以靠佢搵食。
+
+本倉庫採用 **PolyForm Noncommercial 1.0.0**：
+可以自由閱讀、複製、修改、用於研究同個人使用，**不可用於商業目的**。
+
+商業版本同完整功能見官網 ——
+<a href="https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link">tiebanshenshuapp.com</a>
+（一句話講清楚就夠，唔喺呢度賣嘢）。
+
+---
 
 <p align="center">
-  <a href="https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link"><strong>官方網站</strong></a> ｜
-  <a href="https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=trial_cta"><strong>免費試算</strong></a> ｜
-  <a href="CONTRIBUTING.md">參與貢獻</a> ｜
-  <a href="docs/zh-hk/faq.md">常見問題</a>
+<sub>如果呢個倉庫幫你少走一次冤枉路，<br>
+<a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/stargazers"><strong>點一個 ⭐</strong></a>
+係最好嘅支持 —— 佢可以令更多真正想研究嘅人搵到呢度。</sub>
 </p>
 
 ---

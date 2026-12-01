@@ -314,7 +314,12 @@ def check_file(path: Path, root: Path, rep: Report):
         return
 
     # 3. 自有品牌资源目录
-    allowed_asset_dirs = ("assets/brand", "assets/social-preview", "assets/screenshots")
+    # public/brand 是这些品牌图在站点构建时的发布副本（同一批文件，
+    # 内容与 assets/brand 完全一致，来源同样可通过 git 历史追溯）。
+    allowed_asset_dirs = (
+        "assets/brand", "assets/social-preview", "assets/screenshots",
+        "public/brand",
+    )
     if any(rel_posix.startswith(d) for d in allowed_asset_dirs) and \
        path.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp", ".svg"}:
         rep.info(rel, "自有品牌资源（来源可通过 git 历史追溯）")

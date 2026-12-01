@@ -1,50 +1,101 @@
 <p align="center">
-  <img src="assets/brand/banner.png" alt="Tieban Shenshu Community Edition" width="100%">
+  <img src="assets/brand/banner.png" alt="Tieban Shenshu · Open Research Knowledge Base" width="100%">
 </p>
 
-<h1 align="center">Tieban Shenshu</h1>
-<p align="center"><strong>Tieban Shenshu Community Edition</strong></p>
+<h1 align="center">Tieban Shenshu · Open Research Knowledge Base</h1>
 
 <p align="center">
-  <a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/releases"><img src="https://img.shields.io/github/v/release/tiebanshenshuapp-bot/tiebanshenshu?label=release&color=855c1e" alt="Release"></a>
-  <a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20NC%201.0.0-9d2933" alt="License"></a>
-  <a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/actions"><img src="https://img.shields.io/github/actions/workflow/status/tiebanshenshuapp-bot/tiebanshenshu/ci.yml?label=CI" alt="CI"></a>
-  <a href="https://tiebanshenshuapp-bot.github.io/tiebanshenshu/tools/"><img src="https://img.shields.io/badge/web%20tools-7-2f6b3a" alt="Web tools"></a>
-  <a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/stargazers"><img src="https://img.shields.io/github/stars/tiebanshenshuapp-bot/tiebanshenshu?style=social" alt="Stars"></a>
+<strong>52 documents in 4 languages. Every claim is labelled with its evidence tier —<br>what comes from primary sources, what is merely oral tradition, and what remains unresolved.</strong>
+</p>
+
+<p align="center">
+  <a href="https://tiebanshenshuapp-bot.github.io/tiebanshenshu/"><img src="https://img.shields.io/badge/Read%20Online-No%20install-855c1e" alt="read"></a>
+  <a href="https://tiebanshenshuapp-bot.github.io/tiebanshenshu/tools/"><img src="https://img.shields.io/badge/7%20Tools-Runs%20in%20browser-2f6b3a" alt="tools"></a>
+  <a href="https://tiebanshenshuapp-bot.github.io/tiebanshenshu/"><img src="https://img.shields.io/badge/4%20Languages-ZH%2FHK%2FTW%2FEN-4a6fa5" alt="langs"></a>
 </p>
 
 <p align="center">
   <a href="README.md">简体中文</a> ｜
-  <a href="README.zh-HK.md">繁體中文 (HK/MO)</a> ｜
-  <a href="README.zh-TW.md">正體中文 (TW)</a> ｜
+  <a href="README.zh-HK.md">繁體中文（香港／澳門）</a> ｜
+  <a href="README.zh-TW.md">正體中文（台灣）</a> ｜
   <strong>English</strong>
 </p>
 
 <p align="center">
-  52 documents in 4 languages · 6 CLI commands · 26 unit tests · 6 CI jobs
+  <a href="https://tiebanshenshuapp-bot.github.io/tiebanshenshu/"><strong>→ Open the knowledge base</strong></a>　·　
+  <a href="https://tiebanshenshuapp-bot.github.io/tiebanshenshu/paipan/"><strong>→ Free Four Pillars chart</strong></a>
 </p>
-
-🌐 **Online knowledge base (GitHub Pages)**: [read now](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/) — 25 pages in 4 languages, no clone needed.
 
 ---
 
-## Six entry points
+## Why this repository exists
 
-| | Entry | What it is |
+> Ninety percent of what is written online about Tieban Shenshu repeats the same three lines:
+>
+> "Passed down by Shao Yong himself." "A secret of the emperors." "Extremely accurate."
+
+**None of those three has documentary support.**
+
+We are not the fourth parrot. This repository does one thing:
+it takes each claim apart and labels where the evidence comes from —
+a primary source, oral tradition, academic discussion, or our own inference.
+
+For example: the name you see, 鐵板神數, appears in Qing-dynasty texts as 鐵版神數.
+Whether 版 or 板 is correct varies across surviving copies. That detail will not make
+a reading more accurate — but it determines whether what you are reading can be trusted.
+
+---
+
+## What you get
+
+| | Content | Description |
 |---|---|---|
-| 📖 | **[Overview](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/)** | What Tieban Shenshu is, how it differs from BaZi, what is known vs unknown |
-| 🔤 | **[Glossary](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/glossary/)** | *Kaoke*, *dingfen*, *tiaowen*, *taixuan* — each labelled by **evidence level** |
-| 🛠 | **[Web tools](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/tools/)** | **No installation** — runs in your browser: ganzhi / 60-cycle / terms / ID check / citation / script diff / relations |
-| 💻 | **[CLI tools](demo/README.md)** | Zero-dependency Python, 7 commands, scriptable offline |
-| 📚 | **[History & debates](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/history/)** | Timeline, Yang Shen's criticism, open questions |
-| 🔬 | **[Research methods](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/research-methods/)** | How we judge, how we cite, how to evaluate our credibility |
-| 🌍 | **[Public project survey](research/README.md)** | Licence analysis of 19 related GitHub projects (reproducible) |
+| 📖 | **[Overview](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/)** | What Tieban Shenshu is, how it differs from Bazi, and which origin claims hold up |
+| 🔤 | **[Glossary](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/glossary/)** | Kaoke / Dingfen / Tiaowen / Taixuan numbers — each with an **evidence tier** |
+| 📚 | **[Origins and disputes](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/history/)** | Timeline, Yang Shen's original criticism in *Sheng'an Ji*, and what remains unresolved |
+| ✅ | **[Is it accurate? An honest analysis](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/accuracy/)** | Barnum effect, confirmation bias, post-hoc fitting in kaoke — neither hype nor dismissal |
+| 🔬 | **[Research methods](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/research-methods/)** | Our criteria, citation rules, and how to check us yourself |
+| 💻 | **[Command-line tools](demo/README.md)** | Zero-dependency Python, works offline in batch |
+
+## Use it right now, nothing to install
+
+| | Tool | What it does |
+|---|---|---|
+| 🔯 | **[Four Pillars chart](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/paipan/)** | Enter a Gregorian date, time and birthplace to get the year/month/day/hour pillars, true-solar-time correction, hidden stems and Ten Gods. **Both time conventions are shown** so you can judge for yourself |
+| 🛠 | **[Seven teaching tools](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/tools/)** | Year to ganzhi / 60-cycle lookup / term search / verse-number format check / citation generator / simplified-traditional conversion / ganzhi relations |
+
+Everything runs locally in your browser — **no sign-up, no data upload, no real name required**.
+
+---
+
+## Going further
+
+- 🌍 **[Public project survey](research/README.md)** —— Licence analysis of 19 related GitHub repositories (reproducible, with evidence)
+- 📋 **[Quality baseline](QUALITY_BASELINE.html)** —— The bar we hold ourselves to
+- 🤝 **[Contributing](CONTRIBUTING.md)** —— Corrections, missing citations and translations are all welcome
+- ❓ **[FAQ](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/faq/)**
+
+---
+
+## Scope, stated up front
+
+**Public**: terminology, historical origins, research methods, public calendar conversion (Four Pillars, ganzhi).
+**Not public**: the complete verse corpus, the kaoke/dingfen algorithm, the commercial source code.
+These are the core of the commercial product; publishing them would leave no room for independent developers to make a living.
+
+This repository is licensed under **PolyForm Noncommercial 1.0.0**:
+free to read, copy, modify and use for research and personal use — **not for commercial purposes**.
+
+The commercial edition and full functionality live at —
+<a href="https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link">tiebanshenshuapp.com</a>
+(one line is enough; we are not selling here).
+
+---
 
 <p align="center">
-  <a href="https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link"><strong>Official website</strong></a> ｜
-  <a href="https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=trial_cta"><strong>Free trial</strong></a> ｜
-  <a href="CONTRIBUTING.md">Contributing</a> ｜
-  <a href="docs/en/faq.md">FAQ</a>
+<sub>If this repository saved you a wrong turn,<br>
+<a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/stargazers"><strong>a ⭐ is the best support</strong></a>
+— it helps the people who genuinely want to research this find their way here.</sub>
 </p>
 
 ---

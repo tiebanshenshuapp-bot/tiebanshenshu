@@ -2,6 +2,37 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
+const SITE = 'https://tiebanshenshuapp-bot.github.io/tiebanshenshu';
+
+const ORG_JSON_LD = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': SITE + '/#org',
+      name: '铁板神数公开研究社区',
+      alternateName: ['Tieban Shenshu Community', '鐵板神數公開研究社群'],
+      url: SITE + '/',
+      logo: SITE + '/brand/logo.png',
+      sameAs: ['https://github.com/tiebanshenshuapp-bot/tiebanshenshu'],
+    },
+    {
+      '@type': 'WebSite',
+      '@id': SITE + '/#website',
+      url: SITE + '/',
+      name: '铁板神数 · 公开研究知识库',
+      description: '铁板神数公开研究资料：术语索引、历史源流、研究方法与免费在线排盘工具。每个说法都标注证据层级。',
+      inLanguage: ['zh-Hans', 'zh-HK', 'zh-TW', 'en'],
+      publisher: { '@id': SITE + '/#org' },
+      potentialAction: {
+        '@type': 'SearchAction',
+        target: { '@type': 'EntryPoint', urlTemplate: SITE + '/?q={search_term_string}' },
+        'query-input': 'required name=search_term_string',
+      },
+    },
+  ],
+};
+
 // 铁板神数全球知识库 · Astro + Starlight
 // 采用成熟方案，不自造文档框架。
 export default defineConfig({
@@ -76,6 +107,28 @@ export default defineConfig({
         {
           tag: 'meta',
           attrs: { name: 'author', content: 'Tieban Shenshu Community' },
+        },
+        // 社交分享预览图。没有这张图时，任何人把链接贴到微信 / X / Discord
+        // 都是一张白卡，点击率断崖式下跌。
+        { tag: 'meta', attrs: { property: 'og:image', content: SITE + '/brand/social-preview.png' } },
+        { tag: 'meta', attrs: { property: 'og:image:width', content: '1280' } },
+        { tag: 'meta', attrs: { property: 'og:image:height', content: '640' } },
+        { tag: 'meta', attrs: { property: 'og:image:alt', content: '铁板神数公开研究知识库' } },
+        { tag: 'meta', attrs: { property: 'og:type', content: 'website' } },
+        { tag: 'meta', attrs: { property: 'og:site_name', content: '铁板神数 · 公开研究知识库' } },
+        { tag: 'meta', attrs: { property: 'og:locale', content: 'zh_CN' } },
+        { tag: 'meta', attrs: { property: 'og:locale:alternate', content: 'zh_HK' } },
+        { tag: 'meta', attrs: { property: 'og:locale:alternate', content: 'zh_TW' } },
+        { tag: 'meta', attrs: { property: 'og:locale:alternate', content: 'en_US' } },
+        { tag: 'meta', attrs: { name: 'twitter:card', content: 'summary_large_image' } },
+        { tag: 'meta', attrs: { name: 'twitter:image', content: SITE + '/brand/social-preview.png' } },
+        // JSON-LD：不是为了富摘要，是为了让 ChatGPT / Perplexity 这类
+        // AI 抓取时能读到结构化的「这是什么站、谁做的、有多少内容」。
+        // 本站核心卖点是「证据层级」，这正是 AI 最需要又最缺的信息。
+        {
+          tag: 'script',
+          attrs: { type: 'application/ld+json' },
+          content: JSON.stringify(ORG_JSON_LD),
         },
         {
           // Pagefind 首次搜索要现场下载 215KB（含 55KB WASM）并编译，
