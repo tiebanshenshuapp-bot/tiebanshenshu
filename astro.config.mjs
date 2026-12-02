@@ -73,6 +73,8 @@ export default defineConfig({
           items: [
             { label: '怎么算', translations: { 'zh-HK': '怎麼算', 'zh-TW': '怎麼算', en: 'How it is calculated' }, slug: 'how-to-calculate' },
             { label: '考刻定分', translations: { 'zh-HK': '考刻定分', 'zh-TW': '考刻定分', en: 'Kaoke and dingfen' }, slug: 'kaoke' },
+            { label: '六亲怎么看', translations: { 'zh-HK': '六親怎麼看', 'zh-TW': '六親怎麼看', en: 'Reading the six relations' }, slug: 'liuqin' },
+            { label: '怎么取数', translations: { 'zh-HK': '怎麼取數', 'zh-TW': '怎麼取數', en: 'Deriving the numbers' }, slug: 'qishu' },
             { label: '12000 条是什么', translations: { 'zh-HK': '12000 條是什麼', 'zh-TW': '12000 條是什麼', en: 'The verse corpus' }, slug: 'tiaowen-12000' },
             { label: '命书怎么看', translations: { 'zh-HK': '命書怎麼看', 'zh-TW': '命書怎麼看', en: 'Reading a report' }, slug: 'reading-a-report' },
           ],
