@@ -92,6 +92,7 @@ jobs:
 
           # 4) 首页 SEO 三要素
           H=$(curl -sS --max-time 25 "$BASE/" || true)
+          printf '%s' "$H" > /tmp/home.html
           [ -n "$(grep -o '<link rel="canonical"' /tmp/home.html)" ] \
             && echo "| canonical | OK |" >> $GITHUB_STEP_SUMMARY \
             || { echo "| canonical | MISSING |" >> $GITHUB_STEP_SUMMARY; echo "::error::首页缺 canonical"; FAIL=1; }
