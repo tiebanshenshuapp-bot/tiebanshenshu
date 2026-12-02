@@ -47,10 +47,14 @@ jobs:
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "| 项 | 数量 |" >> $GITHUB_STEP_SUMMARY
           echo "|---|---|" >> $GITHUB_STEP_SUMMARY
-          for lang in zh-hans zh-hk zh-tw en; do
-            n=$(ls docs/$lang/*.md 2>/dev/null | wc -l)
-            echo "| docs/$lang | $n 篇 |" >> $GITHUB_STEP_SUMMARY
+          # 站点已迁移到 Astro + Starlight，真实发布内容在 src/content/docs/。
+          # 旧 Jekyll 目录 docs/ 已归档不再参与构建，统计它只会得到过时数据。
+          echo "| 简体（根 locale） | $(ls src/content/docs/*.md 2>/dev/null | wc -l) 篇 |" >> $GITHUB_STEP_SUMMARY
+          for lang in zh-hk zh-tw en; do
+            n=$(ls src/content/docs/$lang/*.md 2>/dev/null | wc -l)
+            echo "| $lang | $n 篇 |" >> $GITHUB_STEP_SUMMARY
           done
+          echo "| 旧 docs/ 目录（已归档，不参与构建） | $(ls docs/*/*.md 2>/dev/null | wc -l) 篇 |" >> $GITHUB_STEP_SUMMARY
           echo "| 四语 README | $(ls README*.md | wc -l) 个 |" >> $GITHUB_STEP_SUMMARY
           echo "| 单元测试 | $(grep -c 'def test_' demo/tests/test_tools.py) 个 |" >> $GITHUB_STEP_SUMMARY
           echo "| 公开条文示例 | $(ls samples/authorized-excerpts/*.md 2>/dev/null | wc -l) 条 |" >> $GITHUB_STEP_SUMMARY
