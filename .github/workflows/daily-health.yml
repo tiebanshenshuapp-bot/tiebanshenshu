@@ -46,6 +46,91 @@ jobs:
       # 自包含脚本维持三个入口（页脚链接 / 首页文章区块 / 导航项）。
       # 其它工位的清理、重构、回滚作业有可能把它们删掉，且不会通知本工位。
       # 这里每天查一次：标记消失即报错，让问题在当天暴露而不是几周后才发现。
+      - name: SEO 健康巡检
+        run: |
+          set -uo pipefail
+          echo "### SEO 健康" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "| 项 | 结果 |" >> $GITHUB_STEP_SUMMARY
+          echo "|---|---|" >> $GITHUB_STEP_SUMMARY
+
+          BASE="https://docs.tiebanshenshuapp.com"
+          FAIL=0
+
+          # 1) sitemap 可达 + URL 数
+          SM=$(curl -sS --max-time 25 "$BASE/sitemap-0.xml" || true)
+          N=$(printf '%s' "$SM" | grep -o "<loc>" | wc -l)
+          if [ "$N" -ge 60 ]; then
+            echo "| sitemap-0.xml | OK - $N 个 URL |" >> $GITHUB_STEP_SUMMARY
+          else
+            echo "| sitemap-0.xml | BAD - 只有 $N 个 URL |" >> $GITHUB_STEP_SUMMARY
+            echo "::error::sitemap URL 数异常：$N（期望 >= 60）"
+            FAIL=1
+          fi
+
+          # 2) sitemap 不应包含重定向页/404
+          BAD=$(printf '%s' "$SM" | grep -oE "<loc>[^<]*(.html|/zh-hans/|404)[^<]*</loc>" | head -3 || true)
+          if [ -z "$BAD" ]; then
+            echo "| sitemap 纯净度 | OK - 无重定向页 |" >> $GITHUB_STEP_SUMMARY
+          else
+            echo "| sitemap 纯净度 | BAD - 混入重定向页 |" >> $GITHUB_STEP_SUMMARY
+            echo "::error::sitemap 混入不该收录的 URL：$BAD"
+            FAIL=1
+          fi
+
+          # 3) robots.txt 指向正确 sitemap
+          RB=$(curl -sS --max-time 15 "$BASE/robots.txt" || true)
+          if printf '%s' "$RB" | grep -q "Sitemap: $BASE/sitemap.xml"; then
+            echo "| robots.txt | OK |" >> $GITHUB_STEP_SUMMARY
+          else
+            echo "| robots.txt | BAD - sitemap 指向错误 |" >> $GITHUB_STEP_SUMMARY
+            echo "::error::robots.txt 的 Sitemap 未指向 $BASE/sitemap.xml"
+            FAIL=1
+          fi
+
+          # 4) 首页 SEO 三要素
+          H=$(curl -sS --max-time 25 "$BASE/" || true)
+          [ -n "$(printf '%s' "$H" | grep -o '<link rel="canonical"')" ] \
+            && echo "| canonical | OK |" >> $GITHUB_STEP_SUMMARY \
+            || { echo "| canonical | MISSING |" >> $GITHUB_STEP_SUMMARY; echo "::error::首页缺 canonical"; FAIL=1; }
+
+          [ -n "$(printf '%s' "$H" | grep -o 'og:image')" ] \
+            && echo "| og:image | OK |" >> $GITHUB_STEP_SUMMARY \
+            || { echo "| og:image | MISSING |" >> $GITHUB_STEP_SUMMARY; echo "::error::首页缺 og:image（分享会变白卡）"; FAIL=1; }
+
+          HRE=$(printf '%s' "$H" | grep -o 'hreflang=' | wc -l)
+          if [ "$HRE" -ge 5 ]; then
+            echo "| hreflang | OK - $HRE 个 |" >> $GITHUB_STEP_SUMMARY
+          else
+            echo "| hreflang | BAD - 只有 $HRE 个 |" >> $GITHUB_STEP_SUMMARY
+            echo "::error::hreflang 不足：$HRE（期望 >= 5）"
+            FAIL=1
+          fi
+
+          # 5) JSON-LD
+          [ -n "$(printf '%s' "$H" | grep -o 'application/ld+json')" ] \
+            && echo "| JSON-LD | OK |" >> $GITHUB_STEP_SUMMARY \
+            || { echo "| JSON-LD | MISSING |" >> $GITHUB_STEP_SUMMARY; echo "::error::首页缺 JSON-LD"; FAIL=1; }
+
+          # 6) feed.json（官网首页区块依赖）
+          if curl -sf --max-time 20 "$BASE/feed.json" -o /tmp/f.json; then
+            FN=$(python3 -c "import json;print(len(json.load(open('/tmp/f.json')).get('articles',[])))" 2>/dev/null || echo 0)
+            if [ "$FN" -ge 3 ]; then
+              echo "| feed.json | OK - $FN 篇 |" >> $GITHUB_STEP_SUMMARY
+            else
+              echo "| feed.json | BAD - 数据不足 |" >> $GITHUB_STEP_SUMMARY
+              echo "::error::feed.json 文章数不足（$FN），官网首页区块会不渲染"
+              FAIL=1
+            fi
+          else
+            echo "| feed.json | UNREACHABLE |" >> $GITHUB_STEP_SUMMARY
+            echo "::error::feed.json 不可达"
+            FAIL=1
+          fi
+
+          echo "" >> $GITHUB_STEP_SUMMARY
+          exit $FAIL
+
       - name: 官网互通标记监测（KB 三入口是否仍在）
         run: |
           set -uo pipefail
