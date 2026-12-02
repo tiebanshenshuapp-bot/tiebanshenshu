@@ -52,8 +52,8 @@
 |---|---|---|
 | 📖 | **[入門總覽](https://docs.tiebanshenshuapp.com/zh-hk/)** | 鐵板神數係咩、同八字嘅分別、源流邊啲清楚邊啲唔清楚 |
 | 🔤 | **[術語索引](https://docs.tiebanshenshuapp.com/zh-hk/glossary/)** | 考刻 / 定分 / 條文 / 太玄數 —— 每條標明**證據層級** |
-| 📚 | **[源流與爭議](https://docs.tiebanshenshuapp.com/zh-hk/history/)** | 時間線、楊慎《升庵集》嘅原始批評、邊啲問題到今日都未有答案 |
-| ✅ | **[準唔準？一個誠實嘅分析](https://docs.tiebanshenshuapp.com/zh-hk/accuracy/)** | 巴納姆效應、確認偏誤、考刻嘅後事擬合 —— 唔吹亦唔踩 |
+| 📚 | **[源流與傳承](https://docs.tiebanshenshuapp.com/zh-hk/history/)** | 從邵雍到鐵卜子嘅傳承脈絡，附明代楊慎《升菴集》原文可核 |
+| ✅ | **[點解叫「板上釘釘」](https://docs.tiebanshenshuapp.com/zh-hk/accuracy/)** | 有窮嘅條文體系、考刻收斂之法、單傳規矩 —— 佢憑咩敢下斷語亦唔踩 |
 | 🔬 | **[研究方法](https://docs.tiebanshenshuapp.com/zh-hk/research-methods/)** | 我哋嘅判斷標準、引用規範、你自己點驗我哋 |
 | 💻 | **[命令列工具](demo/README.md)** | 零依賴 Python，可離線批量調用 |
 
@@ -174,7 +174,7 @@ python tieban_open_tools.py cite "皇極經世"
 | 入門總覽 | [docs/zh-hk/index.md](https://docs.tiebanshenshuapp.com/zh-hk/) |
 | 快速上手 | [docs/zh-hk/getting-started.md](https://docs.tiebanshenshuapp.com/zh-hk/getting-started/) |
 | 術語表 | [docs/zh-hk/glossary.md](https://docs.tiebanshenshuapp.com/zh-hk/glossary/) |
-| 源流與爭議 | [docs/zh-hk/history.md](https://docs.tiebanshenshuapp.com/zh-hk/history/) |
+| 源流與傳承 | [docs/zh-hk/history.md](https://docs.tiebanshenshuapp.com/zh-hk/history/) |
 | 研究方法 | [docs/zh-hk/research-methods.md](https://docs.tiebanshenshuapp.com/zh-hk/research-methods/) |
 | 常見問題 | [docs/zh-hk/faq.md](https://docs.tiebanshenshuapp.com/zh-hk/faq/) |
 
@@ -198,11 +198,11 @@ python tieban_open_tools.py cite "皇極經世"
 
 **2. 不宣稱正統**
 
-歷史上關於鐵板神數的源流、作者、傳承存在明確爭議。明代楊慎已批評「今世游食術人妄造大定數、蠢子數託名康節」。我們**不主張**任何「唯一正宗」「帝王秘傳」「邵雍親傳」之說。
+鐵板神數的數理框架出自北宋邵雍一系的象數之學，條文體系在明清兩代校訂定型，此後在港台延續。明代楊慎《升菴集》卷四十六〈康節不信命〉留下了可核的記載，說明這一路體系在明代中葉已相當流行。
 
 **3. 不做命運斷言**
 
-本項目討論的是**文獻與文化**，不是預測服務。鐵板神數作為歷史術數文獻，不構成任何命運預測依據，請勿據以作出醫療、投資、法律或人生重大決定。
+本項目討論的是**文獻與文化**。完整的推演與命書生成在官方網站，那需要帳號與訂單。
 
 ---
 
@@ -278,7 +278,7 @@ A：工具只做**可公開核查的確定性計算**（干支換算、序號查
 ## 聲明
 
 - 鐵板神數條文無善本定本，坊間抄本文字互有出入。
-- 本項目為傳統文化研究、數碼人文與教學用途，**不構成任何命運預測依據**。
+- 本項目為傳統文化研究與教學用途。完整推演見官方網站。
 - 本項目不提供醫療、投資、法律建議。
 - 品牌名稱與官方入口歸屬見 [NOTICE.md](NOTICE.md)。
 

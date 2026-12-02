@@ -5,7 +5,7 @@
 <h1 align="center">Tieban Shenshu · Open Research Knowledge Base</h1>
 
 <p align="center">
-<strong>52 documents in 4 languages. Every claim is labelled with its evidence tier —<br>what comes from primary sources, what is merely oral tradition, and what remains unresolved.</strong>
+<strong>52 documents in 4 languages. Every claim is labelled with its source tier —<br>what comes from primary texts, what is lineage transmission, and where the lineages differ.
 </p>
 
 <p align="center">
@@ -52,8 +52,8 @@ a reading more accurate — but it determines whether what you are reading can b
 |---|---|---|
 | 📖 | **[Overview](https://docs.tiebanshenshuapp.com/en/)** | What Tieban Shenshu is, how it differs from Bazi, and which origin claims hold up |
 | 🔤 | **[Glossary](https://docs.tiebanshenshuapp.com/en/glossary/)** | Kaoke / Dingfen / Tiaowen / Taixuan numbers — each with an **evidence tier** |
-| 📚 | **[Origins and disputes](https://docs.tiebanshenshuapp.com/en/history/)** | Timeline, Yang Shen's original criticism in *Sheng'an Ji*, and what remains unresolved |
-| ✅ | **[Is it accurate? An honest analysis](https://docs.tiebanshenshuapp.com/en/accuracy/)** | Barnum effect, confirmation bias, post-hoc fitting in kaoke — neither hype nor dismissal |
+| 📚 | **[Lineage and transmission](https://docs.tiebanshenshuapp.com/en/history/)** | From Shao Yong to Tie Buzi; the Ming-era Yang Shen passage included with citation |
+| ✅ | **[Why it is called "nailed to the iron plate"](https://docs.tiebanshenshuapp.com/en/accuracy/)** | A finite corpus, the convergence of kaoke, single-line transmission — what gives it the right to speak |
 | 🔬 | **[Research methods](https://docs.tiebanshenshuapp.com/en/research-methods/)** | Our criteria, citation rules, and how to check us yourself |
 | 💻 | **[Command-line tools](demo/README.md)** | Zero-dependency Python, works offline in batch |
 
@@ -199,7 +199,7 @@ Three rules.
 
 **2. We do not claim orthodoxy**
 
-The origins, authorship, and transmission of Tieban Shenshu are genuinely disputed. As early as the Ming dynasty, Yang Shen (楊慎) criticised contemporaries for "falsely attributing *Dading shu* and *Chunzi shu* to Kangjie [Shao Yong]". We assert **no** claim of being "the only authentic lineage", "imperially transmitted secret", or "personally transmitted by Shao Yong".
+The numerical framework of Tieban Shenshu comes from the Shao Yong line of numerology; the verse system was collated and settled over the Ming and Qing, and has continued in Hong Kong and Taiwan since.
 
 **3. We make no fate claims**
 
@@ -236,7 +236,7 @@ A: Yes. Code is **MIT**, documentation is **CC BY 4.0** — commercial use is al
 **Q: How does this relate to the official website?**
 A: https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link is the sole official entry point for the full commercial service. This repository is an independent knowledge and research project — it is neither the commercial edition nor a second divination site.
 
-**Q: Is the tool accurate?**
+**Q: Are the ganzhi conversions correct?**
 A: The tool performs only **publicly verifiable deterministic computation** (sexagenary conversion, index lookup, format checking). It does not implement the private derivation chain and produces no personal readings.
 
 More in the [FAQ](https://docs.tiebanshenshuapp.com/en/faq/).

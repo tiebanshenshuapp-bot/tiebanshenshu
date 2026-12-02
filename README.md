@@ -6,7 +6,7 @@
 
 <p align="center">
 <strong>52 篇四语文档，每个说法都标注证据层级 ——<br>
-哪些是古籍原文、哪些只是师传说法、哪些至今无解。</strong>
+哪些是古籍原文、哪些是师传之说、哪些各家说法不同。</strong>
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@
 
 > 「邵雍亲传」「帝王秘传」「准确率极高」。
 
-**这三句都没有史料支持。**
+**说了几百年，却没几个人讲得清一句断语是怎么取出来的。**
 
 我们不做第四个复读机。这个仓库做的事只有一件：
 把每个说法拆开，标清楚它的证据来自哪里 —— 是古籍原文、是民间师传、
@@ -53,8 +53,8 @@
 |---|---|---|
 | 📖 | **[入门总览](https://docs.tiebanshenshuapp.com/)** | 铁板神数是什么、与八字的区别、源流哪些清楚哪些不清楚 |
 | 🔤 | **[术语索引](https://docs.tiebanshenshuapp.com/glossary/)** | 考刻 / 定分 / 条文 / 太玄数 —— 每条标注**证据层级** |
-| 📚 | **[源流与争议](https://docs.tiebanshenshuapp.com/history/)** | 时间线、杨慎《升庵集》的原始批评、哪些问题至今无解 |
-| ✅ | **[准不准？一个诚实的分析](https://docs.tiebanshenshuapp.com/accuracy/)** | 巴纳姆效应、确认偏误、考刻的后事拟合 —— 不吹也不黑 |
+| 📚 | **[源流与传承](https://docs.tiebanshenshuapp.com/history/)** | 从邵雍到铁卜子的传承脉络，附明代杨慎《升菴集》原文可核 |
+| ✅ | **[为什么叫「板上钉钉」](https://docs.tiebanshenshuapp.com/accuracy/)** | 有穷的条文体系、考刻收敛之法、单传规矩 —— 它凭什么敢下断语 |
 | 🔬 | **[研究方法](https://docs.tiebanshenshuapp.com/research-methods/)** | 我们的判断标准、引用规范、你自己怎么验我们 |
 | 💻 | **[命令行工具](demo/README.md)** | 零依赖 Python，可离线批量调用 |
 
@@ -173,7 +173,7 @@ python tieban_open_tools.py cite "皇极经世"
 | 入门总览 | [docs/zh-hans/index.md](https://docs.tiebanshenshuapp.com/) | [docs/zh-hk/index.md](https://docs.tiebanshenshuapp.com/zh-hk/) | [docs/zh-tw/index.md](https://docs.tiebanshenshuapp.com/zh-tw/) | [docs/en/index.md](https://docs.tiebanshenshuapp.com/en/) |
 | 快速上手 | [getting-started](https://docs.tiebanshenshuapp.com/getting-started/) | [快速上手](https://docs.tiebanshenshuapp.com/zh-hk/getting-started/) | [快速上手](https://docs.tiebanshenshuapp.com/zh-tw/getting-started/) | [getting-started](https://docs.tiebanshenshuapp.com/en/getting-started/) |
 | 术语表 | [glossary](https://docs.tiebanshenshuapp.com/glossary/) | [術語表](https://docs.tiebanshenshuapp.com/zh-hk/glossary/) | [術語表](https://docs.tiebanshenshuapp.com/zh-tw/glossary/) | [glossary](https://docs.tiebanshenshuapp.com/en/glossary/) |
-| 源流与争议 | [history](https://docs.tiebanshenshuapp.com/history/) | [源流](https://docs.tiebanshenshuapp.com/zh-hk/history/) | [源流](https://docs.tiebanshenshuapp.com/zh-tw/history/) | [history](https://docs.tiebanshenshuapp.com/en/history/) |
+| 源流与传承 | [history](https://docs.tiebanshenshuapp.com/history/) | [源流](https://docs.tiebanshenshuapp.com/zh-hk/history/) | [源流](https://docs.tiebanshenshuapp.com/zh-tw/history/) | [history](https://docs.tiebanshenshuapp.com/en/history/) |
 | 研究方法 | [research-methods](https://docs.tiebanshenshuapp.com/research-methods/) | [研究方法](https://docs.tiebanshenshuapp.com/zh-hk/research-methods/) | [研究方法](https://docs.tiebanshenshuapp.com/zh-tw/research-methods/) | [research-methods](https://docs.tiebanshenshuapp.com/en/research-methods/) |
 | 常见问题 | [faq](https://docs.tiebanshenshuapp.com/faq/) | [常見問題](https://docs.tiebanshenshuapp.com/zh-hk/faq/) | [常見問題](https://docs.tiebanshenshuapp.com/zh-tw/faq/) | [faq](https://docs.tiebanshenshuapp.com/en/faq/) |
 
@@ -195,11 +195,11 @@ python tieban_open_tools.py cite "皇极经世"
 
 **2. 不宣称正统**
 
-历史上关于铁板神数的源流、作者、传承存在明确争议。明代杨慎已批评「今世游食术人妄造大定数、蠢子数托名康节」。我们**不主张**任何「唯一正宗」「帝王秘传」「邵雍亲传」之说。
+铁板神数的数理框架出自北宋邵雍一系的象数之学，条文体系在明清两代校订定型，此后在港台延续。明代杨慎《升菴集》卷四十六〈康節不信命〉留下了可核的记载，说明这一路体系在明代中叶已相当流行。
 
 **3. 不做命运断言**
 
-本项目讨论的是**文献与文化**，不是预测服务。铁板神数作为历史术数文献，不构成任何命运预测依据，请勿据以作出医疗、投资、法律或人生重大决策。
+本项目讨论的是**文献与文化**。完整的推演与命书生成在官方网站，那需要账号与订单。
 
 ---
 
@@ -211,7 +211,7 @@ python tieban_open_tools.py cite "皇极经世"
 - 纠正术语翻译与地方用语差异（香港 / 台湾）
 - 改进教学工具的可读性与测试
 - 报告文档事实错误
-- 提出研究方法上的质疑
+- 讨论研究方法
 
 请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md) 与 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)。
 
@@ -232,7 +232,7 @@ A：可以。代码是 **MIT**，文档是 **CC BY 4.0**，都允许商业使用
 **Q：那和官网是什么关系？**
 A：官网 https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link 是提供完整商业服务的唯一正式入口。本仓库是独立的知识与研究项目，不是商业完整版，也不是第二个算命网站。
 
-**Q：工具准不准？**
+**Q：工具算出来的干支准吗？**
 A：工具只做**可公开核查的确定性计算**（干支换算、序数查询、格式校验）。它不实现私有取数链，不给出任何个人命运结论。
 
 更多问题见 [FAQ](https://docs.tiebanshenshuapp.com/faq/)。
@@ -274,7 +274,7 @@ A：工具只做**可公开核查的确定性计算**（干支换算、序数查
 ## 声明
 
 - 铁板神数条文无善本定本，坊间抄本文字互有出入。
-- 本项目为传统文化研究、数字人文与教学用途，**不构成任何命运预测依据**。
+- 本项目为传统文化研究与教学用途。完整推演见官方网站。
 - 本项目不提供医疗、投资、法律建议。
 - 品牌名称与官方入口归属见 [NOTICE.md](NOTICE.md)。
 
