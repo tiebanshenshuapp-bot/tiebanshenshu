@@ -90,7 +90,8 @@ How this knowledge base speaks about Tieban Shenshu, stated up front:
 | **We name the edition** | Counts and numbering ranges differ between lines; we state which edition we are using |
 | **We cite** | Primary text quoted with juan and page; lineage claims labelled as lineage claims |
 | **We make no empty promises** | The weight of a reading lies in the derivation itself — fix the numbers, and the verdict stands |
-| **In one sentence: speaking clearly carries more weight than speaking well.** |
+
+**In one sentence: speaking clearly carries more weight than speaking well.**
 
 
 ---
