@@ -46,7 +46,7 @@ revised twelve thousand verses.
 Two names mentioned in Ming-dynasty criticism, generally considered early forms of, or cognate with,
 Tieban Shenshu.
 
-Yang Shen (楊慎, 1488–1559), *Sheng'an ji* (《升庵集》):
+Yang Shen (楊慎, 1487–1559), *Sheng'an ji* (《升菴集》):
 
 > "Nowadays wandering diviners recklessly fabricate the *Dading shu* and *Chunzi shu*,
 > falsely attributing them to Kangjie — is this not a grave slander of a former worthy?"

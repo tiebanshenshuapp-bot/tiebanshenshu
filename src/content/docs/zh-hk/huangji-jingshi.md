@@ -103,7 +103,7 @@ description: "皇極經世是北宋邵雍的代表作，用元會運世推演歷
 鐵板神數**託名**邵雍所作。但：
 
 - 宋代文獻中**沒有**鐵板神數的記載
-- 明代楊慎已批評「今世遊食術人妄造大定數、蠢子數託名康節」
+- 明代楊慎《升菴集》卷四十六〈康節不信命〉已批評「今世遊食術人妄造大定數、蠢子數託名康節」
 
 所以：**「邵雍親傳鐵板神數」這個説法，缺乏史料支持。**
 
@@ -190,7 +190,7 @@ description: "皇極經世是北宋邵雍的代表作，用元會運世推演歷
 |---|---|
 | 鐵板神數源流 | [源流與爭議](history.md) |
 | 術語 | [術語索引](glossary.md) |
-| 準唔準 | [一個誠實的分析](accuracy.md) |
+| 準不準 | [一個誠實的分析](accuracy.md) |
 | 考刻定分 | [考刻定分詳解](kaoke.md) |
 | 開源實現調研 | [皇極經世開源調研](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/blob/main/research/huangji-jingshi-opensource.md) |
 

@@ -31,7 +31,7 @@ We avoid these formulations unless hard evidence appears (none has):
 | Forbidden | Reason |
 |---|---|
 | "the only authentic lineage" | The transmission record does not exist |
-| "personally transmitted by Shao Yong" | Challenged since the Ming; no Song evidence |
+| "personally transmitted by Shao Yong" | Challenged since the Ming (*Sheng'an ji* juan 46); no Song evidence |
 | "an imperially guarded secret" | No historical basis |
 | "Hong Kong is the true origin" | A transmission hub, not a birthplace |
 | "our algorithm is the most accurate" | Not verifiable by any reproducible method |
@@ -95,7 +95,7 @@ Only when the evidence is markedly asymmetric:
 
 | Dispute | Our position | Reason |
 |---|---|---|
-| Composed by Shao Yong? | Lean "no" | No Song record + explicit Ming criticism |
+| Composed by Shao Yong? | Lean "no" | No Song record + explicit Ming criticism (*Sheng'an ji* juan 46) |
 | Did Tie Buzi exist? | Lean "doubtful" | Zero contemporaneous trace |
 | Which manuscript is most reliable? | **No position** | No collation study exists |
 | Exact number of verses | **No position** | Versions differ; no authoritative count |

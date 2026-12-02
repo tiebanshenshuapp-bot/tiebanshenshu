@@ -53,7 +53,7 @@ Explaining Tieban Shenshu through BaZi theory is a category error.
 
 **The attribution to Shao Yong is a traditional claim with no Song-dynasty textual support.**
 
-As early as the Ming dynasty, Yang Shen (楊慎, 1488–1559) wrote in *Sheng'an ji* (《升庵集》):
+As early as the Ming dynasty, Yang Shen (楊慎, 1487–1559) wrote in *Sheng'an ji* (《升菴集》):
 
 > "Nowadays wandering diviners recklessly fabricate the *Dading shu* and *Chunzi shu*,
 > falsely attributing them to Kangjie [Shao Yong] — is this not a grave slander of a former worthy?"

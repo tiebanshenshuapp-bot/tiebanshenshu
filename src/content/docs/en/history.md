@@ -54,24 +54,78 @@ Qing–Republic             Verses circulate in manuscript; multiple versions di
 
 ## 3. The key evidence: Yang Shen's criticism
 
-Yang Shen (楊慎, 1488–1559), in *Sheng'an ji* (《升庵集》):
+### Source (checkable)
 
-> "Nowadays wandering diviners recklessly fabricate the *Dading shu* and *Chunzi shu*,
-> falsely attributing them to Kangjie — is this not a grave slander of a former worthy?"
+| Item | Detail |
+|---|---|
+| Author | Yang Shen 楊慎 (1487–1559), style name Yongxiu, sobriquet **Sheng'an** 升庵 |
+| Work | ***Sheng'an ji*** **《升菴集》** — Siku Quanshu edition (集部·別集類·明洪武至崇禎) |
+| Volume | **juan 46** (卷四十六) |
+| Chapter | **〈康節不信命〉** ("Kangjie Did Not Believe in Fate") |
+| Verify at | [Wikisource: 《升菴集（四庫全書本）》卷46](https://zh.wikisource.org/wiki/%E5%8D%87%E8%8F%B4%E9%9B%86_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B746) |
+
+> Note the character: the title is 《升**菴**集》 (菴 = 艹 + 奄), not 《升庵集》.
+> The Siku edition uses 菴. The Siku base text is a manuscript copy, so individual
+> characters may carry transcription errors; cite a facsimile edition for formal work.
+
+### The passage in full
+
+> 張横渠喜論命，因問康節疾，曰：「先生推命否？」
+> 康節曰：「若天命已知之矣，世俗所謂命則不知也。」
+> 康節之言如此。今世游食術人妄造大定數、蠢子數托名康節，豈不厚誣前賢？
+
+Translation:
+
+> Zhang Hengqu was fond of discussing fate, and once asked after Kangjie's illness:
+> "Sir, do you read fates?"
+> Kangjie replied: "If you mean the decree of Heaven, that I know. As for what the
+> world calls 'fate' — that I do not know."
+> Such were Kangjie's words. And now wandering diviners recklessly fabricate the
+> *Dading shu* and *Chunzi shu*, falsely attributing them to Kangjie — is this not a
+> grave slander of a former worthy?
+
+### The logic matters more than the rebuke
+
+Most citations quote only the last sentence, which makes Yang Shen sound like a man
+merely scolding charlatans.
+
+**Read in full, he does two things**:
+
+1. **He first establishes Shao Yong's own position.** Zhang Zai (Hengqu) asks whether
+   Shao Yong reads fates. Shao Yong answers: the decree of Heaven, yes; what the world
+   calls fate, no.
+2. **Only then does he turn to the attribution.** If Shao Yong himself declined to
+   discuss worldly fate, then people who "fabricate the *Dading shu* and *Chunzi shu*
+   and attribute them to Kangjie" are slandering him.
+
+The order is the point. **Yang Shen's objection is not "you calculated wrongly" —
+it is "you have attached to Shao Yong something he never did."**
+
+This is also why we tag every claim with an evidence tier. A practice the man himself
+never performed has circulated under his name for four centuries — which is precisely
+how pervasive attribution was in this field.
 
 ### What this proves
 
 - By the **mid-16th century**, systems attributed to Shao Yong were circulating
 - A prominent scholar had **publicly called this fabrication**
-- The tradition is therefore older than the Qing, and had already been challenged
+- Shao Yong himself reportedly declined to discuss "worldly fate"
+  (second-hand: Yang Shen wrote roughly 400 years after Shao Yong)
+- The tradition predates the Qing and had already been challenged
 
 ### What this does not prove
 
-- That *Dading shu*/*Chunzi shu* **are** Tieban Shenshu (only that they are cognate)
+- That *Dading shu*/*Chunzi shu* **are** Tieban Shenshu — only that they are of the
+  same kind. **Even "cognate" (同源) requires separate proof**; similarity of name is
+  not sufficient.
 - That Shao Yong had no connection at all ("fabrication" is Yang Shen's judgement)
 - A precise date
+- That Yang Shen's report of Shao Yong is itself accurate (it is second-hand)
 
-> Evidence level: **classical text** (the quotation) + **scholarly discussion** (the inference)
+> Evidence levels:
+> "Yang Shen wrote this passage" = **classical text** (volume and chapter checkable)
+> "Shao Yong actually said this" = **second-hand report** (Yang Shen c. 400 years later)
+> "*Dading shu* is cognate with Tieban Shenshu" = **scholarly discussion, unsettled**
 
 ---
 

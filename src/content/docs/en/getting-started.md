@@ -119,7 +119,7 @@ Then **verify us independently**:
 
 | To check | Look at |
 |---|---|
-| Yang Shen's criticism | *Sheng'an ji*, original text |
+| Yang Shen's criticism | *Sheng'an ji* (《升菴集》), juan 46, 〈康節不信命〉, Siku Quanshu edition |
 | Shao Yong's biography | *Song shi* (《宋史》) |
 | *Huangji Jingshi* content | The text itself or an authoritative edition |
 | Verse content | Your own manuscript or photoreprint |
