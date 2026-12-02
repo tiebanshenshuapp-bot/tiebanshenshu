@@ -122,3 +122,184 @@ h1 {
     display: none;
   }
 }
+/* 铁板神数 · 公开研究知识库
+ *
+ * 基于 Starlight 默认主题，只覆盖配色与字体，不重写布局。
+ * 设计原则：东方出版物感（米白/墨色/朱砂/铜金），克制，不花哨。
+ */
+
+:root {
+  /* 品牌色：铜金（主）+ 朱砂（强调） */
+  --sl-color-accent-low: #f3ebda;
+  --sl-color-accent: #855c1e;
+  --sl-color-accent-high: #5f4212;
+
+  /* 中文字体栈：优先宋体，回退系统 */
+  --sl-font: "Songti SC", "SimSun", "Noto Serif SC", "Source Han Serif SC",
+             Georgia, serif;
+  --sl-font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+}
+
+/* 浅色：宣纸底 */
+:root[data-theme='light'] {
+  --sl-color-bg: #fdfaf2;
+  --sl-color-bg-nav: #fbf6ec;
+  --sl-color-bg-sidebar: #fbf6ec;
+  --sl-color-hairline-shade: #e3d7c0;
+  --sl-color-text: #2b2118;
+  --sl-color-text-accent: #855c1e;
+}
+
+/* 深色：墨底 */
+:root[data-theme='dark'] {
+  --sl-color-accent-low: #3a2d16;
+  --sl-color-accent: #c9a961;
+  --sl-color-accent-high: #e8d4a8;
+  --sl-color-bg: #1a1713;
+  --sl-color-bg-nav: #211d18;
+  --sl-color-bg-sidebar: #211d18;
+  --sl-color-hairline-shade: #3a332a;
+  --sl-color-text: #e8e2d4;
+}
+
+/* H1：加大，但不过分 */
+h1 {
+  letter-spacing: 0.02em;
+}
+
+/* 正文行高：中文需要更松 */
+.sl-markdown-content {
+  line-height: 1.85;
+}
+
+/* 首屏 hero（Starlight 内置 hero 组件）微调 */
+.hero h1 {
+  letter-spacing: 0.04em;
+}
+
+/* 表格：中文表格需要更宽的单元格内边距 */
+.sl-markdown-content table th,
+.sl-markdown-content table td {
+  padding: 0.6em 0.9em;
+}
+
+/* 引用块：去掉粗左侧竖条（AI 味），改用细线与浅底 */
+.sl-markdown-content blockquote {
+  border-inline-start: 1px solid var(--sl-color-hairline-shade);
+  background: var(--sl-color-bg-sidebar);
+  border-radius: 0 4px 4px 0;
+}
+
+/* 移动端：保证触控目标 */
+@media (max-width: 50rem) {
+  .sl-markdown-content a {
+    padding-block: 0.15em;
+  }
+}
+
+/* ================================================================
+   顶栏「官方网站」入口改显式按钮（官网入口改显式按钮）
+   ----------------------------------------------------------------
+   Starlight 的 social 链接默认只显示图标，文字放在 .sr-only 里
+   （屏幕阅读器能读，视觉上隐藏）。访客看不到「官网」两个字，
+   等于入口白放了。这里把文字放出来，并加一个轻边框做成按钮，
+   与知识库的「公开研究」气质保持一致。
+   ================================================================ */
+.social-icons a[href^="https://tiebanshenshuapp.com"] {
+  width: auto;
+  padding-inline: 10px;
+  gap: 6px;
+  height: 32px;
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: 6px;
+  transition: border-color 0.18s, background 0.18s;
+}
+.social-icons a[href^="https://tiebanshenshuapp.com"]:hover {
+  border-color: var(--sl-color-accent);
+  background: var(--sl-color-gray-6);
+}
+.social-icons a[href^="https://tiebanshenshuapp.com"] .sr-only {
+  position: static;
+  width: auto;
+  height: auto;
+  padding: 0;
+  margin: 0;
+  overflow: visible;
+  clip: auto;
+  clip-path: none;
+  white-space: nowrap;
+  font-size: 13px;
+  line-height: 1;
+  color: var(--sl-color-gray-2);
+}
+.social-icons a[href^="https://tiebanshenshuapp.com"]:hover .sr-only {
+  color: var(--sl-color-white);
+}
+/* 窄屏空间紧张：只留图标，避免挤压搜索框与标题 */
+@media (max-width: 56rem) {
+  .social-icons a[href^="https://tiebanshenshuapp.com"] {
+    width: 32px;
+    padding-inline: 0;
+    border: none;
+  }
+  .social-icons a[href^="https://tiebanshenshuapp.com"] .sr-only {
+    display: none;
+  }
+}
+
+
+/* ================================================================
+   首页官网 CTA（official-cta）
+   ----------------------------------------------------------------
+   知识库手机端顶栏被 Starlight 收进抽屉，指向官网的入口在手机上看不到。
+   这段在正文里补一个显眼但克制的入口，桌面与手机都可见。
+   语气刻意保持「说明边界」而非「推销」，与本站定位一致。
+   ================================================================ */
+.official-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+  margin: 1.5rem 0 0.75rem;
+  padding: 1.1rem 1.35rem;
+  border: 1px solid var(--sl-color-gray-5);
+  border-left: 3px solid var(--sl-color-accent);
+  border-radius: 6px;
+  background: var(--sl-color-gray-6);
+}
+.official-cta__body { flex: 1 1 18rem; min-width: 0; }
+.official-cta__title {
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: 0.35rem;
+  color: var(--sl-color-white);
+}
+.official-cta__desc {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.75;
+  color: var(--sl-color-gray-2);
+}
+.official-cta__btn {
+  flex: 0 0 auto;
+  display: inline-block;
+  padding: 0.6rem 1.15rem;
+  border-radius: 4px;
+  background: var(--sl-color-accent);
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: filter 0.18s;
+}
+.official-cta__btn:hover { filter: brightness(1.12); color: #fff; }
+.official-cta__note {
+  margin: 0 0 1.25rem;
+  font-size: 0.8125rem;
+  color: var(--sl-color-gray-3);
+}
+@media (max-width: 40rem) {
+  .official-cta { padding: 1rem; }
+  .official-cta__btn { flex: 1 1 100%; text-align: center; }
+}

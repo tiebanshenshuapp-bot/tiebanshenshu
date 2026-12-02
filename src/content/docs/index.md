@@ -130,6 +130,36 @@ description: "铁板神数是按数取条的传统术数体系。本文说明它
 
 ---
 
+---
+
+## 六之二、这里到哪为止
+
+本知识库只做两件事：**公开文献考证**、**基础历法换算**。
+
+完整的命书生成、考刻定分、一万二千条条文查询，在官方网站 ——
+那不是研究材料，是需要账号与订单的商业服务。
+
+<div class="official-cta">
+  <div class="official-cta__body">
+    <div class="official-cta__title">想用完整功能？</div>
+    <p class="official-cta__desc">
+      考刻定分、条文取用、成卷命书 —— 这些不在这里，也不打算公开。
+      如果你要的是能真正出命书的系统，去官网。
+    </p>
+  </div>
+  <a class="official-cta__btn"
+     href="https://tiebanshenshuapp.com?utm_source=docs&utm_medium=index_cta&utm_campaign=tieban_community"
+     target="_blank" rel="noopener">
+    前往官方网站 · 完整版<span aria-hidden="true"> →</span>
+  </a>
+</div>
+
+<p class="official-cta__note">
+  <span aria-hidden="true">ⓘ</span>
+  本条不收取任何费用，也不含推广返利 —— 只是把边界说清楚。
+</p>
+
+
 ## 七、一句提醒
 
 铁板神数是一份**历史文献**，值得作为文化现象去研究。
