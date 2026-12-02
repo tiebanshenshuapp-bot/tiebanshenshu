@@ -42,7 +42,10 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE_ROOT = os.path.join(REPO_ROOT, "docs")
 PUBLIC_ROOT = os.path.join(REPO_ROOT, "public")
 CONTENT_ROOT = os.path.join(REPO_ROOT, "src", "content", "docs")
-SITE_BASE = "/tiebanshenshu"
+# 站点部署在独立子域 docs.tiebanshenshuapp.com，base 为根。
+# 旧版是 /tiebanshenshu（GitHub Pages 项目路径），迁移后必须同步，
+# 否则 /paipan/ 这类正确链接会被误判成"跳出站点根"。
+SITE_BASE = ""
 
 
 def resolve_site_absolute(target):
