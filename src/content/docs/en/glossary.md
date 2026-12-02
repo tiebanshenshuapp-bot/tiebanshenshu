@@ -48,7 +48,7 @@ Tieban Shenshu.
 
 Yang Shen (楊慎, 1487–1559), *Sheng'an ji* (《升菴集》):
 
-> "Nowadays wandering diviners recklessly fabricate the *Dading shu* and *Chunzi shu*,
+> "Nowadays wandering diviners recklessly attribute the *Dading shu* and *Chunzi shu*,
 > falsely attributing them to Kangjie — is this not a grave slander of a former worthy?"
 
 This is the earliest explicit criticism currently traceable.

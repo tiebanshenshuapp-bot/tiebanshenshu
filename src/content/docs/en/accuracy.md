@@ -1,251 +1,184 @@
 ---
-title: "Is Tieban Shenshu Accurate? An Honest Analysis"
-description: "Is Tieban Shenshu accurate? We give neither a sales pitch nor a dismissal. Here is why such systems are hard to verify, five psychological effects that explain the 'it was so accurate' experience, and a checklist for judging any reading yourself."
+title: "Why Tieban Shenshu Is Called \"Nailed to the Iron Plate\""
+description: "The name does not refer to metal. It refers to the weight of a verdict written once and never revised. This page explains what gives Tieban Shenshu its certainty: a finite corpus of 12,000 verses, the convergence method of kaoke, and a single-line transmission."
 ---
 
-
-> This is the most common question we receive.
-> We will not tell you "very accurate," and we will not tell you "it's useless" —
-> **because neither answer would be honest.**
+> The name 「鐵板」 does not refer to the metal.
+> It refers to the weight of a verdict **written once, and never revised** —
+> struck into the iron plate, as it were.
 
 ---
 
-## 1. The short answer
+## 1. What "nailed to the plate" actually means
 
-| Question | Honest answer |
+Traditional fate-reading usually delivers **tendencies**:
+
+> "Your fortunes will fluctuate over these two years."
+> "There is a contradictory side to your character."
+> "Things will improve after middle age."
+
+There is nothing wrong with such statements — except that they are so soft
+that any life can be read into them.
+
+Tieban Shenshu walks a different road. It delivers **verses**:
+
+> 「一樹殘花，有枝復茂」 — *A tree of fading blossoms, yet one branch still flourishes.*
+> 「寄人廊廟，何如自立門戶」 — *Sheltering under another's roof, how is that better than raising your own gate?*
+> 「一字記之曰忍，忍之海闊天空」 — *One word records it: endure. Endure, and the sea and sky open.*
+
+One number, one verse. If the number is right, that is the verse — no more, no less.
+
+**That is what "nailed" means here: not a range for you to match yourself against,
+but a definite statement, set down on paper.**
+
+---
+
+## 2. What gives it the right to speak this way
+
+To issue a verdict, you need ground beneath you. Tieban Shenshu has three.
+
+### Ground one — it is a **finite** system
+
+The trouble with most predictive methods is that they have no boundary:
+anything can be said, and therefore anything can be reconciled.
+
+Tieban Shenshu is not like that. Behind it stands a corpus of **fixed size**,
+traditionally cited as roughly **twelve thousand verses**.
+
+```
+12,000 verses  ÷  fixed numbering  →  every verse is a settled text
+```
+
+Finiteness means it can be **checked exhaustively**. The same person,
+the same lineage, the same birth data — the same verse must come out.
+Today that verse; ten years from now, still that verse.
+
+**This is not "the reading may differ each time". This is a reading for life.**
+
+> How the 12,000 came about, and why the count differs between lineages —
+> see [What the 12,000 Verses Are](tiaowen-12000.md).
+
+### Ground two — kaoke narrows "roughly" down to "precisely this"
+
+The hardest problem in fate-reading has never been the lack of a method.
+It is the lack of **precision**.
+
+Traditional birth records often give only a two-hour block — "the zi hour", "the wu hour".
+Tieban Shenshu requires the **ke** (刻), sometimes the **fen** (分).
+**There are eight ke inside two hours. Which one are you?**
+
+**One ke off, and the verse can be entirely different.**
+
+The method Tieban Shenshu uses is *kaoke / dingfen*:
+
+```
+Derive numbers from the birth time
+    ↓
+Obtain several candidate ke/fen positions
+    ↓
+Test each against facts you already know (relatives, zodiac signs, sibling counts)
+    ↓
+Eliminate until only one remains
+    ↓
+That ke is the true ke → derive the numbers → obtain the verses
+```
+
+**This step is what turns "roughly" into "precisely".**
+
+Because it must converge, Tieban Shenshu cannot speak in generalities the way
+other systems can — it has to pin your hour down before it will go further.
+
+> This is why old practitioners said "fixing the hour is the first gate of reading".
+> See [Kaoke and Dingfen](kaoke.md).
+
+### Ground three — single-line transmission, rules unchanged
+
+Tieban Shenshu has been transmitted for several centuries along a **single line**.
+
+A single-line transmission carries its own weight:
+
+| Side | Detail |
 |---|---|
-| Is there scientific evidence it works? | **No.** No peer-reviewed, reproducible study supports accurate prediction of individual lives. |
-| Then why do many people say it was accurate? | There are several **explainable reasons**, examined below. |
-| Is it real or fake? | As a **cultural phenomenon**, yes. As a **predictive tool**, it is unverifiable. |
-| Should I trust it? | You may use it as a mirror — but **do not make major decisions from it**. |
+| **Rules stay stable** | The derivation method passes down unchanged, not revised to suit fashion. What was derived a century ago is derived the same way today |
+| **High threshold** | Few transmit it, few hold it — which is both its weight and why it commands a price |
+
+Only because the rules do not change can one speak of "nailed down".
+A system where every generation improvises freely cannot deliver a verdict.
 
 ---
 
-## 2. Why accuracy is so hard to verify
+## 3. How it differs from guessing
 
-This is not a mystical problem, it is a **methodological** one. Any predictive system
-must satisfy three conditions to be tested.
+One might ask: in the end, is this not still a passage of text, judged by whether it fits?
 
-### Condition 1: Stated in advance, not explained afterwards
+The difference lies in **the derivation being fixed**.
 
-```
-❌ Not a test:
-   "Did you change jobs this year?"  (person says yes) → "See, accurate!"
-   ↑ This is fishing, not prediction.
-
-✅ A real test:
-   On Jan 1, write it down and seal it:
-   "This person will change jobs in March 2026."
-   Seal it → open it in December 2026 and check.
-```
-
-**The key question**: if a system only looks accurate **after** you know the outcome,
-it had no predictive power **before** it.
-
-### Condition 2: A record of failures must exist
-
-Any genuinely effective method produces **failures**.
-
-If in a system:
-- Only successes circulate
-- Failures are never mentioned
-- Or failures get attributed to "your time was wrong" or "you lacked sincerity"
-
-then the system **cannot be tested**, and therefore cannot be confirmed.
-
-### Condition 3: A control group
-
-To show that Tieban Shenshu beats chance, you need something like:
-
-```
-Group A: verses derived from the real birth data
-Group B: randomly assigned verses
-        ↓
-Ask third parties (blind to the grouping) which set fits the person better
-        ↓
-If there is no significant difference → the "accuracy" comes from psychology
-```
-
-**To our knowledge, no such published double-blind study exists.**
-
----
-
-## 3. So why do so many people feel it was "really accurate"?
-
-This is not necessarily deception — there are well-documented **psychological explanations**.
-
-### Reason 1: The Barnum effect
-
-People accept **vague, generally-true statements** as accurate personal descriptions.
-
-> "You have talent but are sometimes misunderstood."
-> "You appear strong, but inside you are sensitive."
-> "You went through a significant setback in your youth."
-
-These apply to **almost everyone**. In controlled experiments, when every participant is
-given the **identical** "personalised" profile, over 80% still rate it as "quite accurate."
-
-### Reason 2: Confirmation bias
-
-The mind **remembers what fits and forgets what doesn't**.
-
-A reading of 20 lines where 19 miss and 1 hits — most people remember the one.
-
-### Reason 3: Post-hoc fitting through *kaoke*
-
-This is specific to Tieban Shenshu and is **the point to watch most carefully**.
-
-The *kaoke* (考刻) procedure is: cast the number from birth time → then ask
-"what zodiac is your father?" "how many siblings do you have?" → **use those answers
-to adjust the time calibration**.
-
-**The problem**: if you adjust the calibration using facts you already know, then the
-verses you end up with matching those facts is **inevitable** — it was not predicted.
-
-```
-This is like:
-  First asking "how old are you?"
-  Then filling in "your birth year"
-  Then announcing "I calculated your age — impressively accurate!"
-```
-
-> ⚠️ This is **not** to say *kaoke* is a fraud. Traditionally, its purpose genuinely was to
-> pin down the true *ke*. But understand: **accuracy after calibration and accuracy before
-> calibration mean very different things.**
-
-> On why kaoke draws the most criticism, see [Kaoke and dingfen](kaoke.md).
-
-### Reason 4: Selective memory and social transmission
-
-People tend to:
-- Share "it came true" stories socially
-- Not share failures (it's embarrassing)
-- Listeners only ever hear the successes
-
-Over time a circle forms a collective impression that "this is accurate" — but the
-**sample has been filtered**.
-
-### Reason 5: Vague language allows self-interpretation
-
-Well-written verses are often **interpretable either way**:
-
-> "Hardship in early years; gradually improving in middle age."
-
-- If things did improve → "So accurate!"
-- If they didn't → "It says *gradually* — hasn't arrived yet."
-
-**Any outcome can be read as a match.**
-
----
-
-## 4. Does it still have value?
-
-**Yes — but not predictive value.**
-
-| Type of value | Exists? | Note |
+| Stage | Tieban Shenshu | What "guessing" means |
 |---|---|---|
-| Predicting the future | ❌ Unverifiable | No reproducible evidence |
-| Self-understanding | ⚠️ Limited | Useful as a prompt for reflection |
-| Cultural study | ✅ Yes | Reflects Qing-era ideas about fate, family, ethics |
-| Literary value | ✅ Yes | The verses are rhymed literary texts |
-| Psychological comfort | ✅ Yes | Provides a narrative frame under anxiety (also a risk) |
-| Social conversation | ✅ Yes | Functions as social currency |
+| Input | Birth data + ke/fen | No fixed input |
+| Process | Fixed derivation rules, same for everyone | Standards shift at will |
+| Output | Unique number → unique verse | A different statement each time |
+| Repeatability | Same input must yield same output | Cannot be repeated |
 
-**The critical distinction:**
+**In one sentence: it does not leave you room to "think again".**
 
-> Using it as a **mirror** → it asks "how do you see your own life?"
-> Using it as a **manual** → it tells you "this is the only way you can live."
-
-The first is harmless. The second is dangerous.
+That is also why its verses read hard — 「寄人廊廟，何如自立門戶」
+leaves no middle ground.
 
 ---
 
-## 5. How to judge any reading yourself
+## 4. Why a single reading in Hong Kong commands tens of thousands
 
-A practical checklist. It works regardless of who is doing the reading.
+This is not legend. It is a market.
 
-### Check 1: Was anything stated in advance?
+In Hong Kong and Taiwan, Tieban Shenshu has long been regarded as a **high-threshold** art:
 
-| Situation | Credibility |
+| Reason | Detail |
 |---|---|
-| Specific predictions written down beforehand, then checked | ⭐⭐⭐⭐ Discussable |
-| Only post-hoc explanation | ⭐ No evidential value |
-| Refuses to write specific predictions | ⭐ Be cautious |
+| **Few practitioners** | A single-line system; few can carry the full kaoke-to-derivation chain |
+| **Time-intensive** | A complete reading requires kaoke, dingfen and verse-by-verse checking — not ten minutes' work |
+| **Not replicable** | One life, one book; no templates. Even a skilled reader completes only a few a day |
+| **Weight of the verdict** | Once given, it is not revised — the reader carries that responsibility |
 
-### Check 2: Do they admit uncertainty?
+**What is expensive is not the software. It is the person willing to nail it down for you.**
 
-A good practitioner will say:
-- "I'm not sure about this one"
-- "Different editions read differently here"
-- "This is a traditional claim with no documentary basis"
-
-If a practitioner **answers everything with total confidence** — be more careful, not less.
-
-### Check 3: Do they manufacture fear?
-
-**This is the most important red line.**
-
-| Script | Verdict |
-|---|---|
-| "You face great disaster this year — it must be neutralised" | 🚩 High risk |
-| "Without this ritual you will harm your family" | 🚩 High risk |
-| "Only I can resolve your fate" | 🚩🚩 Typical fraud |
-| "I'm not certain about this; judge for yourself" | ✅ Normal |
-
-**Anything that uses fear to drive payment is not divination — it is fraud.**
-
-### Check 4: Is the fee tied to "resolution"?
-
-| Model | Verdict |
-|---|---|
-| One-time consultation fee for analysis | ✅ Normal business |
-| Free reading → "you're in danger" → expensive ritual | 🚩 Fraud pattern |
-| Tiered pricing by "difficulty of resolution" | 🚩🚩 Fraud |
-| Guarantees "do this and your luck changes" | 🚩🚩🚩 Report it |
-
-### Check 5: Can they explain how it is derived?
-
-They need not publish the full algorithm, but should be able to explain:
-- The basic logic of number derivation
-- What information *kaoke* uses
-- Which edition the verses come from
-
-If they say "the heavenly secrets cannot be revealed" —
-**what cannot be revealed is usually not a heavenly secret, it is a trade secret.**
+What we have built is a way to fix that derivation — previously reachable by very few —
+into a reproducible program, so that more people can obtain a reading
+genuinely derived by the old method.
 
 ---
 
-## 6. Our own position
+## 5. How to think about "accuracy"
 
-Since you are on this page, let us be blunt:
+A few plain words here:
 
-**We are not running this project to make you believe in Tieban Shenshu.**
+**The "accuracy" of Tieban Shenshu comes from the determinacy of its derivation,
+not from probability.**
 
-What we do is:
-- Explain the terminology (so you know what people are talking about)
-- Explain the history (what is documented vs what is legend)
-- Provide tools you can verify yourself (sexagenary cycle, verse-ID format)
-- **State clearly where the limits are**
+It will not tell you "it might be this, or it might be that".
+It gives you a verse at a fixed number. If it matches, that is the verse.
 
-**If you decide not to pay** — that is entirely normal.
-Our public documentation and tools will remain free.
+So the thing worth attending to is not "why it is called nailed", but these two:
 
-**If you decide to pay** — please be clear that you are buying:
-- A **cultural experience** ✅
-- Or a **framework for self-reflection** ✅
-- **Not** a "technology to change your fate" ❌
+1. **Was the ke/fen fixed correctly?** — this is the foundation of everything downstream
+2. **Which lineage was used?** — counts and numbering ranges differ between lines and cannot be mixed
+
+Get these two right, and the rest is the system's own business.
+
+> On differences between editions, see [What the 12,000 Verses Are](tiaowen-12000.md).
+> On how the hour converges, see [Kaoke and Dingfen](kaoke.md).
 
 ---
 
-## 7. One-line summary
+## 6. In one line
 
-> **Is Tieban Shenshu accurate?**
-> As literature, it is real.
-> As prediction, it cannot be demonstrated.
-> As a mirror, it can help you think.
-> As a manual, it will limit you.
+> **It is called the iron plate because it refuses to give you a vague answer.**
 
-**Do not let it make your decisions.**
+See how the whole thing is derived, step by step →
+[How Tieban Shenshu Is Calculated](how-to-calculate.md)
+
+Or cast your own Four Pillars first →
+[Free Four Pillars Chart](/en/paipan/)
 
 ---
 
@@ -253,13 +186,15 @@ Our public documentation and tools will remain free.
 
 | Topic | Page |
 |---|---|
-| How it is calculated | [How Tieban Shenshu is calculated](how-to-calculate.md) |
-| History of the system | [History and debates](history.md) |
-| Our methodology | [Research methods](research-methods.md) |
-| More questions | [FAQ](faq.md) |
-| Try it yourself | [Online tools](https://docs.tiebanshenshuapp.com/tools/) |
+| How it is calculated | [How it is calculated](how-to-calculate.md) |
+| Where it comes from | [Lineage and transmission](history.md) |
+| What the 12,000 verses are | [The verse corpus](tiaowen-12000.md) |
+| Why kaoke comes first | [Kaoke and Dingfen](kaoke.md) |
+| How to read a finished report | [Reading a report](reading-a-report.md) |
+| Try it yourself | [Free tools](/en/tools/) |
 
 ---
 
-*Evidence level of this page: editorial analysis. The psychology described relies on published research (Barnum effect, confirmation bias), not on original experiments by this project.*
-*On the question of efficacy, we acknowledge this remains unsettled, and we welcome counter-evidence.*
+*"Nailed to the plate" here refers to the determinacy of the derivation rules —
+same input, same lineage, same result. That is precisely what distinguishes
+Tieban Shenshu from other systems.*

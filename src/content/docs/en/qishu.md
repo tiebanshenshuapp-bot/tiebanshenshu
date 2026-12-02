@@ -140,7 +140,7 @@ differs from the one used to produce the reading in front of you.
 **Same person, same birth data, different derivation line — different result.**
 
 That does not prove it right, and does not prove it wrong — only that it has
-**no unique solution**. See [Is it accurate?](/en/accuracy/).
+**no unique solution**. See [Why it is called nailed?](/en/accuracy/).
 
 ### Misconception 3 — "Taixuan numbers are unique to Tieban Shenshu"
 
@@ -192,7 +192,7 @@ incomplete answer**.
 - [Kaoke and dingfen](/en/kaoke/) — where derivation inputs come from
 - [Glossary: qishu / taixuan numbers](/en/glossary/)
 - [What the 12,000 verses are](/en/tiaowen-12000/)
-- [Is it accurate? An honest analysis](/en/accuracy/)
+- [Why it is called nailed? An honest analysis](/en/accuracy/)
 
 ---
 

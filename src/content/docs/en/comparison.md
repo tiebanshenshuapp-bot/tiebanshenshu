@@ -102,7 +102,7 @@ Tieban Shenshu:
 ```
 
 **Why this is wrong**: the three systems have completely different intermediate products.
-There is no mapping. Forcing one produces whatever you wanted to see (confirmation bias).
+There is no mapping. Forcing one produces whatever you wanted to see (reading into it what one hopes to find).
 
 ### Correct approach
 
@@ -144,7 +144,7 @@ There is **no agreed standard** for "accurate":
 If someone tells you "Tieban Shenshu is three times more accurate than BaZi," ask:
 **How was that factor of three measured? What sample size? Who evaluated?**
 
-See [Is it accurate?](accuracy.md).
+See [Why it is called nailed?](accuracy.md).
 
 ---
 

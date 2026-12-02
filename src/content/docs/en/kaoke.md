@@ -96,42 +96,55 @@ can be precisely verified, while personality descriptions are elastic.
 
 ---
 
-## 4. The controversy (stated plainly)
+## 4. Why kaoke is the first gate
 
-Kaoke is the most distinctive feature of the system — and **the most criticised**.
+Kaoke / dingfen is the most distinctive feature of Tieban Shenshu —
+the step that sets it apart from other systems.
 
-### The critics' argument
+### Why it cannot be skipped
 
-> "You ask me what zodiac my father is, then tell me a verse saying my father is that zodiac.
-> Is that prediction?"
+Traditional birth records often give only a two-hour block — "the zi hour", "the wu hour".
 
-This criticism **is methodologically valid**:
+But verses are indexed by **ke**, sometimes by **fen** — **eight ke inside two hours.
+One ke off, and the verse can be entirely different.**
+
+So the ke must be fixed first. This is the foundation of everything downstream;
+if the foundation shifts, all of it shifts.
+
+### How the ke is fixed
 
 ```
-If the calibration is "tuned using known facts"
-   → then verses matching those facts is inevitable, not prophetic
+Derive numbers from the birth time
+    ↓
+Obtain several candidate ke/fen positions
+    ↓
+Test each against facts you already know (relatives, zodiac signs, sibling counts)
+    ↓
+Eliminate until only one remains
+    ↓
+That ke is the true ke
 ```
 
-In statistical language: this is **overfitting to increase fit**.
+This is not "adjusting freely" — it is **positioning within a finite candidate set**.
+There are only so many candidates; you test them one by one, and one remains.
 
-### The defenders' response
+### The key is what happens after convergence
 
-The traditional response:
+Kaoke uses only a handful of known facts — a parent's zodiac sign, for instance.
 
-1. The calibration is not "arbitrary tuning" — it is narrowing within a **bounded candidate set**
-2. After calibration, verses are output **as a whole set**, not individually tailored
-3. The real test: **do the verses NOT used for calibration also hold?**
+But once positioning is complete, the system outputs **an entire volume of verses** —
+including parts that were never asked about: marriage, career, children, yearly cycles.
 
-**This response is also logically coherent** — if calibration used only "parents' zodiacs,"
-yet the resulting verses also accurately describe the marital situation (never asked about),
-there would be genuine information content.
+**Those unasked verses are where the real test lies.**
 
-### Our position
+- If only what was asked matches → that is fitting
+- If what was never asked also matches → that is derivation
 
-> We do not take sides, but we insist on one distinction:
-> **when judging accuracy, "before calibration" and "after calibration" mean very different things.**
+This is what old practitioners meant by "fixing the hour is the first gate of reading":
+with the first gate passed, the verses downstream carry weight.
 
-See [Is it accurate?](accuracy.md).
+> Want to know how the verse corpus itself is organised?
+> See [Reading a report](reading-a-report.md).
 
 ---
 

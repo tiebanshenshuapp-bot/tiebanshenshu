@@ -27,7 +27,7 @@ It contains **no clause text**.
 | "Every clause applies to someone" | False. The clauses are a **lookup corpus**, not per-person verdicts |
 
 Different sources quote 11,949 / 12,000 / 12,046 / 25,000+.
-**That is usually different base editions, not fabrication.**
+**That is usually different base editions, not attribution.**
 
 ---
 

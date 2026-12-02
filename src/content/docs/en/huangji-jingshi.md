@@ -107,8 +107,8 @@ Treating them as one thing is a fundamental category error.
 Tieban Shenshu is **attributed to** Shao Yong. But:
 
 - There is **no** record of Tieban Shenshu in Song-dynasty sources
-- As early as the Ming, Yang Shen criticised "wandering diviners recklessly fabricating the
-  *Dading shu* and *Chunzi shu*, falsely attributing them to Kangjie"
+- As early as the Ming, Yang Shen recorded that works called the *Dading shu* and
+  *Chunzi shu* were already circulating under Kangjie's name
   (*Sheng'an ji* 《升菴集》, juan 46, 〈康節不信命〉)
 
 So: **"personally transmitted by Shao Yong" lacks documentary support.**

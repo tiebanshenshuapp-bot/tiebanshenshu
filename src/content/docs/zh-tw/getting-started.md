@@ -134,7 +134,7 @@ python -m unittest discover -s tests -v
 
 ### 再看源流
 
-**[源流與爭議](history.md)** —— 時間線、關鍵證據、哪些問題至今無解。
+**[源流與異說](history.md)** —— 時間線、關鍵證據、哪些問題尚在討論。
 
 ### 然後自己核查
 
@@ -142,7 +142,7 @@ python -m unittest discover -s tests -v
 
 | 你要核查的 | 去哪裡查 |
 |---|---|
-| 楊慎的批評 | 《升菴集》卷四十六〈康節不信命〉原文 |
+| 楊慎的考辨 | 《升菴集》卷四十六〈康節不信命〉原文 |
 | 邵雍生平 | 《宋史·邵雍傳》 |
 | 《皇極經世》內容 | 原書或權威整理本 |
 | 條文內容 | 你自己手上的抄本或影印本 |
@@ -233,7 +233,7 @@ $env:PYTHONIOENCODING="utf-8"
 | 想繼續 | 去 |
 |---|---|
 | 深入術語 | [術語表](glossary.md) |
-| 瞭解源流 | [源流與爭議](history.md) |
+| 瞭解源流 | [源流與異說](history.md) |
 | 瞭解我們的方法論 | [研究方法](research-methods.md) |
 | 參與建設 | [貢獻指南](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/blob/main/CONTRIBUTING.md) |
 | 看計劃 | [路線圖](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/blob/main/ROADMAP.md) |

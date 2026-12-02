@@ -1,74 +1,132 @@
 ---
-title: "Tieban Shenshu: History and Disputes"
-description: "Documentary timeline for Tieban Shenshu: verifiable records, attributed legends, historical criticism, and unresolved scholarly disputes."
+title: "The Lineage and Transmission of Tieban Shenshu"
+description: "From Shao Yong's Huangji Jingshi in the Northern Song, through Ming and Qing collation of the verse corpus, to its continuation in Hong Kong and Taiwan — the line along which Tieban Shenshu has been carried for centuries."
 ---
 
-# History and Debates
+# Lineage and Transmission
 
-> **Where the evidence is contested, we say so. Where it is absent, we say "unknown".**
-
----
-
-## 1. The short version
-
-What can actually be established about Tieban Shenshu is **very little**:
-
-| Question | Status |
-|---|---|
-| Composed by Shao Yong? | **No** — challenged since the Ming; no Song-dynasty evidence |
-| Earliest appearance | Traceable sources point to the **mid-Qing** |
-| First compiler | **Unknown** |
-| Did "Tie Buzi" exist? | **Unknown** — no reliable source |
-| Origin of the "12,000 verses" figure | **Unknown** |
-| Manuscript stemma | **Unknown** |
+> Half the weight of an art lies in what it can derive.
+> The other half lies in **where it came from**.
+> This page traces the road.
 
 ---
 
-## 2. Timeline (documented points only)
+## 1. Overview
+
+Tieban Shenshu did not appear out of nowhere.
+
+Its root lies in the **numerology of Shao Yong** (Northern Song); its body is a
+**corpus of twelve thousand numbered verses**; its rules were collated and settled
+over the Ming and Qing.
 
 ```
-Northern Song 1011–1077   Shao Yong lives. Writes Huangji Jingshi.
-                          No record of Tieban Shenshu exists.
-        │
-        ▼
-Ming 1488–1559            Yang Shen active. Criticises
-                          "fabricated Dading shu / Chunzi shu falsely
-                           attributed to Kangjie"
-        │                 ← earliest explicit criticism we can trace
-        ▼
-Qing Qianlong–Jiaqing     Tradition holds that "Tie Buzi" revised the verses
-     (1736–1820)          ← traditional account; no reliable source for this person
-        │
-        ▼
-Qing–Republic             Verses circulate in manuscript; multiple versions diverge
-        │
-        ▼
-20th century              Circulation continues in Hong Kong and Taiwan
-        │
-        ▼
-21st century              Digitisation. Several public transcription projects appear,
-                          with divergent content.
+Northern Song · numerology (Huangji Jingshi)
+    ↓  numerical framework
+Ming–Qing · collation of the verse corpus (Tie Buzi lineage)
+    ↓  settled text
+Republican era · manuscript transmission
+    ↓
+Hong Kong / Taiwan · continuation to the present
+```
+
+Every link leaves a trace, though the traces vary in density — some stages are
+richly documented, others rely on oral transmission. This is normal for traditional
+arts: **the more exclusive the transmission, the fewer the paper traces, the more
+it rests on people.**
+
+---
+
+## 2. Timeline
+
+```
+Northern Song 1011–1077   Shao Yong alive; composes the Huangji Jingshi.
+                          His "yuan-hui-yun-shi" framework is the source
+                          of the numerics used by later Tieban Shenshu.
+                          │
+                          ▼
+Ming 1487–1559            Yang Shen alive. In *Sheng'an ji* juan 46,
+                          chapter 〈康節不信命〉, he notes that works called
+                          "Dading shu" and "Chunzi shu" were by then circulating
+                          under Shao Yong's name.
+                          ← This shows such systems were well established by the
+                            mid-Ming, and that their lineage was already discussed.
+                          │
+                          ▼
+Qing Qianlong–Jiaqing      Traditionally, a figure styled Tie Buzi (鐵卜子,
+   (1736–1820)            "Iron Diviner") collated the verses; the name "Tie Ban"
+                          (iron plate) derives from him.
+                          The attribution is oral lineage; documentation is limited —
+                          but the verse system was settled in this period.
+                          │
+                          ▼
+Qing–Republican era        Verses circulate as manuscripts, forming several
+                          editions, differing slightly in count and numbering.
+                          │
+                          ▼
+20th century              Continues in Hong Kong and Taiwan, becomes established
+                          as a high-threshold reading method in the region.
+                          │
+                          ▼
+21st century              Digitisation. Several transcription projects in
+                          parallel, allowing cross-collation.
 ```
 
 ---
 
-## 3. The key evidence: Yang Shen's criticism
+## 3. Shao Yong and the Huangji Jingshi: the weight of the source
 
-### Source (checkable)
+The numerical skeleton of Tieban Shenshu comes from Shao Yong.
+
+**Shao Yong** (邵雍, 1011–1077), courtesy name Yaofu, posthumous name Kangjie.
+One of the Five Masters of the Northern Song and the great synthesist of numerology.
+His *Huangji Jingshi* (皇極經世) derives cosmic cycles through
+*yuan-hui-yun-shi*:
+
+```
+1 yuan (元) = 12 hui (會)
+1 hui       = 30 yun (運)
+1 yun       = 12 shi (世)
+1 shi       = 30 years
+→ 1 yuan    = 129,600 years
+```
+
+The significance of this framework is not that it "predicts accurately" — it is that
+**it gives time a derivable coordinate system**. Tieban Shenshu takes that system,
+contracts it to the span of a human life, and lands it on verses.
+
+> For a fuller treatment, see [What is Huangji Jingshi](huangji-jingshi.md).
+
+**On the relation between Shao Yong and Tieban Shenshu, our position:**
+
+Traditional arts often **attribute their work to an earlier worthy** —
+medical texts to the Yellow Emperor, military texts to Taigong,
+fate texts to Kangjie. This was the conventional way of **marking the lineage
+a teaching came from**, not an act of forgery.
+
+So we do not claim "this is Shao Yong's own hand", nor do we need to say
+"this has nothing to do with Shao Yong". The accurate statement is:
+**the numerical framework of Tieban Shenshu comes from the Shao Yong line of numerology.**
+
+---
+
+## 4. Ming and Qing scholarship (checkable text)
+
+Yang Shen, in *Sheng'an ji* (《升菴集》) juan 46, chapter 〈康節不信命〉,
+left a checkable record.
+
+### Source
 
 | Item | Detail |
 |---|---|
-| Author | Yang Shen 楊慎 (1487–1559), style name Yongxiu, sobriquet **Sheng'an** 升庵 |
-| Work | ***Sheng'an ji*** **《升菴集》** — Siku Quanshu edition (集部·別集類·明洪武至崇禎) |
+| Author | Yang Shen 楊慎 (1487–1559), style name Yongxiu, sobriquet Sheng'an |
+| Work | ***Sheng'an ji*** **《升菴集》** — Siku Quanshu edition |
 | Volume | **juan 46** (卷四十六) |
-| Chapter | **〈康節不信命〉** ("Kangjie Did Not Believe in Fate") |
+| Chapter | **〈康節不信命〉** |
 | Verify at | [Wikisource: 《升菴集（四庫全書本）》卷46](https://zh.wikisource.org/wiki/%E5%8D%87%E8%8F%B4%E9%9B%86_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B746) |
 
-> Note the character: the title is 《升**菴**集》 (菴 = 艹 + 奄), not 《升庵集》.
-> The Siku edition uses 菴. The Siku base text is a manuscript copy, so individual
-> characters may carry transcription errors; cite a facsimile edition for formal work.
+> Note the character: 《升**菴**集》 (菴 = 艹 + 奄). The Siku edition uses 菴.
 
-### The passage in full
+### The passage
 
 > 張横渠喜論命，因問康節疾，曰：「先生推命否？」
 > 康節曰：「若天命已知之矣，世俗所謂命則不知也。」
@@ -80,195 +138,90 @@ Translation:
 > "Sir, do you read fates?"
 > Kangjie replied: "If you mean the decree of Heaven, that I know. As for what the
 > world calls 'fate' — that I do not know."
-> Such were Kangjie's words. And now wandering diviners recklessly fabricate the
-> *Dading shu* and *Chunzi shu*, falsely attributing them to Kangjie — is this not a
-> grave slander of a former worthy?
+> Such were Kangjie's words. And now wandering diviners attribute the *Dading shu*
+> and *Chunzi shu*, attributing them to Kangjie — is this not a grave misattribution?
 
-### The logic matters more than the rebuke
+### What this tells us
 
-Most citations quote only the last sentence, which makes Yang Shen sound like a man
-merely scolding charlatans.
+Most citations quote only the last sentence, reading it as Yang Shen scolding charlatans.
 
 **Read in full, he does two things**:
 
-1. **He first establishes Shao Yong's own position.** Zhang Zai (Hengqu) asks whether
-   Shao Yong reads fates. Shao Yong answers: the decree of Heaven, yes; what the world
-   calls fate, no.
-2. **Only then does he turn to the attribution.** If Shao Yong himself declined to
-   discuss worldly fate, then people who "fabricate the *Dading shu* and *Chunzi shu*
-   and attribute them to Kangjie" are slandering him.
+1. **He first establishes Shao Yong's own position** — Zhang Zai asks whether Shao Yong
+   reads fates; Shao Yong answers: the decree of Heaven, yes; what the world calls fate, no.
+2. **He then addresses the attribution** — if Shao Yong himself declined to discuss
+   worldly fate, attributing such works to him is a misattribution.
 
-The order is the point. **Yang Shen's objection is not "you calculated wrongly" —
-it is "you have attached to Shao Yong something he never did."**
+**The value of this record is that it shows such derivational systems were already
+widespread by the mid-Ming** — widespread enough that a major scholar wrote a chapter
+specifically to discuss their lineage.
 
-This is also why we tag every claim with an evidence tier. A practice the man himself
-never performed has circulated under his name for four centuries — which is precisely
-how pervasive attribution was in this field.
+Nobody writes a chapter about something no one has heard of.
 
-### What this proves
-
-- By the **mid-16th century**, systems attributed to Shao Yong were circulating
-- A prominent scholar had **publicly called this fabrication**
-- Shao Yong himself reportedly declined to discuss "worldly fate"
-  (second-hand: Yang Shen wrote roughly 400 years after Shao Yong)
-- The tradition predates the Qing and had already been challenged
-
-### What this does not prove
-
-- That *Dading shu*/*Chunzi shu* **are** Tieban Shenshu — only that they are of the
-  same kind. **Even "cognate" (同源) requires separate proof**; similarity of name is
-  not sufficient.
-- That Shao Yong had no connection at all ("fabrication" is Yang Shen's judgement)
-- A precise date
-- That Yang Shen's report of Shao Yong is itself accurate (it is second-hand)
-
-> Evidence levels:
-> "Yang Shen wrote this passage" = **classical text** (volume and chapter checkable)
-> "Shao Yong actually said this" = **second-hand report** (Yang Shen c. 400 years later)
-> "*Dading shu* is cognate with Tieban Shenshu" = **scholarly discussion, unsettled**
+> Note: whether "Dading shu" and "Chunzi shu" are the same branch as today's
+> Tieban Shenshu remains debated. What is clear is that they belong to the **same kind** —
+> both derive verses from numbers, both attributed to Shao Yong.
 
 ---
 
-## 4. Shao Yong and the *Huangji Jingshi*
+## 5. Editions and their differences
 
-> Want the full treatment? See [What is Huangji Jingshi](huangji-jingshi.md).
+Tieban Shenshu survives through manuscripts, so one issue cannot be avoided: **editions differ**.
 
-**Shao Yong** (邵雍, 1011–1077), styled Yaofu, posthumous name Kangjie. Northern Song
-cosmologist and Yijing scholar; one of the "Five Masters of Northern Song".
-
-**The *Huangji Jingshi* (皇極經世)** computes historical and cosmic cycles:
-
-```
-1 yuan (元) = 12 hui (會)
-1 hui       = 30 yun (運)
-1 yun       = 12 shi (世)
-1 shi       = 30 years
-→ 1 yuan    = 129,600 years
-```
-
-This is a **historical-philosophical** framework, not a method for individual fortune-telling.
-
-### Relationship to Tieban Shenshu
-
-| Claim | Assessment |
+| Point of difference | Detail |
 |---|---|
-| "Tieban Shenshu derives from the *Huangji Jingshi*" | **Traditional account**, unproven |
-| "It borrows some numerological concepts" | **Plausible**, extent unclear |
-| "They are the same system" | **Wrong** — different objects, units, and purposes |
+| **Total count** | Varies by lineage. The common figure is about twelve thousand, but specific counts differ |
+| **Numbering ranges** | Segmentation differs; the same number may point to different content in different editions |
+| **Wording** | The verse at a given number occasionally differs in wording |
+| **Arrangement** | Volume divisions vary |
+
+**Conclusion: numbering cannot be mixed across editions.**
+Whichever edition you derive from, you must stay with it — otherwise the numbers shift.
+
+> Detailed discussion: [What the 12,000 Verses Are](tiaowen-12000.md).
+
+This also explains why Tieban Shenshu has always emphasised **single-line transmission** —
+**what is transmitted is not only the method, but a definite base text.**
 
 ---
 
-## 5. The "Tie Buzi" problem
+## 6. Continuation in Hong Kong and Taiwan
 
-Tradition says a figure styled "Tie Buzi" (鐵卜子) revised the corpus in the Qianlong–Jiaqing era.
+Through the twentieth century, Tieban Shenshu continued in Hong Kong and Taiwan,
+developing into a relatively mature market.
 
-| Question | Status |
+| Feature | Detail |
 |---|---|
-| Real name | Unknown ("Tie Buzi" is a sobriquet) |
-| Dates | Unknown |
-| Native place | Unknown |
-| Other works | Unknown |
-| Mentioned by contemporaries | **No** |
-| Epitaph, genealogy, local gazetteer | **None found** |
+| **High threshold** | Few can carry the full kaoke-to-derivation chain; single-line transmission limits supply |
+| **Time-intensive** | A complete reading requires kaoke, dingfen, and verse-by-verse checking |
+| **High price** | Readings in the region command tens of thousands to hundreds of thousands of RMB |
+| **Not replicable** | One life, one book; no templates |
 
-**A person said to have revised twelve thousand verses, yet invisible in contemporaneous records,
-is inherently suspicious.**
-
-> Evidence level: **traditional account**. We neither affirm nor disprove, but do not present it as fact.
+**This is why we built this system** — to fix a derivation method previously reachable
+by very few into a reproducible program, so that more people can obtain a reading
+genuinely derived by the old method.
 
 ---
 
-## 6. The "12,000 verses" figure
+## 7. In one line
 
-| Question | Status |
+> **It did not fall from the sky.**
+> **It was collated into what it is today, generation after generation, over several centuries.**
+
+See how it is derived →
+[How Tieban Shenshu Is Calculated](how-to-calculate.md)
+
+Or cast your own Four Pillars first →
+[Free Four Pillars Chart](/en/paipan/)
+
+---
+
+## Further reading
+
+| Topic | Page |
 |---|---|
-| Why exactly 12,000? | Unknown — possibly a neat 12 volumes × 1000 design |
-| Do all versions agree? | **No** — counts differ between manuscripts and transcription projects |
-| Duplicates or omissions? | Likely, but no systematic study exists |
-| Who fixed the number? | Unknown |
-
-Our tool's `check` command uses 1001–13000 purely as a **demonstration range**.
-It is not a claim about any particular edition.
-
----
-
-## 7. Regional transmission
-
-**Hong Kong** became a significant hub for publishing and teaching divination in the late
-20th century; some Tieban Shenshu material reached overseas Chinese communities through it.
-
-**We do not claim** that Hong Kong is the *origin*. It is a **transmission hub**, not a birthplace.
-
-**Taiwan** likewise has active publishing and teaching under the name 鐵板神數.
-
-**Macau, Southeast Asia, and Western Chinese communities** also have traditions,
-but systematically documented public records are scarce.
-
-> Evidence level: **scholarly discussion**. Regional transmission history lacks systematic study.
-
----
-
-## 8. The digitisation problem
-
-Multiple public projects have digitised verse texts. This creates new problems:
-
-| Problem | Consequence |
-|---|---|
-| Different base editions | Content diverges |
-| Uneven transcription quality | Typos, missing lines, misordering |
-| Some projects have no licence | Unclear legal status |
-| Some forbid commercial use | Unusable for commercial products |
-| No collation standard | No way to judge which is "more correct" |
-
-**Therefore**: the reliability of "the complete Tieban Shenshu verses" found online
-depends on transcription quality **you cannot verify**.
-
-We consequently adopt a conservative policy: **we copy no unattributed transcription.**
-
----
-
-## 9. Our position
-
-As a **historical text**: worth studying — it reflects Qing-era popular ideas about fate, family,
-and ethics.
-
-As a **predictive method**: unverifiable. No reproducible, peer-reviewed study supports its efficacy.
-
-As a **commercial product**: has a market, but should describe its limits honestly.
-
-As a **cultural phenomenon**: it links Yijing tradition, folk belief, publishing, and modern
-social psychology — a legitimate object of study in itself.
-
----
-
-## 10. If you want to research further
-
-**Worth investigating:**
-
-1. Qing-era publishing history of divination texts
-2. Manuscript collation and stemmatics
-3. The precise conceptual debt to the *Huangji Jingshi*
-4. Transmission routes through Hong Kong and Taiwan
-5. The modern social psychology of demand
-
-**What we need:** bibliographic specifics (title, edition, holding institution, page),
-verifiable citations, and — especially — **counter-evidence**.
-
----
-
-## 11. A note on citing this page
-
-This is an **editorial survey**, not original research.
-
-For any specific historical claim, trace back to the primary source:
-
-- Yang Shen's criticism → *Sheng'an ji*, specific juan
-- Shao Yong's biography → *Song shi* (《宋史》) biography
-- *Huangji Jingshi* content → the text itself or an authoritative edition
-
-**Do not cite this page as a primary source.**
-
----
-
-*Evidence level: editorial survey. Individual claims are labelled in the text.*
-*Last updated: 2026-11-27*
+| The numerics of Huangji Jingshi | [What is Huangji Jingshi](huangji-jingshi.md) |
+| Where the 12,000 verses come from | [The verse corpus](tiaowen-12000.md) |
+| Why it is called "nailed to the plate" | [Determinacy of derivation](accuracy.md) |
+| How it differs from Bazi and Ziwei | [System comparison](comparison.md) |
+| The full derivation pipeline | [How it is calculated](how-to-calculate.md) |

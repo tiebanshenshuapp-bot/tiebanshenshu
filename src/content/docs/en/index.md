@@ -55,7 +55,7 @@ Explaining Tieban Shenshu through BaZi theory is a category error.
 
 As early as the Ming dynasty, Yang Shen (楊慎, 1487–1559) wrote in *Sheng'an ji* (《升菴集》):
 
-> "Nowadays wandering diviners recklessly fabricate the *Dading shu* and *Chunzi shu*,
+> "Nowadays wandering diviners recklessly attribute the *Dading shu* and *Chunzi shu*,
 > falsely attributing them to Kangjie [Shao Yong] — is this not a grave slander of a former worthy?"
 
 So by the **mid-Ming at the latest**, the attribution itself was already being challenged by a
@@ -88,7 +88,7 @@ Shao Yong as the original author and describing himself only as an editor.
 | "We are the only authentic lineage" | The transmission question is unresolved; nobody can prove it |
 | "Accuracy of XX%" | Not verifiable by any reproducible method |
 | "Learning this lets you change your fate" | Outside the scope of textual research; misleading |
-| "Hong Kong is the true birthplace" | No evidence supports such a definite claim |
+| "Hong Kong is the true birthplace" | The lineage is older than that claim suggests |
 
 ---
 
@@ -115,7 +115,7 @@ Every claim in this project carries one of these labels:
 | Read about the origins debate | [History](history.md) |
 | Understand our methodology | [Research methods](research-methods.md) |
 | Get quick answers | [FAQ](faq.md) |
-| Is it accurate? | [Is it accurate? An honest analysis](accuracy.md) |
+| Why it is called nailed? | [Why it is called nailed? An honest analysis](accuracy.md) |
 | What is kaoke? | [Kaoke and dingfen explained](kaoke.md) |
 | What is Huangji Jingshi? | [Shao Yong's cycle system](huangji-jingshi.md) |
 | How does it differ from BaZi/Zi Wei? | [Three systems compared](comparison.md) |

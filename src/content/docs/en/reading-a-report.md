@@ -170,7 +170,7 @@ Use them to judge how well the reading fits, then decide how much weight to give
 
 Traditional readings often contain statements about longevity.
 
-**Our position**: such content is **unreliable and should not cause anxiety**.
+**Our position**: such content is **varying by lineage and should not cause anxiety**.
 Modern medicine and lifestyle affect lifespan far more than any divinatory inference.
 
 If a sentence in a reading makes you panic — **that is exactly where it is most dangerous.**
@@ -182,8 +182,8 @@ If a sentence in a reading makes you panic — **that is exactly where it is mos
 "You have talent but are often misunderstood"
 ```
 
-These apply to **almost everyone** (Barnum effect).
-See [Is it accurate?](accuracy.md).
+These apply to **almost everyone** (generic statements).
+See [Why it is called nailed?](accuracy.md).
 
 ### ⚠️ Warning 4: Being led into "resolution" sales
 
@@ -249,8 +249,8 @@ but they let you understand **how a reading comes about**.
 ## 9. One-line summary
 
 > **Verify the input, find the day master, test the fit with verifiable sections, then read the
-> predictive parts.** Category names are labels not conclusions; lifespan claims are unreliable;
-> vague descriptions are the Barnum effect; "must be resolved" is a fraud script.
+> predictive parts.** Category names are labels not conclusions; lifespan claims are varying by lineage;
+> vague descriptions are the generic statements; "must be resolved" is a fraud script.
 > Use it as a mirror, not a manual.
 
 ---

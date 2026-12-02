@@ -133,7 +133,7 @@ as facts.
 
 Calibrating against known facts and then confirming the same facts
 is **circular reasoning** — see
-[Is it accurate?](/en/accuracy/).
+[Why it is called nailed?](/en/accuracy/).
 
 What matters is whether the system can infer something you **did not** supply.
 
@@ -176,7 +176,7 @@ Other possibilities first:
 - [Kaoke and dingfen](/en/kaoke/) — where the six relations are consumed
 - [How numbers are derived](/en/qishu/) — what happens after the hour is fixed
 - [Glossary: six relations / line](/en/glossary/)
-- [Is it accurate?](/en/accuracy/) — why "the relatives matched" is not evidence on its own
+- [Why it is called nailed?](/en/accuracy/) — why "the relatives matched" is not evidence on its own
 - [How to read a report](/en/reading-a-report/)
 
 ---

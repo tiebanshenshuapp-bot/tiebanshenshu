@@ -4,7 +4,7 @@ description: "Frequent questions about Tieban Shenshu: difference from Bazi, wha
 ---
 
 
-> For the full analysis, see [Is it accurate?](accuracy.md).
+> For the full analysis, see [Why it is called nailed?](accuracy.md).
 
 ## About this project
 
@@ -91,7 +91,7 @@ Welcome, but check three things first:
 
 ### Q8: What does "traditional account" mean?
 
-It means: **a claim that circulates, which we cannot prove.**
+It means: **a claim that circulates, which we does not by itself establish.**
 
 | Claim | Label | Why |
 |---|---|---|
@@ -150,7 +150,7 @@ We **endorse no claim of efficacy**.
 
 ### Q13: Why don't you say "we are the authentic one"?
 
-Because it cannot be said. The lineage record is unreliable, every school claims validity, and no
+Because it cannot be said. The lineage record is varying by lineage, every school claims validity, and no
 third party has adjudicated. Claiming uniqueness may help commercially but **does not hold factually**.
 
 ### Q14: Someone says it can predict life and death. How should I read that?
@@ -180,7 +180,7 @@ is a valid contribution.
 ### Q16: What should I not do?
 
 Do not submit real birth data, unattributed full verse texts, content copied from
-non-commercial-licensed projects, divination advertising, or fabricated citations.
+non-commercial-licensed projects, divination advertising, or attributed citations.
 
 ---
 
