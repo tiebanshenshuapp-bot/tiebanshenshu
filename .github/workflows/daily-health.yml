@@ -48,7 +48,7 @@ jobs:
       # 这里每天查一次：标记消失即报错，让问题在当天暴露而不是几周后才发现。
       - name: SEO 健康巡检
         run: |
-          set -uo pipefail
+          set -u
           echo "### SEO 健康" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "| 项 | 结果 |" >> $GITHUB_STEP_SUMMARY
@@ -59,7 +59,8 @@ jobs:
 
           # 1) sitemap 可达 + URL 数
           SM=$(curl -sS --max-time 25 "$BASE/sitemap-0.xml" || true)
-          N=$(printf '%s' "$SM" | grep -o "<loc>" | wc -l)
+          printf '%s' "$SM" > /tmp/sm.xml
+          N=$(grep -o "<loc>" /tmp/sm.xml | wc -l)
           if [ "$N" -ge 60 ]; then
             echo "| sitemap-0.xml | OK - $N 个 URL |" >> $GITHUB_STEP_SUMMARY
           else
@@ -69,7 +70,7 @@ jobs:
           fi
 
           # 2) sitemap 不应包含重定向页/404
-          BAD=$(printf '%s' "$SM" | grep -oE "<loc>[^<]*(.html|/zh-hans/|404)[^<]*</loc>" | head -3 || true)
+          BAD=$(grep -oE "<loc>[^<]*(.html|/zh-hans/|404)[^<]*</loc>" /tmp/sm.xml | head -3 || true)
           if [ -z "$BAD" ]; then
             echo "| sitemap 纯净度 | OK - 无重定向页 |" >> $GITHUB_STEP_SUMMARY
           else
@@ -80,7 +81,8 @@ jobs:
 
           # 3) robots.txt 指向正确 sitemap
           RB=$(curl -sS --max-time 15 "$BASE/robots.txt" || true)
-          if printf '%s' "$RB" | grep -q "Sitemap: $BASE/sitemap.xml"; then
+          printf '%s' "$RB" > /tmp/rb.txt
+          if grep -q "Sitemap: $BASE/sitemap.xml" /tmp/rb.txt; then
             echo "| robots.txt | OK |" >> $GITHUB_STEP_SUMMARY
           else
             echo "| robots.txt | BAD - sitemap 指向错误 |" >> $GITHUB_STEP_SUMMARY
@@ -90,15 +92,15 @@ jobs:
 
           # 4) 首页 SEO 三要素
           H=$(curl -sS --max-time 25 "$BASE/" || true)
-          [ -n "$(printf '%s' "$H" | grep -o '<link rel="canonical"')" ] \
+          [ -n "$(grep -o '<link rel="canonical"' /tmp/home.html)" ] \
             && echo "| canonical | OK |" >> $GITHUB_STEP_SUMMARY \
             || { echo "| canonical | MISSING |" >> $GITHUB_STEP_SUMMARY; echo "::error::首页缺 canonical"; FAIL=1; }
 
-          [ -n "$(printf '%s' "$H" | grep -o 'og:image')" ] \
+          [ -n "$(grep -o 'og:image' /tmp/home.html)" ] \
             && echo "| og:image | OK |" >> $GITHUB_STEP_SUMMARY \
             || { echo "| og:image | MISSING |" >> $GITHUB_STEP_SUMMARY; echo "::error::首页缺 og:image（分享会变白卡）"; FAIL=1; }
 
-          HRE=$(printf '%s' "$H" | grep -o 'hreflang=' | wc -l)
+          HRE=$(grep -o 'hreflang=' /tmp/home.html | wc -l)
           if [ "$HRE" -ge 5 ]; then
             echo "| hreflang | OK - $HRE 个 |" >> $GITHUB_STEP_SUMMARY
           else
@@ -108,7 +110,7 @@ jobs:
           fi
 
           # 5) JSON-LD
-          [ -n "$(printf '%s' "$H" | grep -o 'application/ld+json')" ] \
+          [ -n "$(grep -o 'application/ld+json' /tmp/home.html)" ] \
             && echo "| JSON-LD | OK |" >> $GITHUB_STEP_SUMMARY \
             || { echo "| JSON-LD | MISSING |" >> $GITHUB_STEP_SUMMARY; echo "::error::首页缺 JSON-LD"; FAIL=1; }
 
@@ -133,7 +135,7 @@ jobs:
 
       - name: 官网互通标记监测（KB 三入口是否仍在）
         run: |
-          set -uo pipefail
+          set -u
           echo "### 官网互通标记" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "| 标记 | 位置 | 状态 |" >> $GITHUB_STEP_SUMMARY
@@ -155,9 +157,12 @@ jobs:
           fi
 
           FAIL=0
+          # 写到临时文件再 grep —— printf|grep -q 在 pipefail 下会因
+          # grep 提前退出触发 SIGPIPE，被误判为失败（2026-12-02 实测）
+          printf '%s' "$HTML" > /tmp/home.html
           check() {
             local mark="$1" where="$2"
-            if printf '%s' "$HTML" | grep -q "$mark"; then
+            if grep -q "$mark" /tmp/home.html; then
               echo "| $mark | $where | OK |" >> $GITHUB_STEP_SUMMARY
             else
               echo "| $mark | $where | MISSING |" >> $GITHUB_STEP_SUMMARY
@@ -168,6 +173,7 @@ jobs:
           check "KB-FOOTER-LINK"    "页脚「研究知识库」"
           check "KB-RESEARCH-BLOCK" "首页文章区块"
           check "KB-NAV-LINK"       "导航三入口"
+          check "KB-TOPBAR-LINK"    "顶栏第一行"
 
           # 数据源也要活着：区块靠它渲染
           if curl -sf --max-time 20 https://docs.tiebanshenshuapp.com/feed.json -o /tmp/feed.json; then
