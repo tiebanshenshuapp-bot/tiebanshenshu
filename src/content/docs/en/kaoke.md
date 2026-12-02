@@ -207,7 +207,7 @@ instead of being vague.
 | 2 | Understand the debate: [Accuracy](accuracy.md), [History](history.md) |
 | 3 | Learn the methodology: [Research methods](research-methods.md) |
 | 4 | Read primary sources: find Qing-era editions, **not just secondary summaries** |
-| 5 | Use the tools: [Online tools](/tiebanshenshu/tools/) for basic conversions |
+| 5 | Use the tools: [Online tools](/tools/) for basic conversions |
 
 ### When reading sources
 

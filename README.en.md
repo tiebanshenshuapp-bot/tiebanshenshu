@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://tiebanshenshuapp-bot.github.io/tiebanshenshu/"><img src="https://img.shields.io/badge/Read%20Online-No%20install-855c1e" alt="read"></a>
-  <a href="https://tiebanshenshuapp-bot.github.io/tiebanshenshu/tools/"><img src="https://img.shields.io/badge/7%20Tools-Runs%20in%20browser-2f6b3a" alt="tools"></a>
-  <a href="https://tiebanshenshuapp-bot.github.io/tiebanshenshu/"><img src="https://img.shields.io/badge/4%20Languages-ZH%2FHK%2FTW%2FEN-4a6fa5" alt="langs"></a>
+  <a href="https://docs.tiebanshenshuapp.com/"><img src="https://img.shields.io/badge/Read%20Online-No%20install-855c1e" alt="read"></a>
+  <a href="https://docs.tiebanshenshuapp.com/tools/"><img src="https://img.shields.io/badge/7%20Tools-Runs%20in%20browser-2f6b3a" alt="tools"></a>
+  <a href="https://docs.tiebanshenshuapp.com/"><img src="https://img.shields.io/badge/4%20Languages-ZH%2FHK%2FTW%2FEN-4a6fa5" alt="langs"></a>
 </p>
 
 <p align="center">
@@ -22,8 +22,8 @@
 </p>
 
 <p align="center">
-  <a href="https://tiebanshenshuapp-bot.github.io/tiebanshenshu/"><strong>→ Open the knowledge base</strong></a>　·　
-  <a href="https://tiebanshenshuapp-bot.github.io/tiebanshenshu/paipan/"><strong>→ Free Four Pillars chart</strong></a>
+  <a href="https://docs.tiebanshenshuapp.com/"><strong>→ Open the knowledge base</strong></a>　·　
+  <a href="https://docs.tiebanshenshuapp.com/paipan/"><strong>→ Free Four Pillars chart</strong></a>
 </p>
 
 ---
@@ -50,19 +50,19 @@ a reading more accurate — but it determines whether what you are reading can b
 
 | | Content | Description |
 |---|---|---|
-| 📖 | **[Overview](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/)** | What Tieban Shenshu is, how it differs from Bazi, and which origin claims hold up |
-| 🔤 | **[Glossary](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/glossary/)** | Kaoke / Dingfen / Tiaowen / Taixuan numbers — each with an **evidence tier** |
-| 📚 | **[Origins and disputes](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/history/)** | Timeline, Yang Shen's original criticism in *Sheng'an Ji*, and what remains unresolved |
-| ✅ | **[Is it accurate? An honest analysis](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/accuracy/)** | Barnum effect, confirmation bias, post-hoc fitting in kaoke — neither hype nor dismissal |
-| 🔬 | **[Research methods](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/research-methods/)** | Our criteria, citation rules, and how to check us yourself |
+| 📖 | **[Overview](https://docs.tiebanshenshuapp.com/en/)** | What Tieban Shenshu is, how it differs from Bazi, and which origin claims hold up |
+| 🔤 | **[Glossary](https://docs.tiebanshenshuapp.com/en/glossary/)** | Kaoke / Dingfen / Tiaowen / Taixuan numbers — each with an **evidence tier** |
+| 📚 | **[Origins and disputes](https://docs.tiebanshenshuapp.com/en/history/)** | Timeline, Yang Shen's original criticism in *Sheng'an Ji*, and what remains unresolved |
+| ✅ | **[Is it accurate? An honest analysis](https://docs.tiebanshenshuapp.com/en/accuracy/)** | Barnum effect, confirmation bias, post-hoc fitting in kaoke — neither hype nor dismissal |
+| 🔬 | **[Research methods](https://docs.tiebanshenshuapp.com/en/research-methods/)** | Our criteria, citation rules, and how to check us yourself |
 | 💻 | **[Command-line tools](demo/README.md)** | Zero-dependency Python, works offline in batch |
 
 ## Use it right now, nothing to install
 
 | | Tool | What it does |
 |---|---|---|
-| 🔯 | **[Four Pillars chart](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/paipan/)** | Enter a Gregorian date, time and birthplace to get the year/month/day/hour pillars, true-solar-time correction, hidden stems and Ten Gods. **Both time conventions are shown** so you can judge for yourself |
-| 🛠 | **[Seven teaching tools](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/tools/)** | Year to ganzhi / 60-cycle lookup / term search / verse-number format check / citation generator / simplified-traditional conversion / ganzhi relations |
+| 🔯 | **[Four Pillars chart](https://docs.tiebanshenshuapp.com/paipan/)** | Enter a Gregorian date, time and birthplace to get the year/month/day/hour pillars, true-solar-time correction, hidden stems and Ten Gods. **Both time conventions are shown** so you can judge for yourself |
+| 🛠 | **[Seven teaching tools](https://docs.tiebanshenshuapp.com/tools/)** | Year to ganzhi / 60-cycle lookup / term search / verse-number format check / citation generator / simplified-traditional conversion / ganzhi relations |
 
 Everything runs locally in your browser — **no sign-up, no data upload, no real name required**.
 
@@ -71,9 +71,9 @@ Everything runs locally in your browser — **no sign-up, no data upload, no rea
 ## Going further
 
 - 🌍 **[Public project survey](research/README.md)** —— Licence analysis of 19 related GitHub repositories (reproducible, with evidence)
-- 📋 **[Quality baseline](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/quality-baseline/)** — The bar we hold ourselves to, including failures
+- 📋 **[Quality baseline](https://docs.tiebanshenshuapp.com/quality-baseline/)** — The bar we hold ourselves to, including failures
 - 🤝 **[Contributing](CONTRIBUTING.md)** —— Corrections, missing citations and translations are all welcome
-- ❓ **[FAQ](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/faq/)**
+- ❓ **[FAQ](https://docs.tiebanshenshuapp.com/en/faq/)**
 
 ---
 
@@ -172,12 +172,12 @@ The tool runs **entirely locally**. It makes no network calls, uploads nothing, 
 
 | Topic | English |
 |---|---|
-| Overview | [docs/en/index.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/) |
-| Getting started | [docs/en/getting-started.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/getting-started/) |
-| Glossary | [docs/en/glossary.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/glossary/) |
-| History and debates | [docs/en/history.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/history/) |
-| Research methods | [docs/en/research-methods.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/research-methods/) |
-| FAQ | [docs/en/faq.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/faq/) |
+| Overview | [docs/en/index.md](https://docs.tiebanshenshuapp.com/en/) |
+| Getting started | [docs/en/getting-started.md](https://docs.tiebanshenshuapp.com/en/getting-started/) |
+| Glossary | [docs/en/glossary.md](https://docs.tiebanshenshuapp.com/en/glossary/) |
+| History and debates | [docs/en/history.md](https://docs.tiebanshenshuapp.com/en/history/) |
+| Research methods | [docs/en/research-methods.md](https://docs.tiebanshenshuapp.com/en/research-methods/) |
+| FAQ | [docs/en/faq.md](https://docs.tiebanshenshuapp.com/en/faq/) |
 
 Other languages: [简体中文](README.md) ｜ [繁體中文（香港／澳門）](README.zh-HK.md) ｜ [正體中文（台灣）](README.zh-TW.md)
 
@@ -239,7 +239,7 @@ A: https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campai
 **Q: Is the tool accurate?**
 A: The tool performs only **publicly verifiable deterministic computation** (sexagenary conversion, index lookup, format checking). It does not implement the private derivation chain and produces no personal readings.
 
-More in the [FAQ](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/en/faq/).
+More in the [FAQ](https://docs.tiebanshenshuapp.com/en/faq/).
 
 ---
 

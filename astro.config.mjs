@@ -2,7 +2,7 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
-const SITE = 'https://tiebanshenshuapp-bot.github.io/tiebanshenshu';
+const SITE = 'https://docs.tiebanshenshuapp.com';
 
 const ORG_JSON_LD = {
   '@context': 'https://schema.org',
@@ -36,8 +36,8 @@ const ORG_JSON_LD = {
 // 铁板神数全球知识库 · Astro + Starlight
 // 采用成熟方案，不自造文档框架。
 export default defineConfig({
-  site: 'https://tiebanshenshuapp-bot.github.io',
-  base: '/tiebanshenshu',
+  site: 'https://docs.tiebanshenshuapp.com',
+  base: '/',
   trailingSlash: 'always',
   build: { format: 'directory' },
   integrations: [
@@ -148,7 +148,7 @@ export default defineConfig({
           tag: 'script',
           attrs: { 'data-pagefind-preload': 'true' },
           content: `(function () {
-  var B = '/tiebanshenshu/pagefind/';
+  var B = '/pagefind/';
   function warm() {
     import(B + 'pagefind.js').then(function (m) {
       if (m && m.options) { m.options({ basePath: B }); }

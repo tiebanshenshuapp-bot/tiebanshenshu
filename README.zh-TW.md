@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://tiebanshenshuapp-bot.github.io/tiebanshenshu/"><img src="https://img.shields.io/badge/%E7%B7%9A%E4%B8%8A%E9%96%B1%E8%AE%80-%E5%8D%B3%E9%96%8B%E5%8D%B3%E7%9C%8B-855c1e" alt="read"></a>
-  <a href="https://tiebanshenshuapp-bot.github.io/tiebanshenshu/tools/"><img src="https://img.shields.io/badge/7%20%E5%80%8B%E5%B7%A5%E5%85%B7-%E7%80%8F%E8%A6%BD%E5%99%A8%E5%85%A7%E5%9F%B7%E8%A1%8C-2f6b3a" alt="tools"></a>
-  <a href="https://tiebanshenshuapp-bot.github.io/tiebanshenshu/"><img src="https://img.shields.io/badge/4%20%E8%AA%9E%E8%A8%80-%E7%B0%A1%2F%E6%B8%AF%2F%E5%8F%B0%2FEN-4a6fa5" alt="langs"></a>
+  <a href="https://docs.tiebanshenshuapp.com/"><img src="https://img.shields.io/badge/%E7%B7%9A%E4%B8%8A%E9%96%B1%E8%AE%80-%E5%8D%B3%E9%96%8B%E5%8D%B3%E7%9C%8B-855c1e" alt="read"></a>
+  <a href="https://docs.tiebanshenshuapp.com/tools/"><img src="https://img.shields.io/badge/7%20%E5%80%8B%E5%B7%A5%E5%85%B7-%E7%80%8F%E8%A6%BD%E5%99%A8%E5%85%A7%E5%9F%B7%E8%A1%8C-2f6b3a" alt="tools"></a>
+  <a href="https://docs.tiebanshenshuapp.com/"><img src="https://img.shields.io/badge/4%20%E8%AA%9E%E8%A8%80-%E7%B0%A1%2F%E6%B8%AF%2F%E5%8F%B0%2FEN-4a6fa5" alt="langs"></a>
 </p>
 
 <p align="center">
@@ -22,8 +22,8 @@
 </p>
 
 <p align="center">
-  <a href="https://tiebanshenshuapp-bot.github.io/tiebanshenshu/"><strong>→ 立即開啟知識庫</strong></a>　·　
-  <a href="https://tiebanshenshuapp-bot.github.io/tiebanshenshu/paipan/"><strong>→ 免費四柱排盤</strong></a>
+  <a href="https://docs.tiebanshenshuapp.com/"><strong>→ 立即開啟知識庫</strong></a>　·　
+  <a href="https://docs.tiebanshenshuapp.com/paipan/"><strong>→ 免費四柱排盤</strong></a>
 </p>
 
 ---
@@ -50,19 +50,19 @@
 
 | | 內容 | 說明 |
 |---|---|---|
-| 📖 | **[入門總覽](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-tw/)** | 鐵板神數是什麼、與八字的區別、源流哪些清楚哪些不清楚 |
-| 🔤 | **[術語索引](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-tw/glossary/)** | 考刻 / 定分 / 條文 / 太玄數 —— 每條標明**證據層級** |
-| 📚 | **[源流與爭議](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-tw/history/)** | 時間線、楊慎《升庵集》的原始批評、哪些問題至今無解 |
-| ✅ | **[準不準？一個誠實的分析](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-tw/accuracy/)** | 巴納姆效應、確認偏誤、考刻的後事擬合 —— 不吹也不黑 |
-| 🔬 | **[研究方法](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-tw/research-methods/)** | 我們的判斷標準、引用規範、你自己怎麼驗我們 |
+| 📖 | **[入門總覽](https://docs.tiebanshenshuapp.com/zh-tw/)** | 鐵板神數是什麼、與八字的區別、源流哪些清楚哪些不清楚 |
+| 🔤 | **[術語索引](https://docs.tiebanshenshuapp.com/zh-tw/glossary/)** | 考刻 / 定分 / 條文 / 太玄數 —— 每條標明**證據層級** |
+| 📚 | **[源流與爭議](https://docs.tiebanshenshuapp.com/zh-tw/history/)** | 時間線、楊慎《升庵集》的原始批評、哪些問題至今無解 |
+| ✅ | **[準不準？一個誠實的分析](https://docs.tiebanshenshuapp.com/zh-tw/accuracy/)** | 巴納姆效應、確認偏誤、考刻的後事擬合 —— 不吹也不黑 |
+| 🔬 | **[研究方法](https://docs.tiebanshenshuapp.com/zh-tw/research-methods/)** | 我們的判斷標準、引用規範、你自己怎麼驗我們 |
 | 💻 | **[命令列工具](demo/README.md)** | 零依賴 Python，可離線批次呼叫 |
 
 ## 你可以直接用，不必安裝任何東西
 
 | | 工具 | 能做什麼 |
 |---|---|---|
-| 🔯 | **[四柱排盤](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/paipan/)** | 輸入西曆生日 + 時辰 + 出生地，自動算年月日時四柱、真太陽時校正、地支藏干、十神。**兩種時間口徑都列出來**讓你自己取捨 |
-| 🛠 | **[七個教學工具](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/tools/)** | 西曆年轉干支 / 六十甲子查詢 / 術語檢索 / 條文編號格式檢核 / 文獻引用產生 / 繁簡對照 / 干支關係 |
+| 🔯 | **[四柱排盤](https://docs.tiebanshenshuapp.com/paipan/)** | 輸入西曆生日 + 時辰 + 出生地，自動算年月日時四柱、真太陽時校正、地支藏干、十神。**兩種時間口徑都列出來**讓你自己取捨 |
+| 🛠 | **[七個教學工具](https://docs.tiebanshenshuapp.com/tools/)** | 西曆年轉干支 / 六十甲子查詢 / 術語檢索 / 條文編號格式檢核 / 文獻引用產生 / 繁簡對照 / 干支關係 |
 
 全部在瀏覽器本機執行 —— **不需註冊、不上傳任何資料、不詢問真實姓名**。
 
@@ -71,9 +71,9 @@
 ## 如果你想更深入了解
 
 - 🌍 **[公開項目調查](research/README.md)** —— 19 個 GitHub 相關倉庫的授權條款分析（可重現，附證據）
-- 📋 **[品質基線](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/quality-baseline/)** —— 我們給自己訂的門檻，含不及格記錄
+- 📋 **[品質基線](https://docs.tiebanshenshuapp.com/quality-baseline/)** —— 我們給自己訂的門檻，含不及格記錄
 - 🤝 **[參與貢獻](CONTRIBUTING.md)** —— 糾錯、補充文獻出處、貢獻譯文都歡迎
-- ❓ **[常見問題](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-tw/faq/)**
+- ❓ **[常見問題](https://docs.tiebanshenshuapp.com/zh-tw/faq/)**
 
 ---
 
@@ -169,12 +169,12 @@ python tieban_open_tools.py cite "皇極經世"
 
 | 文件 | 正體（台灣） |
 |---|---|
-| 入門總覽 | [docs/zh-tw/index.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-tw/) |
-| 快速上手 | [docs/zh-tw/getting-started.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-tw/getting-started/) |
-| 術語表 | [docs/zh-tw/glossary.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-tw/glossary/) |
-| 源流與爭議 | [docs/zh-tw/history.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-tw/history/) |
-| 研究方法 | [docs/zh-tw/research-methods.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-tw/research-methods/) |
-| 常見問題 | [docs/zh-tw/faq.md](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-tw/faq/) |
+| 入門總覽 | [docs/zh-tw/index.md](https://docs.tiebanshenshuapp.com/zh-tw/) |
+| 快速上手 | [docs/zh-tw/getting-started.md](https://docs.tiebanshenshuapp.com/zh-tw/getting-started/) |
+| 術語表 | [docs/zh-tw/glossary.md](https://docs.tiebanshenshuapp.com/zh-tw/glossary/) |
+| 源流與爭議 | [docs/zh-tw/history.md](https://docs.tiebanshenshuapp.com/zh-tw/history/) |
+| 研究方法 | [docs/zh-tw/research-methods.md](https://docs.tiebanshenshuapp.com/zh-tw/research-methods/) |
+| 常見問題 | [docs/zh-tw/faq.md](https://docs.tiebanshenshuapp.com/zh-tw/faq/) |
 
 其他語言：[简体中文](README.md) ｜ [繁體中文（香港／澳門）](README.zh-HK.md) ｜ [English](README.en.md)
 
@@ -236,7 +236,7 @@ A：官網 https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&ut
 **Q：工具準不準？**
 A：工具只做**可公開核查的確定性計算**（干支換算、序號查詢、格式檢查）。它不實作私有取數鏈，不給出任何個人命運結論。
 
-更多問題見 [常見問題](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-tw/faq/)。
+更多問題見 [常見問題](https://docs.tiebanshenshuapp.com/zh-tw/faq/)。
 
 ---
 

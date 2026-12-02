@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tiebanshenshuapp-bot.github.io/tiebanshenshu/sitemap.xml
+Sitemap: https://docs.tiebanshenshuapp.com/sitemap.xml

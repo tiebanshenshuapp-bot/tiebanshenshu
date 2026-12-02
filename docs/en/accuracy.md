@@ -260,7 +260,7 @@ Our public documentation and tools will remain free.
 | History of the system | [History and debates](history.md) |
 | Our methodology | [Research methods](research-methods.md) |
 | More questions | [FAQ](faq.md) |
-| Try it yourself | [Online tools](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/tools/) |
+| Try it yourself | [Online tools](https://docs.tiebanshenshuapp.com/tools/) |
 
 ---
 

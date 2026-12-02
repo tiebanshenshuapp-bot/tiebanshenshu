@@ -251,7 +251,7 @@ description: "鐵板神數準不準？本文不吹不黑：分析為什麼這類
 | 這套東西的歷史 | [源流與爭議](history.md) |
 | 我們的研究方法 | [研究方法](research-methods.md) |
 | 更多常見問題 | [FAQ](faq.md) |
-| 試着自己算一下 | [在線工具](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/tools/) |
+| 試着自己算一下 | [在線工具](https://docs.tiebanshenshuapp.com/tools/) |
 
 ---
 

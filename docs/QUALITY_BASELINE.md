@@ -26,7 +26,7 @@
 **根因**：`docs/_layouts/default.html` 中 hreflang 的 `href` 用了相对路径：
 
 ```html
-<link rel="alternate" hreflang="zh-Hans" href="/tiebanshenshu/zh-hans/">
+<link rel="alternate" hreflang="zh-Hans" href="/zh-hans/">
 ```
 
 而 Google 规范明确要求 hreflang 必须是**绝对 URL**（含协议与域名）。
@@ -37,7 +37,7 @@ Google 无法建立四个语言版本之间的对应关系。
 
 ```html
 <link rel="alternate" hreflang="zh-Hans"
-      href="https://tiebanshenshuapp-bot.github.io/tiebanshenshu/zh-hans/">
+      href="https://docs.tiebanshenshuapp.com/zh-hans/">
 ```
 
 **验证**：线上实测 5 条 hreflang 均为绝对 URL（见下）。

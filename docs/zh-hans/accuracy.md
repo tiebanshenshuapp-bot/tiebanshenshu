@@ -254,7 +254,7 @@ layout: default
 | 这套东西的历史 | [源流与争议](history.md) |
 | 我们的研究方法 | [研究方法](research-methods.md) |
 | 更多常见问题 | [FAQ](faq.md) |
-| 试着自己算一下 | [在线工具](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/tools/) |
+| 试着自己算一下 | [在线工具](https://docs.tiebanshenshuapp.com/tools/) |
 
 ---
 

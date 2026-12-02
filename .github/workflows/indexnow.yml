@@ -22,7 +22,7 @@ jobs:
       - name: 读取 sitemap 并提交
         env:
           INDEXNOW_KEY: "1458079c7b17fd5f115323379ab8112b"
-          SITE_BASE: "https://tiebanshenshuapp-bot.github.io/tiebanshenshu"
+          SITE_BASE: "https://docs.tiebanshenshuapp.com"
           SITE_HOST: "tiebanshenshuapp-bot.github.io"
         run: |
           set -euo pipefail
