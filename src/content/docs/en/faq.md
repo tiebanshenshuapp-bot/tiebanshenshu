@@ -10,7 +10,7 @@ description: "Frequent questions about Tieban Shenshu: difference from Bazi, wha
 
 ### Q1: Is this repository official? How does it relate to the website?
 
-This is the **officially maintained public research community**. It is **not** the commercial product:
+This is the **officially maintained Tieban Shenshu knowledge base**. It is **not** the commercial product:
 
 | | This repository | Official website |
 |---|---|---|

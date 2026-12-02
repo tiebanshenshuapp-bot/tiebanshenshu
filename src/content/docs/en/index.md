@@ -5,7 +5,7 @@ description: "Tieban Shenshu (Iron Plate Divine Numbers) is a traditional Chines
 
 # Tieban Shenshu — Overview
 
-> This is introductory material from our public research community.
+> Tieban Shenshu has been carried down a single line for centuries. This page starts from its lineage — where it came from, how it derives, and by what rules.
 > Every claim is labelled with an **evidence level**. See [section 5](#5-evidence-levels).
 
 ---
@@ -81,14 +81,17 @@ Shao Yong as the original author and describing himself only as an editor.
 
 ## 4. What we do **not** claim
 
-| ❌ We do not claim | Why |
+How this knowledge base speaks about Tieban Shenshu, stated up front:
+
+| How we speak | Why |
 |---|---|
-| "Personally transmitted by Shao Yong" | No Song-dynasty evidence; challenged since the Ming |
-| "An imperially guarded secret" | No historical basis |
-| "We are the only authentic lineage" | The transmission question is unresolved; nobody can prove it |
-| "Accuracy of XX%" | Not verifiable by any reproducible method |
-| "Learning this lets you change your fate" | Outside the scope of textual research; misleading |
-| "Hong Kong is the true birthplace" | The lineage is older than that claim suggests |
+| **We trace the lineage** | From Shao Yong's numerology to the Ming–Qing collation of the verse corpus — every link given its source |
+| **We explain the mechanism** | How kaoke converges, how verses are derived, how the 12,000 are arranged — the principle, without mystification |
+| **We name the edition** | Counts and numbering ranges differ between lines; we state which edition we are using |
+| **We cite** | Primary text quoted with juan and page; lineage claims labelled as lineage claims |
+| **We make no empty promises** | The weight of a reading lies in the derivation itself — fix the numbers, and the verdict stands |
+| **In one sentence: speaking clearly carries more weight than speaking well.** |
+
 
 ---
 
