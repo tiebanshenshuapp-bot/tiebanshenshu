@@ -10,7 +10,7 @@ const ORG_JSON_LD = {
     {
       '@type': 'Organization',
       '@id': SITE + '/#org',
-      name: '铁板神数公开研究社区',
+      name: '铁板神数',
       alternateName: ['Tieban Shenshu Community', '鐵板神數公開研究社群'],
       url: SITE + '/',
       logo: SITE + '/brand/logo.png',
