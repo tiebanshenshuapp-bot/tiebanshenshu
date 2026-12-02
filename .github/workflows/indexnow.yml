@@ -23,7 +23,7 @@ jobs:
         env:
           INDEXNOW_KEY: "1458079c7b17fd5f115323379ab8112b"
           SITE_BASE: "https://docs.tiebanshenshuapp.com"
-          SITE_HOST: "tiebanshenshuapp-bot.github.io"
+          SITE_HOST: "docs.tiebanshenshuapp.com"
         run: |
           set -euo pipefail
 
