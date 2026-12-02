@@ -72,3 +72,53 @@ h1 {
     padding-block: 0.15em;
   }
 }
+
+/* ================================================================
+   顶栏「官方网站」入口改显式按钮（官网入口改显式按钮）
+   ----------------------------------------------------------------
+   Starlight 的 social 链接默认只显示图标，文字放在 .sr-only 里
+   （屏幕阅读器能读，视觉上隐藏）。访客看不到「官网」两个字，
+   等于入口白放了。这里把文字放出来，并加一个轻边框做成按钮，
+   与知识库的「公开研究」气质保持一致。
+   ================================================================ */
+.social-icons a[href^="https://tiebanshenshuapp.com"] {
+  width: auto;
+  padding-inline: 10px;
+  gap: 6px;
+  height: 32px;
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: 6px;
+  transition: border-color 0.18s, background 0.18s;
+}
+.social-icons a[href^="https://tiebanshenshuapp.com"]:hover {
+  border-color: var(--sl-color-accent);
+  background: var(--sl-color-gray-6);
+}
+.social-icons a[href^="https://tiebanshenshuapp.com"] .sr-only {
+  position: static;
+  width: auto;
+  height: auto;
+  padding: 0;
+  margin: 0;
+  overflow: visible;
+  clip: auto;
+  clip-path: none;
+  white-space: nowrap;
+  font-size: 13px;
+  line-height: 1;
+  color: var(--sl-color-gray-2);
+}
+.social-icons a[href^="https://tiebanshenshuapp.com"]:hover .sr-only {
+  color: var(--sl-color-white);
+}
+/* 窄屏空间紧张：只留图标，避免挤压搜索框与标题 */
+@media (max-width: 56rem) {
+  .social-icons a[href^="https://tiebanshenshuapp.com"] {
+    width: 32px;
+    padding-inline: 0;
+    border: none;
+  }
+  .social-icons a[href^="https://tiebanshenshuapp.com"] .sr-only {
+    display: none;
+  }
+}
