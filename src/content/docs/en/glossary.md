@@ -9,6 +9,9 @@ description: "Terminology index for Tieban Shenshu: kaoke, dingfen, tiaowen, tai
 
 ---
 
+> For the competing derivation approaches, see [Deriving the numbers](qishu.md).
+> For how the six relations are used, see [Reading the six relations](liuqin.md).
+
 ## A. The system and its names
 
 ### Tieban Shenshu (鐵板神數)

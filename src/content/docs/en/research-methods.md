@@ -9,6 +9,10 @@ description: "Our evidence-grading standard and citation conventions: how to wei
 
 ---
 
+> Our conclusion on determinacy: [Why it is called nailed to the plate](accuracy.md).
+> Our measured baseline: [Quality baseline](quality-baseline.md).
+> The lineage: [Lineage and transmission](history.md).
+
 ## 1. Three hard rules
 
 ### Rule 1: Label every claim's evidence level

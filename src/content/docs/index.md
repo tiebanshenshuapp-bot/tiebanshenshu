@@ -129,6 +129,8 @@ description: "铁板神数是按数取条的传统术数体系。本文说明它
 | 常见疑问 | [faq.md](faq.md) |
 | 为什么叫「板上钉钉」？ | [取数的确定性](accuracy.md) |
 | 考刻是什么？ | [考刻定分详解](kaoke.md) |
+| 六亲怎么用？ | [考刻的校验锚点](liuqin.md) |
+| 怎么取数？ | [太玄配数与流传诸法](qishu.md) |
 | 皇极经世是什么？ | [邵雍元会运世详解](huangji-jingshi.md) |
 | 和八字/紫微有什么不同？ | [三大体系对比](comparison.md) |
 | 命书怎么看？ | [逐栏解析与阅读方法](reading-a-report.md) |

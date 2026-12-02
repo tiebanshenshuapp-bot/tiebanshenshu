@@ -5,6 +5,9 @@ description: "What does '12,000 clauses' mean in Tieban Shenshu? Where the figur
 
 # What "12,000 Clauses" Means
 
+> How these clauses are derived: [Deriving the numbers](qishu.md).
+> How to read a finished report: [Reading a report](reading-a-report.md).
+
 People searching "Tieban Shenshu 12,000 clauses" usually want three answers:
 
 1. Is the number real?

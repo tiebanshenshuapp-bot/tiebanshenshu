@@ -63,6 +63,8 @@ If facts are insufficient, candidates cannot converge and one should not force a
 
 > Want the full treatment? See [Kaoke and dingfen](kaoke.md).
 
+> How the numbers are derived, and why schools differ: [Deriving the numbers](qishu.md).
+
 ### Step 4 — Derive clause numbers
 
 - Four pillars, *ke*, *fen* and related parameters map to **clause numbers** by fixed rules

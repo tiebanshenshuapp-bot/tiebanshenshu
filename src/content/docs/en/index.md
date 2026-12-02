@@ -117,6 +117,8 @@ Every claim in this project carries one of these labels:
 | Understand the terminology | [Glossary](glossary.md) |
 | Try something hands-on | [../../demo/README.md](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/blob/main/demo/README.md) |
 | Read about the origins debate | [History](history.md) |
+| How are the six relations used? | [Reading the six relations](liuqin.md) |
+| How are the numbers derived? | [Deriving the numbers](qishu.md) |
 | Understand our methodology | [Research methods](research-methods.md) |
 | Get quick answers | [FAQ](faq.md) |
 | Why it is called nailed? | [Why it is called nailed? An honest analysis](accuracy.md) |

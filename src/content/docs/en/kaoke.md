@@ -96,6 +96,9 @@ can be precisely verified, while personality descriptions are elastic.
 
 ---
 
+> How are the six relations used here? See [Reading the six relations](liuqin.md).
+> What happens after the hour is fixed? See [Deriving the numbers](qishu.md).
+
 ## 4. Why kaoke is the first gate
 
 Kaoke / dingfen is the most distinctive feature of Tieban Shenshu —
