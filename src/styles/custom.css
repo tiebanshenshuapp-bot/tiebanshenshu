@@ -548,3 +548,77 @@ h1#_top {
   background: var(--tb-chi);
   color: #fbf7ee !important;
 }
+/* ============================================================
+ * 入场动效 · 克制的仪式感
+ *
+ * 原则：
+ *  1. 只动 transform 与 opacity（不触发重排，不影响 LCP/CLS）
+ *  2. 全程 0.5–0.9 秒，不做无限循环，不干扰阅读
+ *  3. prefers-reduced-motion 下全部关闭
+ * ============================================================ */
+
+@keyframes tb-seal-in {
+  from { opacity: 0; transform: rotate(-7deg) scale(0.86); }
+  to   { opacity: 1; transform: rotate(-2.5deg) scale(1); }
+}
+
+@keyframes tb-rise-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes tb-rule-grow {
+  from { transform: scaleX(0); opacity: 0.2; }
+  to   { transform: scaleX(1); opacity: 1; }
+}
+
+@keyframes tb-diamond-in {
+  from { opacity: 0; transform: rotate(45deg) scale(0.2); }
+  to   { opacity: 0.85; transform: rotate(45deg) scale(1); }
+}
+
+/* 印章：像刚盖下去，微微歪一点 */
+.tieban-seal {
+  transform: rotate(-2.5deg);
+  animation: tb-seal-in 0.85s cubic-bezier(0.22, 1.1, 0.36, 1) both;
+  animation-delay: 0.12s;
+}
+
+/* 题签区整体 */
+.tieban-title-block {
+  animation: tb-rise-in 0.7s ease-out both;
+}
+
+/* 朱砂细线：从中心展开 */
+.tieban-title-block .tb-rule {
+  transform-origin: center;
+  animation: tb-rule-grow 0.75s cubic-bezier(0.4, 0, 0.2, 1) both;
+  animation-delay: 0.3s;
+}
+
+/* 副题：稍后浮现 */
+.tieban-title-block .tb-sub {
+  animation: tb-rise-in 0.7s ease-out both;
+  animation-delay: 0.22s;
+}
+
+/* 中式分隔符的菱形 */
+.tieban-huiwen i {
+  animation: tb-diamond-in 0.6s cubic-bezier(0.34, 1.4, 0.64, 1) both;
+  animation-delay: 0.4s;
+}
+
+/* 无障碍与省电：一律关掉 */
+@media (prefers-reduced-motion: reduce) {
+  .tieban-seal,
+  .tieban-title-block,
+  .tieban-title-block .tb-rule,
+  .tieban-title-block .tb-sub,
+  .tieban-huiwen i {
+    animation: none !important;
+    transform: none;
+    opacity: 1;
+  }
+  .tieban-seal { transform: rotate(-2.5deg); }
+  .tieban-huiwen i { transform: rotate(45deg); opacity: 0.85; }
+}
