@@ -35,7 +35,7 @@ Twelve centuries of numerical cosmology. Twelve thousand verses. One converged r
 | | Section | In one line |
 |---|---|---|
 | I | [What this art actually is](#i-what-this-art-actually-is) | Why it dares to promise an ironclad answer when other systems hedge |
-| II | [Use it now, install nothing](#ii-use-it-now-install-nothing) | Chart casting and eight teaching tools, all in your browser |
+| II | [Use it now, install nothing](#ii-use-it-now-install-nothing) | Chart casting and seven teaching tools, all in your browser |
 | III | [What the library holds](#iii-what-the-library-holds) | 65 pages, four languages, from terminology to transmission history |
 | IV | [Open-source boundary](#iv-open-source-boundary) | ✅ open / ❌ closed, item by item |
 | V | [Licence](#v-licence) | Code MIT, docs CC BY 4.0 — **both commercially usable** |
@@ -289,7 +289,7 @@ software downloads are handled on the official site.
 |---|---|
 | Community edition | **v0.1.0** (numbered independently of the commercial software) |
 | Library | **65 pages** (Simplified / Hong Kong / Taiwan / English, each localised) |
-| Teaching tools | 8 functions, browser and Python builds, cross-checked for consistency |
+| Teaching tools | 7 functions, browser and Python builds, cross-checked for consistency |
 | Tests | 26 consistency tests + 280 chart cross-checks |
 | CI | 5 checks (tests / security gate / Markdown / docs / links) |
 | Public verse samples | 0 (not released until provenance and rights are verified) |

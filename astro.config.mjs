@@ -100,7 +100,7 @@ export default defineConfig({
             // Starlight 会给站内相对 link 自动加语言前缀，导致英文页面上
             // 的侧边栏指向 /en/tools/（404）。用完整 URL 绕开加前缀逻辑。
             { label: '四柱排盘', translations: { 'zh-HK': '四柱排盤', 'zh-TW': '四柱排盤', en: 'Four Pillars chart' }, link: SITE + '/paipan/' },
-            { label: '八件教学工具', translations: { 'zh-HK': '八件教學工具', 'zh-TW': '八件教學工具', en: 'Eight teaching tools' }, link: SITE + '/tools/' },
+            { label: '七件教学工具', translations: { 'zh-HK': '七件教學工具', 'zh-TW': '七件教學工具', en: 'Seven teaching tools' }, link: SITE + '/tools/' },
           ],
         },
       ],
