@@ -649,3 +649,66 @@ h1#_top {
   background: rgba(95, 67, 33, 0.055);
   color: var(--tb-long-zhan);
 }
+/* ---------- CTA 按钮：修正对比度 ----------
+ * Lighthouse 报 color-contrast 1.61：文字 #5f4321 压在 #8a5f1c 上。
+ * 原因是 .sl-markdown-content a 的特异性 (0,1,1) 高于 .official-cta__btn (0,1,0)，
+ * 把 color:#fff 覆盖成了深色链接色。这里提升特异性并改用朱砂底。
+ * 朱砂 #c3272b + 米白 #fbf7ee ≈ 5.6:1，过 WCAG AA 4.5:1。
+ */
+.sl-markdown-content a.official-cta__btn,
+.official-cta a.official-cta__btn {
+  background: var(--tb-chi);
+  color: #fbf7ee !important;
+  border-bottom: none;
+}
+
+.sl-markdown-content a.official-cta__btn:hover,
+.official-cta a.official-cta__btn:hover {
+  background: #8c2018;
+  color: #fbf7ee !important;
+  text-decoration: none;
+}
+
+/* 卡片本体也用宣纸内页色，不用 Starlight 的 gray-6 */
+.official-cta {
+  background: #f4ecdc;
+  border-color: var(--tb-hairline);
+  border-left-color: var(--tb-chi);
+}
+
+.official-cta__title { color: var(--tb-long-zhan); }
+.official-cta__desc  { color: var(--tb-li-ke); }
+/* ---------- 代码块：修正对比度 ----------
+ * Lighthouse 报 1.03：Expressive Code 的高亮配色是为深底设计的浅色文字（#d6deeb），
+ * 但本站底色是宣纸内页 #ece0c9，浅压浅，几乎看不见。
+ * 修法：代码块用深墨底（#2b2118）+ 保留原高亮色。
+ * 这是元素级深色，不是页面级黑底，不违反 NO_DARK_SURFACE。
+ */
+.expressive-code,
+.expressive-code pre,
+.sl-markdown-content pre:not(:where(.not-content *)) {
+  background: #241d16 !important;
+  border: 1px solid #3a2f22 !important;
+  border-radius: 3px;
+}
+
+.expressive-code code,
+.expressive-code .ec-line .code span,
+.sl-markdown-content pre:not(:where(.not-content *)) code {
+  color: #e8e2d4;
+}
+
+.expressive-code figcaption,
+.expressive-code .header {
+  background: #2e271f !important;
+  color: #d8c9a8 !important;
+  border-color: #3a2f22 !important;
+}
+
+/* 行内代码保持宣纸内页底 + 墨字 */
+.sl-markdown-content code:not(:where(.not-content *)):not(pre code) {
+  background: #f4ecdc;
+  color: #5f4321;
+  padding: 0.12em 0.35em;
+  border-radius: 2px;
+}

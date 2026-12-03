@@ -27,7 +27,7 @@ Tieban Shenshu dares to say "nailed down" because what it returns is not a tende
 
 Once the birth time is converged to the exact *ke* and *fen*, the batch of verses that belongs to you is pulled out of the twelve-thousand-verse corpus, one by one. Not "you may have some windfall" — verse four thousand and something states it directly. A full traditional reading covers these domains:
 
-| | Domain | What it addresses |
+| # | Domain | What it addresses |
 |---|---|---|
 | I | **Chart foundations** | Background, family footing, native capacity, the arc of a life |
 | II | **Kin relations** | Parents' zodiac animals, number of siblings, spouse's animal, depth of bonds with children |
