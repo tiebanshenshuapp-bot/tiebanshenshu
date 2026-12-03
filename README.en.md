@@ -1,148 +1,200 @@
 <p align="center">
-  <img src="assets/brand/banner.png" alt="Tieban Shenshu · Open Research Knowledge Base" width="100%">
+  <img src="assets/brand/banner.png" alt="Tieban Shenshu · Open Research Library" width="100%">
 </p>
 
-<h1 align="center">Tieban Shenshu · Open Research Knowledge Base</h1>
+<h1 align="center">Tieban Shenshu</h1>
 
 <p align="center">
-<strong>52 documents in 4 languages. Every claim is labelled with its source tier —<br>what comes from primary texts, what is lineage transmission, and where the lineages differ.
+<strong>Nailed down like iron. One character never changes.<br>
+Twelve centuries of numerical cosmology. Twelve thousand verses. One converged reading.</strong>
 </p>
 
 <p align="center">
-  <a href="https://docs.tiebanshenshuapp.com/"><img src="https://img.shields.io/badge/Read%20Online-No%20install-855c1e" alt="read"></a>
-  <a href="https://docs.tiebanshenshuapp.com/tools/"><img src="https://img.shields.io/badge/7%20Tools-Runs%20in%20browser-2f6b3a" alt="tools"></a>
-  <a href="https://docs.tiebanshenshuapp.com/"><img src="https://img.shields.io/badge/4%20Languages-ZH%2FHK%2FTW%2FEN-4a6fa5" alt="langs"></a>
+  <a href="https://docs.tiebanshenshuapp.com/en/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research"><img src="https://img.shields.io/badge/Read%20online-no%20install-855c1e" alt="Read online"></a>
+  <a href="https://docs.tiebanshenshuapp.com/en/tools/?utm_source=github&utm_medium=readme&utm_campaign=tieban_tools"><img src="https://img.shields.io/badge/Teaching%20tools-run%20in%20browser-2f6b3a" alt="Tools"></a>
+  <a href="https://docs.tiebanshenshuapp.com/en/"><img src="https://img.shields.io/badge/4%20languages-zh%20%C2%B7%20hk%20%C2%B7%20tw%20%C2%B7%20en-4a6fa5" alt="4 languages"></a>
 </p>
 
 <p align="center">
   <a href="README.md">简体中文</a> ｜
   <a href="README.zh-HK.md">繁體中文（香港／澳門）</a> ｜
-  <a href="README.zh-TW.md">正體中文（台灣）</a> ｜
+  <a href="README.zh-TW.md">正體中文（臺灣）</a> ｜
   <strong>English</strong>
 </p>
 
 <p align="center">
-  <a href="https://docs.tiebanshenshuapp.com/"><strong>→ Open the knowledge base</strong></a>　·　
-  <a href="https://docs.tiebanshenshuapp.com/paipan/"><strong>→ Free Four Pillars chart</strong></a>
+  <a href="https://docs.tiebanshenshuapp.com/en/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research"><strong>→ Open the library</strong></a>　·　
+  <a href="https://docs.tiebanshenshuapp.com/en/paipan/?utm_source=github&utm_medium=readme&utm_campaign=tieban_paipan"><strong>→ Cast a chart</strong></a>　·　
+  <a href="https://tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research"><strong>→ Official site</strong></a>
 </p>
 
 ---
 
-## Why this repository exists
+## Contents
 
-> Ninety percent of what is written online about Tieban Shenshu repeats the same three lines:
->
-> "Passed down by Shao Yong himself." "A secret of the emperors." "Extremely accurate."
-
-**None of those three has documentary support.**
-
-We are not the fourth parrot. This repository does one thing:
-it takes each claim apart and labels where the evidence comes from —
-a primary source, oral tradition, academic discussion, or our own inference.
-
-For example: the name you see, 鐵板神數, appears in Qing-dynasty texts as 鐵版神數.
-Whether 版 or 板 is correct varies across surviving copies. That detail will not make
-a reading more accurate — but it determines whether what you are reading can be trusted.
+| | Section | In one line |
+|---|---|---|
+| I | [What this art actually is](#i-what-this-art-actually-is) | Why it dares to promise an ironclad answer when other systems hedge |
+| II | [Use it now, install nothing](#ii-use-it-now-install-nothing) | Chart casting and eight teaching tools, all in your browser |
+| III | [What the library holds](#iii-what-the-library-holds) | 65 pages, four languages, from terminology to transmission history |
+| IV | [Open-source boundary](#iv-open-source-boundary) | ✅ open / ❌ closed, item by item |
+| V | [Licence](#v-licence) | Code MIT, docs CC BY 4.0 — **both commercially usable** |
+| VI | [Quick start](#vi-quick-start-no-installation) | Clone and run in one command |
+| VII | [How we source claims](#vii-how-we-source-claims) | Five evidence tiers, every claim labelled |
+| VIII | [Contributing](#viii-contributing) | Citations, translations, tool fixes all welcome |
+| IX | [Official links](#ix-official-links) | The only official addresses |
+| X | [Status](#x-status) | Version, pages, tests, CI |
 
 ---
 
-## What you get
+## I. What this art actually is
 
-| | Content | Description |
-|---|---|---|
-| 📖 | **[Overview](https://docs.tiebanshenshuapp.com/en/)** | What Tieban Shenshu is, how it differs from Bazi, and which origin claims hold up |
-| 🔤 | **[Glossary](https://docs.tiebanshenshuapp.com/en/glossary/)** | Kaoke / Dingfen / Tiaowen / Taixuan numbers — each with an **evidence tier** |
-| 📚 | **[Lineage and transmission](https://docs.tiebanshenshuapp.com/en/history/)** | From Shao Yong to Tie Buzi; the Ming-era Yang Shen passage included with citation |
-| ✅ | **[Why it is called "nailed to the iron plate"](https://docs.tiebanshenshuapp.com/en/accuracy/)** | A finite corpus, the convergence of kaoke, single-line transmission — what gives it the right to speak |
-| 🔬 | **[Research methods](https://docs.tiebanshenshuapp.com/en/research-methods/)** | Our criteria, citation rules, and how to check us yourself |
-| 💻 | **[Command-line tools](demo/README.md)** | Zero-dependency Python, works offline in batch |
+**Tieban Shenshu** (鐵板神數 / 铁板神数 / *Tiě Bǎn Shén Shù*), also written
+**Tie Ban Shen Shu** and sometimes rendered in English as **Iron Plate Divine Numbers**
+or **Iron Plate Numerology**, is a Chinese metaphysical system attributed to
+Shao Yong (邵雍, 1011–1077) of the Northern Song. It belongs to the same broad
+family as Bazi (八字, Four Pillars of Destiny) and Zi Wei Dou Shu (紫微斗數, Purple Star
+Astrology). All three fall under **Chinese metaphysics** — the branch of traditional
+Chinese thought that maps time and number onto fate — and Western readers most often
+meet them under the heading
+**Chinese astrology** or **Chinese numerology**.
 
-## Use it right now, nothing to install
+The name carries its own claim: **板上釘釘** — *nailed to the iron plate*.
+
+Most systems speak in tendencies. "You may lean toward…", "the general direction is…".
+Tieban Shenshu does not. It returns **numbered verses**:
+
+> Verse 4082 says one thing. Verse 10349 says another. Twelve thousand verses, each with fixed text.
+> Converge the birth time to the right *ke* (刻), and exactly one verse answers. Not two. Not "probably".
+
+**One character never changes. That is what "iron plate" means.**
+
+### I.1 What holds that claim up
+
+Three things:
+
+| Pillar | What it is |
+|---|---|
+| **A finite corpus** | 12,000 verses is a *closed set*. Finite can be enumerated. Enumerated can be mapped one-to-one. Only a one-to-one mapping can dare to be definite |
+| **Ke-convergence (考刻定分)** | Each double-hour divides into eight *ke*; each *ke* into fifteen *fen*. Kin data — parents' zodiac animals, number of siblings, spouse's animal — is used to step through the *ke* until only one reading survives |
+| **A transmission rule** | Taught master-to-disciple without public texts. This is why the system is surrounded by mystique — and why nobody today can simply cite a critical edition |
+
+That third point is now sayable out loud: **the bottleneck was never the algorithm, it is the material.**
+Manuscripts are scattered across Hong Kong and Taiwan lineages, with characters that disagree
+line by line. No authoritative edition exists to cite. Our first job is to make that situation legible.
+
+### I.2 Where the mathematics comes from
+
+Nothing here appeared from nowhere:
+
+- **The cosmological layer** — Shao Yong's *Huangji Jingshi* (皇極經世), cycling epochs through *yuan-hui-yun-shi*.
+- **The numerical layer** — Yang Xiong's *Taixuan Jing* (太玄經, Western Han), folding the *pairing* and
+  *clashing* relations of stems and branches into single digits.
+- **The trigram layer** — the Najia (納甲) system of the Jing Fang lineage (Han dynasty), installing
+  stems and branches into the six lines of a hexagram and reading numbers from line positions.
+
+Each layer has explicit rules and citable classical text. **How they were stitched together into
+Tieban Shenshu is exactly where the manuscript traditions diverge** — and that divergence is the
+first thing this repository sets out to show plainly.
+
+> A Ming-dynasty record survives: Yang Shen's *Sheng'an Ji* (《升菴集》), juan 46, "Kangjie bu xin ming"
+> (〈康節不信命〉). It establishes that this lineage was already well known by the mid-Ming.
+> We checked the passage character by character against the edition — see
+> [Transmission and lineage](https://docs.tiebanshenshuapp.com/en/history/?utm_source=github&utm_medium=readme&utm_campaign=tieban_history).
+
+---
+
+## II. Use it now, install nothing
+
+Everything runs locally in your browser — **no registration, no upload, no real name required,
+no data retained**.
 
 | | Tool | What it does |
 |---|---|---|
-| 🔯 | **[Four Pillars chart](https://docs.tiebanshenshuapp.com/paipan/)** | Enter a Gregorian date, time and birthplace to get the year/month/day/hour pillars, true-solar-time correction, hidden stems and Ten Gods. **Both time conventions are shown** so you can judge for yourself |
-| 🛠 | **[Seven teaching tools](https://docs.tiebanshenshuapp.com/tools/)** | Year to ganzhi / 60-cycle lookup / term search / verse-number format check / citation generator / simplified-traditional conversion / ganzhi relations |
+| 🔯 | **[Four Pillars chart](https://docs.tiebanshenshuapp.com/en/paipan/?utm_source=github&utm_medium=readme&utm_campaign=tieban_paipan)** | Gregorian birth date + hour + birthplace → year / month / day / hour pillars — a full **birth chart** with true-solar-time correction, hidden stems, and the ten gods. **Both time conventions shown side by side** — you decide |
+| 🛠 | **[Teaching tool set](https://docs.tiebanshenshuapp.com/en/tools/?utm_source=github&utm_medium=readme&utm_campaign=tieban_tools)** | Gregorian→ganzhi year conversion, sexagenary lookup, term search, verse-number format check, citation generator, simplified/traditional comparison, stem-branch relations |
 
-Everything runs locally in your browser — **no sign-up, no data upload, no real name required**.
+### Why true solar time matters
 
----
+"3 p.m. Beijing time" falls in a *different double-hour* in Urumqi than in Shanghai.
 
-## Going further
+Off by one double-hour and the entire ke-convergence collapses — the verse you retrieve simply
+will not match. So our chart tool **presents true solar time and clock time side by side**,
+spelling out longitude, equation of time, and day-boundary edge cases.
 
-- 🌍 **[Public project survey](research/README.md)** —— Licence analysis of 19 related GitHub repositories (reproducible, with evidence)
-- 📋 **[Quality baseline](https://docs.tiebanshenshuapp.com/quality-baseline/)** — The bar we hold ourselves to, including failures
-- 🤝 **[Contributing](CONTRIBUTING.md)** —— Corrections, missing citations and translations are all welcome
-- ❓ **[FAQ](https://docs.tiebanshenshuapp.com/en/faq/)**
-
----
-
-## Scope, stated up front
-
-**Public**: terminology, historical origins, research methods, public calendar conversion (Four Pillars, ganzhi).
-**Not public**: the complete verse corpus, the kaoke/dingfen algorithm, the commercial source code.
-These are the core of the commercial product; publishing them would leave no room for independent developers to make a living.
-
-**Code is MIT, documentation is CC BY 4.0 — both may be used commercially.**
-
-Use the code freely. Republish the docs freely. The only requirement is
-**attribution**. We do not need a licence to protect anything: the real
-commercial core (the complete verse corpus, the kaoke algorithm, the
-application source) is not in this repository at all.
-
-The commercial edition and full functionality live at —
-<a href="https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link">tiebanshenshuapp.com</a>
-(one line is enough; we are not selling here).
+This is not hard to implement. Many online chart tools skip it. When they do, anyone born far
+from the standard meridian runs one double-hour off and never finds out — and the person who is
+wrong has no way to know it is the calculation, not the art.
 
 ---
 
-<p align="center">
-<sub>If this repository saved you a wrong turn,<br>
-<a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/stargazers"><strong>a ⭐ is the best support</strong></a>
-— it helps the people who genuinely want to research this find their way here.</sub>
-</p>
+## III. What the library holds
 
----
+**65 pages across four languages** (Simplified Chinese, Hong Kong Traditional, Taiwan Traditional,
+English) — each genuinely localised, not machine-translated.
 
-## What this is
-
-This repository is the **public research community and educational demo project** for **Tieban Shenshu** (鐵板神數 / 铁板神数, also written 鐵版神數 — "Iron Plate Divine Numbers").
-
-Tieban Shenshu is a Qing-dynasty Chinese numerology system attributed by tradition to Shao Yong (邵雍, 1011–1077) of the Northern Song. It is known for **kaoke** (考刻) — narrowing a birth time to a specific fifteen-minute *ke* — and for mapping derived numbers to numbered verses (條文 / tiaowen) in a corpus of roughly twelve thousand entries.
-
-It is a historical divination text worth studying as literature, and a tradition whose origins and authenticity remain actively debated.
-
-**What we publish here:**
-
-- Introductory material, terminology, and a research index
-- Independent, runnable **educational tools** (no commercial engine involved)
-- Citation methods and source provenance for public literature
-- A small number of **clearly attributed** public excerpts
-
-**What we do not publish here:**
-
-- The private commercial engine, the complete verse corpus, or the full kaoke rule set
-- Commercial client source code, installers, licensing, or payment implementation
-- Any customer name, birth data, reading report, or order record
-
-> **The commercial software and its private algorithms are not part of this repository.** For full functionality, visit the official website.
-
----
-
-## Official links
-
-| Purpose | URL | Status |
+| | Content | What you get |
 |---|---|---|
-| Official website | https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link | Verified reachable |
-| Free trial | https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=trial_cta | Verified as a live trial page |
-
-> These are the **only official entry points**. This community does not distribute commercial software and does not claim lineage authority on behalf of any school.
+| 📖 | [Overview](https://docs.tiebanshenshuapp.com/en/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research) | What Tieban Shenshu is; how it differs from Bazi and Zi Wei Dou Shu |
+| 🔤 | [Glossary](https://docs.tiebanshenshuapp.com/en/glossary/?utm_source=github&utm_medium=readme&utm_campaign=tieban_glossary) | Kaoke / dingfen / tiaowen / taixuan numbers / najia, defined one by one |
+| 📚 | [Transmission and lineage](https://docs.tiebanshenshuapp.com/en/history/?utm_source=github&utm_medium=readme&utm_campaign=tieban_history) | Shao Yong's lineage through to Hong Kong and Taiwan, with citable Ming sources |
+| ✅ | [Why "nailed to the iron plate"](https://docs.tiebanshenshuapp.com/en/accuracy/?utm_source=github&utm_medium=readme&utm_campaign=tieban_accuracy) | Finite corpus + ke-convergence + transmission rule — the three pillars |
+| 🎯 | [Ke-convergence](https://docs.tiebanshenshuapp.com/en/kaoke/?utm_source=github&utm_medium=readme&utm_campaign=tieban_kaoke) | Twelve double-hours, eight ke, fifteen fen — how kin data converges the reading |
+| 👪 | [Kin verification](https://docs.tiebanshenshuapp.com/en/liuqin/?utm_source=github&utm_medium=readme&utm_campaign=tieban_liuqin) | Parents' animals, sibling counts, spouse's animal — the anchors that pin the hour |
+| 🔢 | [Numerical derivation](https://docs.tiebanshenshuapp.com/en/qishu/?utm_source=github&utm_medium=readme&utm_campaign=tieban_qishu) | The six-line taixuan mnemonic, the full stem-branch table, and how Najia differs |
+| 📜 | [Twelve thousand verses](https://docs.tiebanshenshuapp.com/en/tiaowen-12000/?utm_source=github&utm_medium=readme&utm_campaign=tieban_12000) | Where the number comes from, how numbering works, why it must be finite |
+| ☯️ | [Huangji Jingshi](https://docs.tiebanshenshuapp.com/en/huangji-jingshi/?utm_source=github&utm_medium=readme&utm_campaign=tieban_huangji) | Shao Yong's epoch cosmology and its relation to Tieban Shenshu |
+| 🔬 | [How we source claims](https://docs.tiebanshenshuapp.com/en/research-methods/?utm_source=github&utm_medium=readme&utm_campaign=tieban_method) | Five evidence tiers, and how to check us |
 
 ---
 
-## Quick start (no installation)
+## IV. Open-source boundary
 
-This repository ships a **zero-dependency** educational tool. Python 3.9+ is all you need:
+One table, stated plainly. **Writing it down is not defensiveness — it tells people where to look.**
+
+| | Contents |
+|---|---|
+| ✅ **Open** | Terminology, transmission history, research method, public calendar arithmetic (four pillars / ganzhi / true solar time), teaching-tool source, the entire documentation set, public bibliography |
+| ❌ **Closed** | The complete 12,000-verse corpus, the full ke-convergence rule chain, commercial software source and installers, licensing and payment implementation, and all client names, birth data, readings, and orders |
+
+**Why we cut it here:**
+
+Calendar arithmetic is **public-domain knowledge**. Taixuan numbers belong to Yang Xiong.
+Najia belongs to Jing Fang. Huangji Jingshi belongs to Shao Yong. None of it belongs to anyone.
+Locking public knowledge away only forces the next person to redo the same work from scratch.
+
+The verse corpus and ke-chain are the **commercial core**. Publish those and no independent
+researcher can make a living from the field — and the field loses the people willing to do the
+slow, unglamorous collation work.
+
+So the line is drawn at: **method and material open; finished product and engineering private.**
+
+> If you want to build your own interpretation layer, everything we publish — the terminology
+> system, the evidence tiers, the taixuan mnemonic, the ke-convergence principles — is enough
+> to construct one on top of any LLM. You do not need our commercial engine.
+
+---
+
+## V. Licence
+
+Split by part, each different:
+
+| Content | Licence | Commercial use |
+|---|---|---|
+| **Code** (`demo/`, `scripts/`, `src/`) | [MIT](LICENSE) | ✅ Free to use, keep the notice |
+| **Documentation** (`src/content/docs/`, READMEs) | [CC BY 4.0](LICENSE-DOCS) | ✅ Reproduce, adapt, sell — credit required |
+| **Qing-dynasty and earlier classical text** | Public domain | ✅ No copyright; use freely |
+| **Third-party material** | See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) | Under its original terms |
+
+**In one sentence**: take the code, pass on the docs, sell what you build — just keep the source link.
+
+We do not need a licence to protect anything. The commercial core is not in this repository.
+
+---
+
+## VI. Quick start (no installation)
+
+The repository ships a **zero-dependency** teaching tool. Python 3.9+ is all you need:
 
 ```bash
 git clone https://github.com/tiebanshenshuapp-bot/tiebanshenshu.git
@@ -154,136 +206,118 @@ python tieban_open_tools.py ganzhi 1984
 # 2. Look up a position in the 60-term cycle
 python tieban_open_tools.py jiazi 甲子
 
-# 3. Terminology lookup (labels "traditional account" vs "scholarly discussion")
+# 3. Terminology lookup (evidence tier included)
 python tieban_open_tools.py term 考刻
 
-# 4. Verse-number format check (synthetic samples only, no real verses)
+# 4. Verse-number format check (synthetic samples, no real verses)
 python tieban_open_tools.py check 4082
 
 # 5. Citation generator
 python tieban_open_tools.py cite "皇极经世"
 ```
 
-The tool runs **entirely locally**. It makes no network calls, uploads nothing, and never asks for birth data. See [demo/README.md](demo/README.md).
+The tool **runs entirely locally** — no network, no upload, no birth data required.
+See [demo/README.md](demo/README.md).
 
 ---
 
-## Documentation map
+## VII. How we source claims
 
-| Topic | English |
-|---|---|
-| Overview | [docs/en/index.md](https://docs.tiebanshenshuapp.com/en/) |
-| Getting started | [docs/en/getting-started.md](https://docs.tiebanshenshuapp.com/en/getting-started/) |
-| Glossary | [docs/en/glossary.md](https://docs.tiebanshenshuapp.com/en/glossary/) |
-| History and debates | [docs/en/history.md](https://docs.tiebanshenshuapp.com/en/history/) |
-| Research methods | [docs/en/research-methods.md](https://docs.tiebanshenshuapp.com/en/research-methods/) |
-| FAQ | [docs/en/faq.md](https://docs.tiebanshenshuapp.com/en/faq/) |
+The trouble with Tieban Shenshu is this: **claims outnumber materials.**
 
-Other languages: [简体中文](README.md) ｜ [繁體中文（香港／澳門）](README.zh-HK.md) ｜ [正體中文（台灣）](README.zh-TW.md)
+Anyone can say "passed down from Shao Yong himself." Ask which book, which juan, which edition,
+which page — and the trail goes cold. So every claim here carries an **evidence tier**:
 
----
-
-## How we treat this material
-
-Three rules.
-
-**1. Separate the evidence layers**
-
-| Layer | Meaning | How we handle it |
+| Tier | Meaning | How we handle it |
 |---|---|---|
-| Classical text | Content from Qing-era or earlier editions | Quoted with edition and source noted |
-| Traditional account | Lineage claims, school self-descriptions, folklore | Explicitly labelled "traditional account", not treated as fact |
-| Scholarly discussion | Verifiable philological research | Sourced, with competing views allowed |
-| Community note | Our own editorial explanation | Marked as editorial |
-| Synthetic sample | Fabricated data used only to demonstrate a format | **Prominently labelled as fictitious** |
+| **Classical text** | Qing dynasty or earlier printed editions | Quoted with title, juan, and edition |
+| **Traditional account** | Lineage teaching, school self-description, folk report | Labelled as tradition, kept separate from documented fact |
+| **Scholarly discussion** | Citable philological research | Sourced, multiple readings allowed |
+| **Project interpretation** | Our own synthesis | Marked as editorial |
+| **Synthetic example** | Fake data for format demonstration | Marked conspicuously; never mixed into body text |
 
-**2. We do not claim orthodoxy**
+**This tiering is not modesty — it is a weapon.**
 
-The numerical framework of Tieban Shenshu comes from the Shao Yong line of numerology; the verse system was collated and settled over the Ming and Qing, and has continued in Hong Kong and Taiwan since.
+When someone claims "my lineage alone is authentic," you need one question: *which book, which
+juan, which edition*. No answer means legend. An answer means material. Our work is to make the
+material side as thick as possible.
 
-**3. We make no fate claims**
+### A real example
 
-This project is about **texts and culture**, not prediction services. As a historical divination text, Tieban Shenshu is not a basis for any prediction. Do not use it to make medical, financial, legal, or major life decisions.
+A community reviewer pointed out that we had quoted only half of a sentence from Yang Shen,
+that the argument was therefore incomplete, and that the title should be 《升**菴**集》 rather
+than 《升庵集》. We checked the edition. They were right. We restored the full passage from
+juan 46, corrected it in all four languages, and recorded the fix publicly in
+[commit 1f86556](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/commit/1f86556).
 
----
-
-## Contributing
-
-We welcome:
-
-- Additional bibliographic references, editions, and page numbers
-- Corrections to terminology and regional usage (Hong Kong / Taiwan)
-- Improvements to the educational tool's readability and tests
-- Reports of factual errors
-- Methodological challenges to our approach
-
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) first.
-
-**Please do not submit**: real birth data, personal names, reading reports, internal commercial material, or unattributed full verse texts.
-
-For security reports, see [SECURITY.md](SECURITY.md).
+**Being corrected in public, and then actually changing — that is what credibility is.**
 
 ---
 
-## FAQ
+## VIII. Contributing
 
-**Q: Does this repository contain all 12,000 verses?**
-A: No. We include only a **very small number** of attributed public excerpts (cumulative cap: 30). The complete corpus is a private commercial asset.
+| Welcome | Please do not submit |
+|---|---|
+| Citations, editions, page numbers | Real birth data or personal readings |
+| Translation and regional-usage corrections | Internal commercial material |
+| Teaching-tool and test improvements | Verse text without provenance |
+| Factual errors and dead links | Other people's private data or chat logs |
+| Methodological discussion | — |
 
-**Q: Can I use this code commercially?**
-A: Yes. Code is **MIT**, documentation is **CC BY 4.0** — commercial use is allowed with attribution. See the licence section below.
-
-**Q: How does this relate to the official website?**
-A: https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link is the sole official entry point for the full commercial service. This repository is an independent knowledge and research project — it is neither the commercial edition nor a second divination site.
-
-**Q: Are the ganzhi conversions correct?**
-A: The tool performs only **publicly verifiable deterministic computation** (sexagenary conversion, index lookup, format checking). It does not implement the private derivation chain and produces no personal readings.
-
-More in the [FAQ](https://docs.tiebanshenshuapp.com/en/faq/).
+See [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md),
+and [SECURITY.md](SECURITY.md) for security reports.
 
 ---
 
-## Version and status
+## IX. Official links
+
+| Purpose | Address |
+|---|---|
+| Official site | [tiebanshenshuapp.com](https://tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research) |
+| Library (this project) | [docs.tiebanshenshuapp.com](https://docs.tiebanshenshuapp.com/en/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research) |
+| Chart casting | [docs.tiebanshenshuapp.com/en/paipan](https://docs.tiebanshenshuapp.com/en/paipan/?utm_source=github&utm_medium=readme&utm_campaign=tieban_paipan) |
+| Discussions | [GitHub Discussions](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/discussions) |
+
+These are the **only official addresses**. Commercial licensing, reading commissions, and
+software downloads are handled on the official site.
+
+---
+
+## X. Status
 
 | Item | Value |
 |---|---|
-| Community edition | **v0.1.0** (independent numbering, unrelated to the commercial product) |
-| Documentation | 52 documents (13 each: zh-Hans / zh-HK / zh-TW / en) |
-| Educational tool | 6 commands, zero external dependencies |
-| Tests | 26, all passing |
-| CI | 5 checks (tests / safety / markdown / docs / links) |
-| Public verse excerpts | **0** (not published until the base edition and rights are verified) |
-| Changes | see [CHANGELOG.md](CHANGELOG.md) |
-| Plans | see [ROADMAP.md](ROADMAP.md) |
-
-> **Honest note**: this repository currently has **no verified traffic data**.
-> We do not buy stars, traffic, or reviews. Any view or indexing figure is marked
-> "unknown" until a verifiable source exists.
-
----
-
-## Licence and commercial boundary
-
-| Content | Licence | Commercial use |
-|---|---|---|
-| Our own code (`demo/`, `scripts/`, `src/`) | [MIT](LICENSE) | ✅ Allowed, keep the noticed |
-| Our own documentation (`src/content/docs/`, README) | [CC BY 4.0](LICENSE-DOCS) | ✅ Allowed, attribution required |
-| Qing-era public-domain classical text | Public domain | ✅ Free to use |
-| Third-party material | See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) | Per its original licence |
-
-> **Note**: Code is **MIT**, documentation is **CC BY 4.0** — both are standard, recognised licences that permit commercial use. The only obligation is attribution. We claim no exclusive rights over public-domain classical text.
->
-> Public-domain classical text is not itself copyrightable, and we claim no exclusive rights over it.
+| Community edition | **v0.1.0** (numbered independently of the commercial software) |
+| Library | **65 pages** (Simplified / Hong Kong / Taiwan / English, each localised) |
+| Teaching tools | 8 functions, browser and Python builds, cross-checked for consistency |
+| Tests | 26 consistency tests + 280 chart cross-checks |
+| CI | 5 checks (tests / security gate / Markdown / docs / links) |
+| Public verse samples | 0 (not released until provenance and rights are verified) |
+| Changelog | [CHANGELOG.md](CHANGELOG.md) |
+| Roadmap | [ROADMAP.md](ROADMAP.md) |
 
 ---
 
 ## Notice
 
-- There is no authoritative critical edition of the Tieban Shenshu corpus; manuscript copies differ in wording.
-- This project is for cultural research, digital humanities, and education. It constitutes **no basis for any prediction**.
-- This project provides no medical, financial, or legal advice.
-- Brand and official entry point attribution: see [NOTICE.md](NOTICE.md).
+- Tieban Shenshu has never had a single authoritative edition; manuscript characters differ
+  between transmissions — laying those differences out in the open is precisely what this
+  repository does.
+- This project serves **cultural research and teaching**. Full derivations, reading commissions,
+  and software licensing are handled on the [official site](https://tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research).
+- This project does not provide medical, investment, or legal advice.
+- Brand and official-entry ownership: see [NOTICE.md](NOTICE.md).
 
 ---
 
-[Official website](https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link) ｜ [Free trial](https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=trial_cta) ｜ [Discussions](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/discussions) ｜ [Contributing](CONTRIBUTING.md) ｜ [Security](SECURITY.md)
+<div align="center">
+
+<sub>If this repository saved you a wrong turn,<br>
+<a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/stargazers"><strong>a ⭐</strong></a> is the best thanks —<br>
+it helps the people who actually want to study this find it.</sub>
+
+<br><br>
+
+[Official site](https://tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research) ｜ [Library](https://docs.tiebanshenshuapp.com/en/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research) ｜ [Discussions](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/discussions) ｜ [Contributing](CONTRIBUTING.md) ｜ [Security](SECURITY.md)
+
+</div>
