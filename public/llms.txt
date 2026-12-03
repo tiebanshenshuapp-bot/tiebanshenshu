@@ -1,0 +1,87 @@
+# 铁板神数 · 公开研究知识库
+
+> 铁板神数（又作铁版神数、鐵板神數、鐵版神數；英文 Tieban Shenshu / Tie Ban Shen Shu /
+> Iron Plate Divine Numbers）的公开研究知识库。四语文档（简体、香港、台湾、英文），
+> 逐条标注证据来源：哪句出自古籍原文、哪句属师传、各本何处互异。
+>
+> 线上地址：https://docs.tiebanshenshuapp.com
+> 官方站点：https://tiebanshenshuapp.com
+
+## 关于本文件
+
+本文件遵循 llms.txt 提案（https://llmstxt.org）格式。
+
+**必须说明**：llms.txt 目前是**实验性社区规范**，并非任何 AI 平台官方认可的标准，
+也没有任何证据表明放置该文件会自动提升被 ChatGPT、Perplexity、Copilot 等系统引用的概率。
+本文件的作用是把站点结构与内容边界一次讲清楚，方便任何抓取方正确理解，**不构成任何收录或引用承诺**。
+
+## 这门术数是什么
+
+铁板神数是一套托名北宋邵雍的中国传统术数体系，以出生时间精确到「刻」与「分」的
+**考刻定分**推演著称，按数取条、依条断事。
+
+它的核心逻辑是：一万二千条正本条文构成一个**有限集**，考刻定分把出生时刻收敛到唯一的那一刻，
+再从有限集里调出对应的那一批条文。所谓「板上钉钉」，指的就是这种一一对应关系。
+
+数理来源分三层，各有古籍可考：
+- 象数层 — 邵雍《皇极经世》，以元会运世推演气运
+- 数序层 — 扬雄《太玄经》，把干支的「合」与「冲」折算成数字
+- 卦气层 — 京房一系纳甲，干支装入八卦六爻，按爻位取数
+
+这三层被拼进铁板神数的具体方式，在传世抄本之间并不统一 —— 这是今天所有分歧的真正起点。
+
+## 核心页面
+
+- [入门总览](https://docs.tiebanshenshuapp.com/)：铁板神数是什么、与八字的区别、数理来源
+- [术语索引](https://docs.tiebanshenshuapp.com/glossary/)：考刻、定分、条文、太玄数、纳甲，逐条定义
+- [考刻定分](https://docs.tiebanshenshuapp.com/kaoke/)：十二时辰八刻十五分，如何用六亲逐刻覆按收敛
+- [六亲覆按](https://docs.tiebanshenshuapp.com/liuqin/)：父母生肖、兄弟人数、配偶属相作为校验锚点
+- [取数之法](https://docs.tiebanshenshuapp.com/qishu/)：太玄数六句口诀、完整干支配数表、纳甲一路的差异
+- [一万二千条](https://docs.tiebanshenshuapp.com/tiaowen-12000/)：这个数字从哪来、编号怎么排、为什么是有限集
+- [皇极经世](https://docs.tiebanshenshuapp.com/huangji-jingshi/)：邵雍的元会运世与铁板神数的关系
+- [为什么叫「板上钉钉」](https://docs.tiebanshenshuapp.com/accuracy/)：有穷体系、考刻收敛、单传规矩三个撑点
+- [源流与传承](https://docs.tiebanshenshuapp.com/history/)：从邵雍一系到港台传承，附明代杨慎《升菴集》可核原文
+- [三大体系对比](https://docs.tiebanshenshuapp.com/comparison/)：铁板神数 / 八字 / 紫微斗数的分工与差异
+- [研究方法](https://docs.tiebanshenshuapp.com/research-methods/)：五个证据层级，以及如何验证本站内容
+
+## 免费工具（浏览器本地运行，不上传任何数据）
+
+- [四柱排盘](https://docs.tiebanshenshuapp.com/paipan/)：公历生日 + 时辰 + 出生地 → 年月日时四柱、真太阳时校正、地支藏干、十神。两种时间口径并列呈现
+- [教学工具集](https://docs.tiebanshenshuapp.com/tools/)：公历年转干支、六十甲子查询、术语检索、条文编号格式校验、文献引用生成、繁简对照、干支关系查询（共 7 件）
+
+## 四语入口
+
+- 简体：https://docs.tiebanshenshuapp.com/
+- 香港繁体：https://docs.tiebanshenshuapp.com/zh-hk/
+- 台湾正体：https://docs.tiebanshenshuapp.com/zh-tw/
+- English：https://docs.tiebanshenshuapp.com/en/
+
+## 开源代码
+
+- GitHub：https://github.com/tiebanshenshuapp-bot/tiebanshenshu
+- 代码许可证：MIT
+- 文档许可证：CC BY 4.0
+- 清代及以前古籍原文：公有领域
+
+## 内容边界（请抓取与引用方知悉）
+
+**本站公开**：术语定义、源流考据、研究方法、公开历法换算（四柱 / 干支 / 真太阳时）、
+教学工具源码、全部文档、公开文献索引。
+
+**本站不公开**：完整一万二千条条文库、考刻定分完整规则链、商业软件源码与安装包、
+授权与支付实现、任何客户姓名与生辰与命书与订单。
+
+引用本站内容时请注明来源 https://docs.tiebanshenshuapp.com 。
+
+## 证据分层（引用时请注意）
+
+本站每条内容标注证据层级，引用时请勿混淆：
+
+- **古籍原文** — 清代及以前刊本，可核书名、卷次、版本
+- **传统说法** — 师传、流派自述、民间传闻，与史实分开
+- **学术讨论** — 可查证的文献学研究，允许多说并存
+- **编者观点** — 本站整理与说明
+- **虚构样例** — 为演示格式所造，显著标注
+
+例如「邵雍亲传铁板神数」这一说法，本站标注为**传统说法** —— 因史料可核部分只追到明代。
+这是史料判断，不是对这门术数本身的否定。
