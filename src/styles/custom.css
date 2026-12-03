@@ -308,57 +308,6 @@ h1 {
 /* ================================================================
    深色模式改为「墨色宣纸」（深色模式改为墨色宣纸）
    ----------------------------------------------------------------
-   Starlight 默认深色底是 #17181c（冷灰黑，亮度 23/255），
-   一眼看上去像开发者文档，和本站「宋版册页」的气质不搭，
-   OWNER 也明确说过不要黑的、吓人的。
-
-   改为暖调墨色 #211C16（亮度约 30），并把标题从纯白 #fff
-   降到米白 #F2EBDD —— 墨底米字，是书法的墨色，不是夜店的暗。
-   ================================================================ */
-:root[data-theme='dark'] {
-  --sl-color-bg: #211c16;
-  --sl-color-bg-nav: #262019;
-  --sl-color-bg-sidebar: #262019;
-  --sl-color-bg-inline-code: #2e271f;
-  --sl-color-bg-accent: #3a2f22;
-  --sl-color-text: #e8e2d4;
-  --sl-color-text-accent: #d8c9a8;
-  --sl-color-text-invert: #211c16;
-  --sl-color-hairline: #3a332a;
-  --sl-color-hairline-light: #322b23;
-  --sl-color-hairline-shade: #1a1611;
-  --sl-color-white: #f2ebdd;
-  --sl-color-gray-1: #e8e2d4;
-  --sl-color-gray-2: #cfc4b2;
-  --sl-color-gray-3: #a89a86;
-  --sl-color-gray-4: #7d7263;
-  --sl-color-gray-5: #4a4239;
-  --sl-color-gray-6: #2e271f;
-  --sl-color-black: #211c16;
-  --sl-color-accent-low: #3a2f22;
-  --sl-color-accent: #c9a227;
-  --sl-color-accent-high: #e3c96b;
-}
-
-/* 深色下标题不用纯白，用米白 —— 减少刺眼，也更像墨迹 */
-:root[data-theme='dark'] h1,
-:root[data-theme='dark'] h2,
-:root[data-theme='dark'] h3,
-:root[data-theme='dark'] h4 {
-  color: #f2ebdd;
-}
-
-/* 深色下的代码块与表格，用更接近纸的暖灰 */
-:root[data-theme='dark'] .sl-markdown-content code:not(:where(.not-content *)) {
-  background: #2e271f;
-  color: #e3c96b;
-}
-:root[data-theme='dark'] .sl-markdown-content table {
-  border-color: #3a332a;
-}
-:root[data-theme='dark'] .sl-markdown-content th {
-  background: #2e271f;
-}
 
 /* ============================================================
  * 视觉体系 v2 · 宣纸册页
@@ -644,4 +593,59 @@ h1#_top {
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
   }
+}
+/* ============================================================
+ * NO_DARK_SURFACE_ANYWHERE —— OWNER 明令
+ *
+ * 原话：「不要黑的、恐怖的、吓人的」「符合玄学易学」。
+ * 深色模式此前为 rgb(33,28,22)（亮度 28.6/255），属深色底，违反该令。
+ *
+ * 处理：深色偏好下同样呈现宣纸册页，不做黑底变体。
+ * 这是「不能有黑底」的硬要求，不是可选的审美偏好。
+ * ============================================================ */
+
+:root[data-theme='dark'] {
+  --sl-color-bg: var(--tb-paper);
+  --sl-color-bg-nav: #f8f2e5;
+  --sl-color-bg-sidebar: #f8f2e5;
+  --sl-color-bg-inline-code: #f4ecdc;
+  --sl-color-hairline-shade: var(--tb-hairline);
+  --sl-color-hairline: var(--tb-hairline);
+  --sl-color-hairline-light: #ece0c9;
+  --sl-color-text: var(--tb-qing-li);
+  --sl-color-text-accent: var(--tb-long-zhan);
+  --sl-color-text-invert: #fbf7ee;
+  --sl-color-white: var(--tb-qing-li);
+  --sl-color-black: #fbf7ee;
+  --sl-color-gray-1: #422517;
+  --sl-color-gray-2: #5f4321;
+  --sl-color-gray-3: #775039;
+  --sl-color-gray-4: #9a8465;
+  --sl-color-gray-5: #d8c9ae;
+  --sl-color-gray-6: #ece0c9;
+  --sl-color-gray-7: #f4ecdc;
+  --sl-color-accent-low: #f0e4c8;
+  --sl-color-accent: #8a5f1c;
+  --sl-color-accent-high: #5c3d0e;
+  color-scheme: light;
+}
+
+/* 浏览器原生控件（滚动条、表单）也不要走深色 */
+:root {
+  color-scheme: light only;
+}
+
+/* 深色偏好下，印章与题签保持同一套 */
+:root[data-theme='dark'] .tieban-seal {
+  filter: drop-shadow(0 1px 2px rgba(90,20,16,0.18));
+}
+
+:root[data-theme='dark'] .sl-markdown-content blockquote {
+  background: linear-gradient(90deg, rgba(195,39,43,0.045), rgba(195,39,43,0.01));
+  color: var(--tb-qing-li);
+}
+
+:root[data-theme='dark'] .sl-markdown-content table thead th {
+  background: rgba(95, 67, 33, 0.055);
+  color: var(--tb-long-zhan);
 }
