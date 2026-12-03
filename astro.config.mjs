@@ -102,6 +102,7 @@ export default defineConfig({
           items: [
             { label: '为什么叫板上钉钉', translations: { 'zh-HK': '點解叫板上釘釘', 'zh-TW': '為什麼叫板上釘釘', en: 'Why "nailed to the plate"' }, slug: 'accuracy' },
             { label: '源流与传承', translations: { 'zh-HK': '源流與傳承', 'zh-TW': '源流與傳承', en: 'Lineage' }, slug: 'history' },
+            { label: '历代批命名家', translations: { 'zh-HK': '歷代批命名家', 'zh-TW': '歷代批命名家', en: 'The masters' }, slug: 'masters' },
             { label: '皇极经世', translations: { 'zh-HK': '皇極經世', 'zh-TW': '皇極經世', en: 'Huangji Jingshi' }, slug: 'huangji-jingshi' },
             { label: '三大体系对比', translations: { 'zh-HK': '三大體系對比', 'zh-TW': '三大體系對比', en: 'System comparison' }, slug: 'comparison' },
             { label: '研究方法', translations: { 'zh-HK': '研究方法', 'zh-TW': '研究方法', en: 'Research methods' }, slug: 'research-methods' },
