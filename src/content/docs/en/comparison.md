@@ -115,7 +115,7 @@ There is no mapping. Forcing one produces whatever you wanted to see (reading in
 ### Our stated position
 
 > **Explaining Tieban Shenshu through BaZi theory is a category error.**
-> This is already stated in the [Overview](index.md).
+> This is already stated in the [Overview](/en/).
 
 ---
 
@@ -144,7 +144,7 @@ There is **no agreed standard** for "accurate":
 If someone tells you "Tieban Shenshu is three times more accurate than BaZi," ask:
 **How was that factor of three measured? What sample size? Who evaluated?**
 
-See [Why it is called nailed?](accuracy.md).
+See [Why it is called nailed?](/en/accuracy/).
 
 ---
 
@@ -226,12 +226,12 @@ This is also why Tieban Shenshu is particularly easy to misuse in **high-pressur
 
 | Topic | Page |
 |---|---|
-| Tieban Shenshu intro | [Overview](index.md) |
-| How it is calculated | [Full procedure](how-to-calculate.md) |
-| Kaoke | [The core step](kaoke.md) |
-| Accuracy | [An honest analysis](accuracy.md) |
-| Huangji Jingshi | [The cycle system](huangji-jingshi.md) |
-| Terminology | [Glossary](glossary.md) |
+| Tieban Shenshu intro | [Overview](/en/) |
+| How it is calculated | [Full procedure](/en/how-to-calculate/) |
+| Kaoke | [The core step](/en/kaoke/) |
+| Accuracy | [An honest analysis](/en/accuracy/) |
+| Huangji Jingshi | [The cycle system](/en/huangji-jingshi/) |
+| Terminology | [Glossary](/en/glossary/) |
 
 ---
 

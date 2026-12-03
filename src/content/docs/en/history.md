@@ -94,7 +94,7 @@ The significance of this framework is not that it "predicts accurately" — it i
 **it gives time a derivable coordinate system**. Tieban Shenshu takes that system,
 contracts it to the span of a human life, and lands it on verses.
 
-> For a fuller treatment, see [What is Huangji Jingshi](huangji-jingshi.md).
+> For a fuller treatment, see [What is Huangji Jingshi](/en/huangji-jingshi/).
 
 **On the relation between Shao Yong and Tieban Shenshu, our position:**
 
@@ -178,7 +178,7 @@ Tieban Shenshu survives through manuscripts, so one issue cannot be avoided: **e
 **Conclusion: numbering cannot be mixed across editions.**
 Whichever edition you derive from, you must stay with it — otherwise the numbers shift.
 
-> Detailed discussion: [What the 12,000 Verses Are](tiaowen-12000.md).
+> Detailed discussion: [What the 12,000 Verses Are](/en/tiaowen-12000/).
 
 This also explains why Tieban Shenshu has always emphasised **single-line transmission** —
 **what is transmitted is not only the method, but a definite base text.**
@@ -209,7 +209,7 @@ genuinely derived by the old method.
 > **It was collated into what it is today, generation after generation, over several centuries.**
 
 See how it is derived →
-[How Tieban Shenshu Is Calculated](how-to-calculate.md)
+[How Tieban Shenshu Is Calculated](/en/how-to-calculate/)
 
 Or cast your own Four Pillars first →
 [Free Four Pillars Chart](/en/paipan/)
@@ -220,8 +220,8 @@ Or cast your own Four Pillars first →
 
 | Topic | Page |
 |---|---|
-| The numerics of Huangji Jingshi | [What is Huangji Jingshi](huangji-jingshi.md) |
-| Where the 12,000 verses come from | [The verse corpus](tiaowen-12000.md) |
-| Why it is called "nailed to the plate" | [Determinacy of derivation](accuracy.md) |
-| How it differs from Bazi and Ziwei | [System comparison](comparison.md) |
-| The full derivation pipeline | [How it is calculated](how-to-calculate.md) |
+| The numerics of Huangji Jingshi | [What is Huangji Jingshi](/en/huangji-jingshi/) |
+| Where the 12,000 verses come from | [The verse corpus](/en/tiaowen-12000/) |
+| Why it is called "nailed to the plate" | [Determinacy of derivation](/en/accuracy/) |
+| How it differs from Bazi and Ziwei | [System comparison](/en/comparison/) |
+| The full derivation pipeline | [How it is calculated](/en/how-to-calculate/) |

@@ -56,7 +56,7 @@ Today that verse; ten years from now, still that verse.
 **This is not "the reading may differ each time". This is a reading for life.**
 
 > How the 12,000 came about, and why the count differs between lineages —
-> see [What the 12,000 Verses Are](tiaowen-12000.md).
+> see [What the 12,000 Verses Are](/en/tiaowen-12000/).
 
 ### Ground two — kaoke narrows "roughly" down to "precisely this"
 
@@ -89,7 +89,7 @@ Because it must converge, Tieban Shenshu cannot speak in generalities the way
 other systems can — it has to pin your hour down before it will go further.
 
 > This is why old practitioners said "fixing the hour is the first gate of reading".
-> See [Kaoke and Dingfen](kaoke.md).
+> See [Kaoke and Dingfen](/en/kaoke/).
 
 ### Ground three — single-line transmission, rules unchanged
 
@@ -165,8 +165,8 @@ So the thing worth attending to is not "why it is called nailed", but these two:
 
 Get these two right, and the rest is the system's own business.
 
-> On differences between editions, see [What the 12,000 Verses Are](tiaowen-12000.md).
-> On how the hour converges, see [Kaoke and Dingfen](kaoke.md).
+> On differences between editions, see [What the 12,000 Verses Are](/en/tiaowen-12000/).
+> On how the hour converges, see [Kaoke and Dingfen](/en/kaoke/).
 
 ---
 
@@ -175,7 +175,7 @@ Get these two right, and the rest is the system's own business.
 > **It is called the iron plate because it refuses to give you a vague answer.**
 
 See how the whole thing is derived, step by step →
-[How Tieban Shenshu Is Calculated](how-to-calculate.md)
+[How Tieban Shenshu Is Calculated](/en/how-to-calculate/)
 
 Or cast your own Four Pillars first →
 [Free Four Pillars Chart](/en/paipan/)
@@ -186,11 +186,11 @@ Or cast your own Four Pillars first →
 
 | Topic | Page |
 |---|---|
-| How it is calculated | [How it is calculated](how-to-calculate.md) |
-| Where it comes from | [Lineage and transmission](history.md) |
-| What the 12,000 verses are | [The verse corpus](tiaowen-12000.md) |
-| Why kaoke comes first | [Kaoke and Dingfen](kaoke.md) |
-| How to read a finished report | [Reading a report](reading-a-report.md) |
+| How it is calculated | [How it is calculated](/en/how-to-calculate/) |
+| Where it comes from | [Lineage and transmission](/en/history/) |
+| What the 12,000 verses are | [The verse corpus](/en/tiaowen-12000/) |
+| Why kaoke comes first | [Kaoke and Dingfen](/en/kaoke/) |
+| How to read a finished report | [Reading a report](/en/reading-a-report/) |
 | Try it yourself | [Free tools](/en/tools/) |
 
 ---

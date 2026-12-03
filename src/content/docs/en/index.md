@@ -5,8 +5,21 @@ description: "Tieban Shenshu (Iron Plate Divine Numbers) is a traditional Chines
 
 # Tieban Shenshu — Overview
 
-> Tieban Shenshu has been carried down a single line for centuries. This page starts from its lineage — where it came from, how it derives, and by what rules.
-> Every claim is labelled with an **evidence level**. See [section 5](#5-evidence-levels).
+<div class="tieban-title-block">
+  <span class="tb-main">Tieban Shenshu</span>
+  <span class="tb-sub">Nailed to the iron plate · one character never changes</span>
+  <span class="tb-rule"></span>
+</div>
+
+<img src="/brand/seal.svg" alt="Tieban Shenshu seal" class="tieban-seal">
+
+Most systems answer in tendencies — "you may lean toward", "the general direction is". This one answers in **numbered verses**: verse 4082 says one thing, verse 10349 says another, and the corpus of twelve thousand has fixed text for each. Once the birth time is converged through *ke* and *fen*, exactly one verse answers.
+
+**That is what "iron plate" means.**
+
+<span class="tieban-huiwen" aria-hidden="true"><i></i></span>
+
+This page covers three things: what the system is, how it differs from Bazi, and where its mathematics comes from. Read on, or cast your own four pillars first with the [chart tool](/en/paipan/) — no registration, nothing uploaded.
 
 ---
 
@@ -28,7 +41,7 @@ Three defining features:
 
 ## 2. How it differs from BaZi
 
-> Full comparison (including Zi Wei Dou Shu): [Three systems compared](comparison.md).
+> Full comparison (including Zi Wei Dou Shu): [Three systems compared](/en/comparison/).
 
 People often conflate Tieban Shenshu with BaZi (八字, the Four Pillars system). They are not the same:
 
@@ -114,23 +127,23 @@ Every claim in this project carries one of these labels:
 
 | You want to… | Go to |
 |---|---|
-| Understand the terminology | [Glossary](glossary.md) |
+| Understand the terminology | [Glossary](/en/glossary/) |
 | Try something hands-on | [../../demo/README.md](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/blob/main/demo/README.md) |
-| Read about the origins debate | [History](history.md) |
-| How are the six relations used? | [Reading the six relations](liuqin.md) |
-| How are the numbers derived? | [Deriving the numbers](qishu.md) |
-| Understand our methodology | [Research methods](research-methods.md) |
-| Get quick answers | [FAQ](faq.md) |
-| Why it is called nailed? | [Why it is called nailed? An honest analysis](accuracy.md) |
-| What is kaoke? | [Kaoke and dingfen explained](kaoke.md) |
-| What is Huangji Jingshi? | [Shao Yong's cycle system](huangji-jingshi.md) |
-| How does it differ from BaZi/Zi Wei? | [Three systems compared](comparison.md) |
-| How do I read a report? | [Section-by-section guide](reading-a-report.md) |
+| Read about the origins debate | [History](/en/history/) |
+| How are the six relations used? | [Reading the six relations](/en/liuqin/) |
+| How are the numbers derived? | [Deriving the numbers](/en/qishu/) |
+| Understand our methodology | [Research methods](/en/research-methods/) |
+| Get quick answers | [FAQ](/en/faq/) |
+| Why it is called nailed? | [Why it is called nailed? An honest analysis](/en/accuracy/) |
+| What is kaoke? | [Kaoke and dingfen explained](/en/kaoke/) |
+| What is Huangji Jingshi? | [Shao Yong's cycle system](/en/huangji-jingshi/) |
+| How does it differ from BaZi/Zi Wei? | [Three systems compared](/en/comparison/) |
+| How do I read a report? | [Section-by-section guide](/en/reading-a-report/) |
 | 🔯 Want to cast a chart? | [Four Pillars, free online (true solar time)](/paipan/) |
-| What are the 12,000 verses? | [Count and provenance](tiaowen-12000.md) |
-| Get started fast | [Getting started](getting-started.md) |
-| 🧭 [How it is calculated](how-to-calculate.md) | Five steps: record → cast → calibrate → derive → compile |
-📚 **[What "12,000 clauses" means](tiaowen-12000.html)** — where the figure comes from, why editions differ, why numbers are not portable
+| What are the 12,000 verses? | [Count and provenance](/en/tiaowen-12000/) |
+| Get started fast | [Getting started](/en/getting-started/) |
+| 🧭 [How it is calculated](/en/how-to-calculate/) | Five steps: record → cast → calibrate → derive → compile |
+📚 **[What "12,000 clauses" means](/en/tiaowen-12000/)** — where the figure comes from, why editions differ, why numbers are not portable
 🔧 **[Online teaching tools](/tools/)** — ganzhi conversion, jiazi lookup, term search, simplified↔traditional, all client-side
 
 > 📌 **Translation status**: the overview and glossary are complete in this language.

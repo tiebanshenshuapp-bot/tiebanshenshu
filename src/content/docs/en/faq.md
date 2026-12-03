@@ -4,7 +4,7 @@ description: "Frequent questions about Tieban Shenshu: difference from Bazi, wha
 ---
 
 
-> For the full analysis, see [Why it is called nailed?](accuracy.md).
+> For the full analysis, see [Why it is called nailed?](/en/accuracy/).
 
 ## About this project
 

@@ -7,7 +7,7 @@ description: "鐵板神數常見疑問解答：與八字的區別、考刻定分
 
 ---
 
-> 關於「準各家不同」的完整分析，見 [為什麼叫「板上釘釘」](accuracy.md)。
+> 關於「準各家不同」的完整分析，見 [為什麼叫「板上釘釘」](/zh-tw/accuracy/)。
 
 ## 關於本專案
 
@@ -192,7 +192,7 @@ https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=referral&utm_cam
 **不可複製。** 一命一書，不能套模板。一份完整命書要考刻、定分、逐條校對，
 同一位命師一天也批不了幾份。
 
-> 想看它憑什麼敢下斷語，見 [為什麼叫「板上釘釘」](accuracy.md)。
+> 想看它憑什麼敢下斷語，見 [為什麼叫「板上釘釘」](/zh-tw/accuracy/)。
 
 ---
 
@@ -206,7 +206,7 @@ https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=referral&utm_cam
 **版本要緊。** 各家傳本在條數、編號區間上略有出入，不可混用。
 用哪一本取數，就要一直用那一本。
 
-> 詳見 [源流與傳承](history.md) 與 [一萬二千條是什麼](tiaowen-12000.md)。
+> 詳見 [源流與傳承](/zh-tw/history/) 與 [一萬二千條是什麼](/zh-tw/tiaowen-12000/)。
 
 ---
 
@@ -230,7 +230,7 @@ https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=referral&utm_cam
 
 **一句話：真正這一路賣的是「敢給你釘下來」的分量，不是恐懼。**
 
-> 想知道取數到底怎麼定的？見 [考刻為什麼是第一關](kaoke.md)。
+> 想知道取數到底怎麼定的？見 [考刻為什麼是第一關](/zh-tw/kaoke/)。
 
 ---
 

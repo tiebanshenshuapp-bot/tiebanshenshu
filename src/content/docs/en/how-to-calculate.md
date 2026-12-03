@@ -61,9 +61,9 @@ This is what distinguishes Tieban Shenshu from other systems.
 This is not guessing — it uses **verifiable facts** to infer the most likely finer time.
 If facts are insufficient, candidates cannot converge and one should not force a result.
 
-> Want the full treatment? See [Kaoke and dingfen](kaoke.md).
+> Want the full treatment? See [Kaoke and dingfen](/en/kaoke/).
 
-> How the numbers are derived, and why schools differ: [Deriving the numbers](qishu.md).
+> How the numbers are derived, and why schools differ: [Deriving the numbers](/en/qishu/).
 
 ### Step 4 — Derive clause numbers
 
@@ -85,7 +85,7 @@ If facts are insufficient, candidates cannot converge and one should not force a
 ---
 
 
-> Got a reading? See [How to read a report](reading-a-report.md).
+> Got a reading? See [How to read a report](/en/reading-a-report/).
 ## What cannot be skipped
 
 | Step | Consequence of skipping |
@@ -118,9 +118,9 @@ the clauses correspond to your real calibration.
 
 This site ships runnable local education tools that never upload your birth data:
 
-- [Getting started](getting-started.html)
-- [Glossary](glossary.html) — precise definitions of kaoke, dingfen, chart casting, clauses
-- [Research methods](research-methods.html)
+- [Getting started](/en/getting-started/)
+- [Glossary](/en/glossary/) — precise definitions of kaoke, dingfen, chart casting, clauses
+- [Research methods](/en/research-methods/)
 
 ---
 

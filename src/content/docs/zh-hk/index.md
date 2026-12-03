@@ -4,8 +4,21 @@ description: "鐵板神數是按數取條的傳統術數體系。本文説明它
 ---
 
 
-> 鐵板神數歷代單傳，講的是「板上釘釘」的斷語。
-> 本篇從源流講起 —— 它從哪來、憑什麼這樣算、路數是什麼。
+<div class="tieban-title-block">
+  <span class="tb-main">鐵板神數</span>
+  <span class="tb-sub">板上釘釘 · 一字不易</span>
+  <span class="tb-rule"></span>
+</div>
+
+<img src="/brand/seal.svg" alt="鐵板神數印" class="tieban-seal">
+
+別的術數給「傾向」「可能」「大方向」。這一門給的是**編號斷語** —— 第 4082 條寫什麼，第 10349 條寫什麼，一萬二千條各有其文。考刻定分收斂之後，只落一條。
+
+**「鐵板」二字，說的就是這個。**
+
+<span class="tieban-huiwen" aria-hidden="true"><i></i></span>
+
+這一頁講清三件事：它係乜、與八字的分別、數理打邊度嚟。往下讀，也可以先用[四柱排盤](/zh-hk/paipan/)排出自己的四柱 —— 唔使註冊，唔會上傳任何資料。
 
 ---
 
@@ -24,7 +37,7 @@ description: "鐵板神數是按數取條的傳統術數體系。本文説明它
 
 ## 二、與傳統八字的區別
 
-> 完整對比（含紫微斗數）見 [三大體系對比](comparison.md)。
+> 完整對比（含紫微斗數）見 [三大體系對比](/zh-hk/comparison/)。
 
 很多人把鐵板神數和八字混為一談，二者並不相同：
 
@@ -82,7 +95,7 @@ description: "鐵板神數是按數取條的傳統術數體系。本文説明它
 > 順帶説明：「大定數、蠢子數」與今日鐵板神數是否同一支，學界尚有不同看法。
 > 可以確定的是同屬一類 —— 都以數取條、都歸名邵雍。
 
-詳細的源流脈絡與原文考訂，見 [源流與傳承](history.md)。
+詳細的源流脈絡與原文考訂，見 [源流與傳承](/zh-hk/history/)。
 
 ---
 
@@ -122,23 +135,23 @@ description: "鐵板神數是按數取條的傳統術數體系。本文説明它
 
 | 你想做什麼 | 去哪 |
 |---|---|
-| 搞懂術語 | [術語表](glossary.md) |
+| 搞懂術語 | [術語表](/zh-hk/glossary/) |
 | 動手玩一下 | [../demo/README.md](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/blob/main/demo/README.md) |
-| 瞭解源流異説 | [history.md](history.md) |
-| 瞭解研究方法 | [research-methods.md](research-methods.md) |
-| 常見疑問 | [faq.md](faq.md) |
-| 為什麼叫「板上釘釘」？ | [取數的確定性](accuracy.md) |
-| 考刻是什麼？ | [考刻定分詳解](kaoke.md) |
-| 六親怎麼用？ | [考刻的校驗錨點](liuqin.md) |
-| 怎麼取數？ | [太玄配數與流傳諸法](qishu.md) |
-| 皇極經世是什麼？ | [邵雍元會運世詳解](huangji-jingshi.md) |
-| 和八字/紫微有什麼不同？ | [三大體系對比](comparison.md) |
-| 命書怎麼看？ | [逐欄解析與閲讀方法](reading-a-report.md) |
+| 瞭解源流異説 | [history.md](/zh-hk/history/) |
+| 瞭解研究方法 | [research-methods.md](/zh-hk/research-methods/) |
+| 常見疑問 | [faq.md](/zh-hk/faq/) |
+| 為什麼叫「板上釘釘」？ | [取數的確定性](/zh-hk/accuracy/) |
+| 考刻是什麼？ | [考刻定分詳解](/zh-hk/kaoke/) |
+| 六親怎麼用？ | [考刻的校驗錨點](/zh-hk/liuqin/) |
+| 怎麼取數？ | [太玄配數與流傳諸法](/zh-hk/qishu/) |
+| 皇極經世是什麼？ | [邵雍元會運世詳解](/zh-hk/huangji-jingshi/) |
+| 和八字/紫微有什麼不同？ | [三大體系對比](/zh-hk/comparison/) |
+| 命書怎麼看？ | [逐欄解析與閲讀方法](/zh-hk/reading-a-report/) |
 | 🔯 想自己排盤？ | [四柱排盤 · 免費在線（含真太陽時）](/paipan/) |
-| 完全新手從哪開始？ | [上手指引](getting-started.md) |
-| 12000 條是什麼？ | [條文數目與來歷](tiaowen-12000.md) |
-| 🧭 鐵板神數怎麼算 | [五步完整流程](how-to-calculate.md)（立檔→考刻→定分→取條→成書，含真太陽時與排盤要點） |
-📚 **[一萬二千條是什麼](tiaowen-12000.html)** —— 數目來歷、各版本條數為何不同、編號為什麼不能跨版本混用
+| 完全新手從哪開始？ | [上手指引](/zh-hk/getting-started/) |
+| 12000 條是什麼？ | [條文數目與來歷](/zh-hk/tiaowen-12000/) |
+| 🧭 鐵板神數怎麼算 | [五步完整流程](/zh-hk/how-to-calculate/)（立檔→考刻→定分→取條→成書，含真太陽時與排盤要點） |
+📚 **[一萬二千條是什麼](/zh-hk/tiaowen-12000/)** —— 數目來歷、各版本條數為何不同、編號為什麼不能跨版本混用
 🔧 **[在線教學工具](/tools/)** —— 干支換算、甲子查詢、術語檢索、繁簡對照，瀏覽器本地運行，不上傳數據
 
 ---

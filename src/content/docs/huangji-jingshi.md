@@ -107,7 +107,7 @@ description: "皇极经世是北宋邵雍的代表作，用元会运世推演历
 
 所以：**「邵雍亲传铁板神数」这个说法，缺乏史料支持。**
 
-详见 [源流与异说](history.md)。
+详见 [源流与异说](/history/)。
 
 ### 一句话
 
@@ -188,10 +188,10 @@ description: "皇极经世是北宋邵雍的代表作，用元会运世推演历
 
 | 主题 | 页面 |
 |---|---|
-| 铁板神数源流 | [源流与异说](history.md) |
-| 术语 | [术语索引](glossary.md) |
-| 准各家不同 | [一个诚实的分析](accuracy.md) |
-| 考刻定分 | [考刻定分详解](kaoke.md) |
+| 铁板神数源流 | [源流与异说](/history/) |
+| 术语 | [术语索引](/glossary/) |
+| 准各家不同 | [一个诚实的分析](/accuracy/) |
+| 考刻定分 | [考刻定分详解](/kaoke/) |
 | 开源实现调研 | [皇极经世开源调研](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/blob/main/research/huangji-jingshi-opensource.md) |
 
 ---

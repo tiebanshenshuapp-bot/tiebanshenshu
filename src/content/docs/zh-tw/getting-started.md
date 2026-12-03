@@ -27,16 +27,16 @@ description: "從零開始瞭解鐵板神數：先讀什麼、三個必須分清
 
 ### 花 3 分鐘讀這個
 
-**[入門總覽](index.md)** —— 一次講清楚：
+**[入門總覽](/zh-tw/)** —— 一次講清楚：
 這是什麼、跟八字有什麼不同、源流哪些清楚哪些不清楚。
 
 ### 再花 2 分鐘看這個
 
-**[術語表](glossary.md)** —— 看到"考刻""定分""條文"這些詞不再懵。
+**[術語表](/zh-tw/glossary/)** —— 看到"考刻""定分""條文"這些詞不再懵。
 
 ### 如果你只有一個問題
 
-看 **[FAQ](faq.md)**，16 個最常見的問題。
+看 **[FAQ](/zh-tw/faq/)**，16 個最常見的問題。
 
 ---
 
@@ -130,11 +130,11 @@ python -m unittest discover -s tests -v
 
 ### 先讀方法論
 
-**[研究方法](research-methods.md)** —— 我們的判斷標準、引用規範、如何評價可信度。
+**[研究方法](/zh-tw/research-methods/)** —— 我們的判斷標準、引用規範、如何評價可信度。
 
 ### 再看源流
 
-**[源流與異說](history.md)** —— 時間線、關鍵證據、哪些問題尚在討論。
+**[源流與異說](/zh-tw/history/)** —— 時間線、關鍵證據、哪些問題尚在討論。
 
 ### 然後自己核查
 
@@ -149,7 +149,7 @@ python -m unittest discover -s tests -v
 
 ### 歡迎反駁我們
 
-見 [研究方法 · 第八節](research-methods.md#八如果你要反驳我们)。
+見 [研究方法 · 第八節](/zh-tw/research-methods/#八如果你要反驳我们)。
 
 ---
 
@@ -213,7 +213,7 @@ $env:PYTHONIOENCODING="utf-8"
 命理上排年柱應以**立春**為界，1984 年 1 月出生的人，
 命理年柱仍屬 1983 年（癸亥）。
 
-工具的說明裡已經提示了這一點。見 [FAQ Q11](faq.md)。
+工具的說明裡已經提示了這一點。見 [FAQ Q11](/zh-tw/faq/)。
 
 ### "工具為什麼不排八字？"
 
@@ -232,9 +232,9 @@ $env:PYTHONIOENCODING="utf-8"
 
 | 想繼續 | 去 |
 |---|---|
-| 深入術語 | [術語表](glossary.md) |
-| 瞭解源流 | [源流與異說](history.md) |
-| 瞭解我們的方法論 | [研究方法](research-methods.md) |
+| 深入術語 | [術語表](/zh-tw/glossary/) |
+| 瞭解源流 | [源流與異說](/zh-tw/history/) |
+| 瞭解我們的方法論 | [研究方法](/zh-tw/research-methods/) |
 | 參與建設 | [貢獻指南](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/blob/main/CONTRIBUTING.md) |
 | 看計劃 | [路線圖](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/blob/main/ROADMAP.md) |
 

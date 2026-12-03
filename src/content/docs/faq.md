@@ -7,7 +7,7 @@ description: "铁板神数常见疑问解答：与八字的区别、考刻定分
 
 ---
 
-> 关于「准各家不同」的完整分析，见 [为什么叫「板上钉钉」](accuracy.md)。
+> 关于「准各家不同」的完整分析，见 [为什么叫「板上钉钉」](/accuracy/)。
 
 ## 关于本项目
 
@@ -192,7 +192,7 @@ https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=referral&utm_cam
 **不可复制。** 一命一书，不能套模板。一份完整命书要考刻、定分、逐条校对，
 同一位命师一天也批不了几份。
 
-> 想看它凭什么敢下断语，见 [为什么叫「板上钉钉」](accuracy.md)。
+> 想看它凭什么敢下断语，见 [为什么叫「板上钉钉」](/accuracy/)。
 
 ---
 
@@ -206,7 +206,7 @@ https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=referral&utm_cam
 **版本要紧。** 各家传本在条数、编号区间上略有出入，不可混用。
 用哪一本取数，就要一直用那一本。
 
-> 详见 [源流与传承](history.md) 与 [一万二千条是什么](tiaowen-12000.md)。
+> 详见 [源流与传承](/history/) 与 [一万二千条是什么](/tiaowen-12000/)。
 
 ---
 
@@ -230,7 +230,7 @@ https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=referral&utm_cam
 
 **一句话：真正这一路卖的是「敢给你钉下来」的分量，不是恐惧。**
 
-> 想知道取数到底怎么定的？见 [考刻为什么是第一关](kaoke.md)。
+> 想知道取数到底怎么定的？见 [考刻为什么是第一关](/kaoke/)。
 
 ---
 

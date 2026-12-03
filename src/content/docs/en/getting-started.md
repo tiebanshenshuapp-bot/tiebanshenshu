@@ -22,13 +22,13 @@ description: "A reading order for newcomers: the three concepts you must not con
 
 ## 2. If you are just curious
 
-**Three minutes**: read the [**Overview**](index.md) — what it is, how it differs from BaZi,
+**Three minutes**: read the [**Overview**](/en/) — what it is, how it differs from BaZi,
 and which parts of its history are clear versus unknown.
 
-**Two more minutes**: skim the [**Glossary**](glossary.md) — so that *kaoke*, *dingfen*, and
+**Two more minutes**: skim the [**Glossary**](/en/glossary/) — so that *kaoke*, *dingfen*, and
 *tiaowen* stop being opaque.
 
-**One question only?** The [**FAQ**](faq.md) has sixteen.
+**One question only?** The [**FAQ**](/en/faq/) has sixteen.
 
 ---
 
@@ -110,10 +110,10 @@ Expect `Ran 26 tests ... OK`.
 
 ## 4. If you are researching
 
-Read [**Research Methods**](research-methods.md) first — our standards, citation format, and how
+Read [**Research Methods**](/en/research-methods/) first — our standards, citation format, and how
 to evaluate our credibility.
 
-Then [**History**](history.md) — timeline, key evidence, and which questions remain open.
+Then [**History**](/en/history/) — timeline, key evidence, and which questions remain open.
 
 Then **verify us independently**:
 
@@ -172,7 +172,7 @@ $env:PYTHONIOENCODING="utf-8"
 **"`ganzhi 1984-01-15` gives 甲子 but another program says 癸亥"** — **not a bug.**
 This tool converts by calendar year. The year pillar in practice changes at **Lichun** (立春),
 so someone born in January 1984 still belongs to 1983 (癸亥). The tool flags this in its output.
-See [FAQ Q11](faq.md).
+See [FAQ Q11](/en/faq/).
 
 **"Why doesn't it cast a BaZi chart?"** — because chart casting depends on Lichun boundaries
 (to the minute, requiring astronomical calculation), true solar time (requiring birth coordinates),
@@ -185,9 +185,9 @@ we state the boundary.
 
 | To go deeper | Go to |
 |---|---|
-| Full terminology | [Glossary](glossary.md) |
-| Origins and debates | [History](history.md) |
-| Our methodology | [Research methods](research-methods.md) |
+| Full terminology | [Glossary](/en/glossary/) |
+| Origins and debates | [History](/en/history/) |
+| Our methodology | [Research methods](/en/research-methods/) |
 | Contribute | [CONTRIBUTING.md](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/blob/main/CONTRIBUTING.md) |
 | Plans | [ROADMAP.md](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/blob/main/ROADMAP.md) |
 

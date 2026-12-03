@@ -113,7 +113,7 @@ Tieban Shenshu is **attributed to** Shao Yong. But:
 
 So: **"personally transmitted by Shao Yong" lacks documentary support.**
 
-See [History and debates](history.md).
+See [History and debates](/en/history/).
 
 ### One sentence
 
@@ -198,10 +198,10 @@ If you want to **implement** Huangji Jingshi computations in code, here is our s
 
 | Topic | Page |
 |---|---|
-| Origins of Tieban Shenshu | [History and debates](history.md) |
-| Terminology | [Glossary](glossary.md) |
-| Accuracy | [An honest analysis](accuracy.md) |
-| Kaoke | [Kaoke and dingfen](kaoke.md) |
+| Origins of Tieban Shenshu | [History and debates](/en/history/) |
+| Terminology | [Glossary](/en/glossary/) |
+| Accuracy | [An honest analysis](/en/accuracy/) |
+| Kaoke | [Kaoke and dingfen](/en/kaoke/) |
 | Open-source survey | [Huangji Jingshi survey](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/blob/main/research/huangji-jingshi-opensource.md) |
 
 ---

@@ -96,8 +96,8 @@ can be precisely verified, while personality descriptions are elastic.
 
 ---
 
-> How are the six relations used here? See [Reading the six relations](liuqin.md).
-> What happens after the hour is fixed? See [Deriving the numbers](qishu.md).
+> How are the six relations used here? See [Reading the six relations](/en/liuqin/).
+> What happens after the hour is fixed? See [Deriving the numbers](/en/qishu/).
 
 ## 4. Why kaoke is the first gate
 
@@ -147,7 +147,7 @@ This is what old practitioners meant by "fixing the hour is the first gate of re
 with the first gate passed, the verses downstream carry weight.
 
 > Want to know how the verse corpus itself is organised?
-> See [Reading a report](reading-a-report.md).
+> See [Reading a report](/en/reading-a-report/).
 
 ---
 
@@ -219,9 +219,9 @@ instead of being vague.
 
 | Step | Do this |
 |---|---|
-| 1 | Learn the basics: [Glossary](glossary.md), [How it is calculated](how-to-calculate.md) |
-| 2 | Understand the debate: [Accuracy](accuracy.md), [History](history.md) |
-| 3 | Learn the methodology: [Research methods](research-methods.md) |
+| 1 | Learn the basics: [Glossary](/en/glossary/), [How it is calculated](/en/how-to-calculate/) |
+| 2 | Understand the debate: [Accuracy](/en/accuracy/), [History](/en/history/) |
+| 3 | Learn the methodology: [Research methods](/en/research-methods/) |
 | 4 | Read primary sources: find Qing-era editions, **not just secondary summaries** |
 | 5 | Use the tools: [Online tools](/tools/) for basic conversions |
 
@@ -249,11 +249,11 @@ instead of being vague.
 
 | Topic | Page |
 |---|---|
-| Full procedure | [How Tieban Shenshu is calculated](how-to-calculate.md) |
-| Accuracy | [An honest analysis](accuracy.md) |
-| Terminology | [Glossary](glossary.md) |
-| History | [History and debates](history.md) |
-| What "12,000 verses" means | [The verse corpus](tiaowen-12000.md) |
+| Full procedure | [How Tieban Shenshu is calculated](/en/how-to-calculate/) |
+| Accuracy | [An honest analysis](/en/accuracy/) |
+| Terminology | [Glossary](/en/glossary/) |
+| History | [History and debates](/en/history/) |
+| What "12,000 verses" means | [The verse corpus](/en/tiaowen-12000/) |
 
 ---
 

@@ -4,8 +4,21 @@ description: "铁板神数是按数取条的传统术数体系。本文说明它
 ---
 
 
-> 铁板神数历代单传，讲的是「板上钉钉」的断语。
-> 本篇从源流讲起 —— 它从哪来、凭什么这样算、路数是什么。
+<div class="tieban-title-block">
+  <span class="tb-main">铁板神数</span>
+  <span class="tb-sub">板上钉钉 · 一字不易</span>
+  <span class="tb-rule"></span>
+</div>
+
+<img src="/brand/seal.svg" alt="铁板神数印" class="tieban-seal">
+
+别的术数给「倾向」「可能」「大方向」。这一门给的是**编号断语** —— 第 4082 条写什么，第 10349 条写什么，一万二千条各有其文。考刻定分收敛之后，只落一条。
+
+**「铁板」二字，说的就是这个。**
+
+<span class="tieban-huiwen" aria-hidden="true"><i></i></span>
+
+这一页讲清三件事：它是什么、与八字的分别、数理打哪来。往下读，也可以先用[四柱排盘](/paipan/)排出自己的四柱 —— 不用注册，不上传任何资料。
 
 ---
 
@@ -24,7 +37,7 @@ description: "铁板神数是按数取条的传统术数体系。本文说明它
 
 ## 二、与传统八字的区别
 
-> 完整对比（含紫微斗数）见 [三大体系对比](comparison.md)。
+> 完整对比（含紫微斗数）见 [三大体系对比](/comparison/)。
 
 很多人把铁板神数和八字混为一谈，二者并不相同：
 
@@ -82,7 +95,7 @@ description: "铁板神数是按数取条的传统术数体系。本文说明它
 > 顺带说明：「大定数、蠢子数」与今日铁板神数是否同一支，学界尚有不同看法。
 > 可以确定的是同属一类 —— 都以数取条、都归名邵雍。
 
-详细的源流脉络与原文考订，见 [源流与传承](history.md)。
+详细的源流脉络与原文考订，见 [源流与传承](/history/)。
 
 ---
 
@@ -122,23 +135,23 @@ description: "铁板神数是按数取条的传统术数体系。本文说明它
 
 | 你想做什么 | 去哪 |
 |---|---|
-| 搞懂术语 | [术语表](glossary.md) |
+| 搞懂术语 | [术语表](/glossary/) |
 | 动手玩一下 | [../demo/README.md](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/blob/main/demo/README.md) |
-| 了解源流异说 | [history.md](history.md) |
-| 了解研究方法 | [research-methods.md](research-methods.md) |
-| 常见疑问 | [faq.md](faq.md) |
-| 为什么叫「板上钉钉」？ | [取数的确定性](accuracy.md) |
-| 考刻是什么？ | [考刻定分详解](kaoke.md) |
-| 六亲怎么用？ | [考刻的校验锚点](liuqin.md) |
-| 怎么取数？ | [太玄配数与流传诸法](qishu.md) |
-| 皇极经世是什么？ | [邵雍元会运世详解](huangji-jingshi.md) |
-| 和八字/紫微有什么不同？ | [三大体系对比](comparison.md) |
-| 命书怎么看？ | [逐栏解析与阅读方法](reading-a-report.md) |
+| 了解源流异说 | [history.md](/history/) |
+| 了解研究方法 | [research-methods.md](/research-methods/) |
+| 常见疑问 | [faq.md](/faq/) |
+| 为什么叫「板上钉钉」？ | [取数的确定性](/accuracy/) |
+| 考刻是什么？ | [考刻定分详解](/kaoke/) |
+| 六亲怎么用？ | [考刻的校验锚点](/liuqin/) |
+| 怎么取数？ | [太玄配数与流传诸法](/qishu/) |
+| 皇极经世是什么？ | [邵雍元会运世详解](/huangji-jingshi/) |
+| 和八字/紫微有什么不同？ | [三大体系对比](/comparison/) |
+| 命书怎么看？ | [逐栏解析与阅读方法](/reading-a-report/) |
 | 🔯 想自己排盘？ | [四柱排盘 · 免费在线（含真太阳时）](/paipan/) |
-| 完全新手从哪开始？ | [上手指引](getting-started.md) |
-| 12000 条是什么？ | [条文数目与来历](tiaowen-12000.md) |
-| 🧭 铁板神数怎么算 | [五步完整流程](how-to-calculate.md)（立档→考刻→定分→取条→成书，含真太阳时与排盘要点） |
-📚 **[一万二千条是什么](tiaowen-12000.html)** —— 数目来历、各版本条数为何不同、编号为什么不能跨版本混用
+| 完全新手从哪开始？ | [上手指引](/getting-started/) |
+| 12000 条是什么？ | [条文数目与来历](/tiaowen-12000/) |
+| 🧭 铁板神数怎么算 | [五步完整流程](/how-to-calculate/)（立档→考刻→定分→取条→成书，含真太阳时与排盘要点） |
+📚 **[一万二千条是什么](/tiaowen-12000/)** —— 数目来历、各版本条数为何不同、编号为什么不能跨版本混用
 🔧 **[在线教学工具](/tools/)** —— 干支换算、甲子查询、术语检索、繁简对照，浏览器本地运行，不上传数据
 
 ---

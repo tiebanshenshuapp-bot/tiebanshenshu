@@ -27,16 +27,16 @@ description: "从零开始了解铁板神数：先读什么、三个必须分清
 
 ### 花 3 分钟读这个
 
-**[入门总览](index.md)** —— 一次讲清楚：
+**[入门总览](/) **—— 一次讲清楚：
 这是什么、跟八字有什么不同、源流哪些清楚哪些不清楚。
 
 ### 再花 2 分钟看这个
 
-**[术语表](glossary.md)** —— 看到"考刻""定分""条文"这些词不再懵。
+**[术语表](/glossary/)** —— 看到"考刻""定分""条文"这些词不再懵。
 
 ### 如果你只有一个问题
 
-看 **[FAQ](faq.md)**，16 个最常见的问题。
+看 **[FAQ](/faq/)**，16 个最常见的问题。
 
 ---
 
@@ -130,11 +130,11 @@ python -m unittest discover -s tests -v
 
 ### 先读方法论
 
-**[研究方法](research-methods.md)** —— 我们的判断标准、引用规范、如何评价可信度。
+**[研究方法](/research-methods/)** —— 我们的判断标准、引用规范、如何评价可信度。
 
 ### 再看源流
 
-**[源流与异说](history.md)** —— 时间线、关键证据、哪些问题尚在讨论。
+**[源流与异说](/history/)** —— 时间线、关键证据、哪些问题尚在讨论。
 
 ### 然后自己核查
 
@@ -149,7 +149,7 @@ python -m unittest discover -s tests -v
 
 ### 欢迎反驳我们
 
-见 [研究方法 · 第八节](research-methods.md#八如果你要反驳我们)。
+见 [研究方法 · 第八节](/research-methods/#八如果你要反驳我们)。
 
 ---
 
@@ -213,7 +213,7 @@ $env:PYTHONIOENCODING="utf-8"
 命理上排年柱应以**立春**为界，1984 年 1 月出生的人，
 命理年柱仍属 1983 年（癸亥）。
 
-工具的说明里已经提示了这一点。见 [FAQ Q11](faq.md)。
+工具的说明里已经提示了这一点。见 [FAQ Q11](/faq/)。
 
 ### "工具为什么不排八字？"
 
@@ -232,9 +232,9 @@ $env:PYTHONIOENCODING="utf-8"
 
 | 想继续 | 去 |
 |---|---|
-| 深入术语 | [术语表](glossary.md) |
-| 了解源流 | [源流与异说](history.md) |
-| 了解我们的方法论 | [研究方法](research-methods.md) |
+| 深入术语 | [术语表](/glossary/) |
+| 了解源流 | [源流与异说](/history/) |
+| 了解我们的方法论 | [研究方法](/research-methods/) |
 | 参与建设 | [贡献指南](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/blob/main/CONTRIBUTING.md) |
 | 看计划 | [路线图](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/blob/main/ROADMAP.md) |
 

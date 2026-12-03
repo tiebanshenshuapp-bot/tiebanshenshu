@@ -21,7 +21,7 @@ const ORG_JSON_LD = {
       '@id': SITE + '/#website',
       url: SITE + '/',
       name: '铁板神数 · 公开研究知识库',
-      description: '铁板神数公开研究资料：术语索引、历史源流、研究方法与免费在线排盘工具。每个说法都标注证据层级。',
+      description: '铁板神数：板上钉钉的断语，一字不易。四语文档讲清术语、源流、考刻定分与一万二千条条文体系，附免安装教学工具，逐条标注证据来源。',
       inLanguage: ['zh-Hans', 'zh-HK', 'zh-TW', 'en'],
       publisher: { '@id': SITE + '/#org' },
       potentialAction: {
@@ -44,8 +44,8 @@ export default defineConfig({
     starlight({
       // title / description 只接受字符串（Starlight 限制）。
       // 各语言的实际标题由每页 front matter 的 title 决定。
-      title: '铁板神数 · 公开研究知识库',
-      description: '铁板神数公开研究资料：术语索引、历史源流、研究方法与免费在线排盘工具。',
+      title: '铁板神数',
+      description: '铁板神数：板上钉钉的断语，一字不易。术语、源流、考刻定分与一万二千条条文体系，附免安装教学工具。',
       // 内置 Pagefind 全文搜索（含中文分词）
       pagefind: true,
       // 内置深浅色切换
@@ -99,8 +99,8 @@ export default defineConfig({
             // 没有 /en/tools/ 这样的多语言版本。
             // Starlight 会给站内相对 link 自动加语言前缀，导致英文页面上
             // 的侧边栏指向 /en/tools/（404）。用完整 URL 绕开加前缀逻辑。
-            { label: '四柱排盘（免费）', translations: { 'zh-HK': '四柱排盤（免費）', 'zh-TW': '四柱排盤（免費）', en: 'Four Pillars chart (free)' }, link: SITE + '/paipan/' },
-            { label: '七件教学工具', translations: { 'zh-HK': '七件教學工具', 'zh-TW': '七件教學工具', en: 'Seven teaching tools' }, link: SITE + '/tools/' },
+            { label: '四柱排盘', translations: { 'zh-HK': '四柱排盤', 'zh-TW': '四柱排盤', en: 'Four Pillars chart' }, link: SITE + '/paipan/' },
+            { label: '八件教学工具', translations: { 'zh-HK': '八件教學工具', 'zh-TW': '八件教學工具', en: 'Eight teaching tools' }, link: SITE + '/tools/' },
           ],
         },
       ],

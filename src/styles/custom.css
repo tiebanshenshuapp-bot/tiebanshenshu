@@ -359,3 +359,192 @@ h1 {
 :root[data-theme='dark'] .sl-markdown-content th {
   background: #2e271f;
 }
+
+/* ============================================================
+ * 视觉体系 v2 · 宣纸册页
+ *
+ * 色值来源：Chinese Color Atlas（chroma-cathay/chinese-color-atlas, MIT）
+ * 全部为中国传统色实名，非自造色值：
+ *   赤 #c3272b · 胭脂 #9d2933 · 赤金 #f2be45 · 青骊 #422517
+ *   龙战 #5f4321 · 栗壳 #775039 · 缃色 #f0c239 · 月白 #d6ecf0
+ * ============================================================ */
+
+:root {
+  --tb-chi: #c3272b;        /* 赤 · 朱砂 */
+  --tb-yan-zhi: #9d2933;    /* 胭脂 */
+  --tb-chi-jin: #f2be45;    /* 赤金 */
+  --tb-qing-li: #422517;    /* 青骊 · 墨 */
+  --tb-long-zhan: #5f4321;  /* 龙战 */
+  --tb-li-ke: #775039;      /* 栗壳 */
+  --tb-xiang: #f0c239;      /* 缃色 */
+  --tb-yue-bai: #d6ecf0;    /* 月白 */
+  --tb-paper: #fbf7ee;      /* 宣纸 */
+  --tb-paper-deep: #f4ecdc; /* 册页内页 */
+  --tb-hairline: #e0d3ba;   /* 界栏 */
+}
+
+/* ---------- 宣纸底：极淡纤维纹理，不干扰阅读 ---------- */
+:root[data-theme='light'] {
+  --sl-color-bg: var(--tb-paper);
+  --sl-color-bg-nav: #f8f2e5;
+  --sl-color-bg-sidebar: #f8f2e5;
+  --sl-color-hairline-shade: var(--tb-hairline);
+  --sl-color-text: var(--tb-qing-li);
+  --sl-color-text-accent: var(--tb-long-zhan);
+  --sl-color-accent-low: #f0e4c8;
+  --sl-color-accent: #8a5f1c;
+  --sl-color-accent-high: #5c3d0e;
+}
+
+/* ---------- 标题：龙战色，加字距，显册页题签感 ---------- */
+.sl-markdown-content h1,
+.content-panel h1,
+h1#_top {
+  color: var(--tb-long-zhan);
+  letter-spacing: 0.03em;
+}
+
+.sl-markdown-content h2 {
+  color: var(--tb-qing-li);
+  border-bottom: 1px solid var(--tb-hairline);
+  padding-bottom: 0.35em;
+  letter-spacing: 0.02em;
+}
+
+.sl-markdown-content h3 {
+  color: var(--tb-li-ke);
+}
+
+/* ---------- 引文：朱砂界栏，册页批注 ---------- */
+.sl-markdown-content blockquote {
+  border-inline-start: 3px solid var(--tb-chi);
+  background: linear-gradient(90deg, rgba(195,39,43,0.045), rgba(195,39,43,0.01));
+  color: var(--tb-qing-li);
+}
+
+/* ---------- 链接：缃色下划，悬停转朱砂 ---------- */
+.sl-markdown-content a {
+  color: var(--tb-long-zhan);
+  text-decoration-color: rgba(195,39,43,0.45);
+  text-underline-offset: 0.22em;
+}
+
+.sl-markdown-content a:hover {
+  color: var(--tb-chi);
+  text-decoration-color: var(--tb-chi);
+}
+
+/* ---------- 朱砂印章 ---------- */
+.tieban-seal {
+  float: right;
+  width: 84px;
+  height: 84px;
+  margin: 0 0 0.8rem 1.4rem;
+  shape-rendering: geometricPrecision;
+  filter: drop-shadow(0 1px 2px rgba(90,20,16,0.16));
+}
+
+@media (max-width: 50rem) {
+  .tieban-seal { width: 62px; height: 62px; margin-left: 0.9rem; }
+}
+
+/* ---------- 中式分隔符：细线 · 菱形 · 细线 ----------
+ * 不用 SVG：background-image 里的 currentColor 无法解析，
+ * 且 48px 重复铺出来的回纹在正文宽度下太碎。纯 CSS 更稳。
+ */
+.tieban-huiwen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  margin: 1.5rem 0 1.4rem;
+}
+
+.tieban-huiwen::before,
+.tieban-huiwen::after {
+  content: "";
+  flex: 0 1 92px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--tb-chi), transparent);
+}
+
+.tieban-huiwen::after {
+  background: linear-gradient(90deg, var(--tb-chi), transparent);
+}
+
+.tieban-huiwen i {
+  width: 7px;
+  height: 7px;
+  background: var(--tb-chi);
+  transform: rotate(45deg);
+  flex: 0 0 auto;
+  opacity: 0.85;
+}
+
+/* ---------- 首屏题签 ---------- */
+.tieban-title-block {
+  text-align: center;
+  padding: 1.5rem 1rem 1.1rem;
+  border-top: 2px solid var(--tb-chi);
+  border-bottom: 1px solid var(--tb-hairline);
+  margin-bottom: 2rem;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(195,39,43,0.045), transparent 62%);
+}
+
+/* 页面 H1 本身已有「铁板神数入门总览」，题签不再重复大字，
+ * 只保留副题，避免同一屏出现两次「铁板神数」。 */
+.tieban-title-block .tb-main {
+  display: none;
+}
+
+.tieban-title-block .tb-sub {
+  display: block;
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+  letter-spacing: 0.16em;
+  color: var(--tb-li-ke);
+}
+
+.tieban-title-block .tb-rule {
+  display: block;
+  width: 84px;
+  height: 2px;
+  margin: 1.1rem auto 0;
+  background: linear-gradient(90deg, transparent, var(--tb-chi), transparent);
+}
+
+/* ---------- 表格：界栏感 ---------- */
+.sl-markdown-content table {
+  border-top: 1.5px solid var(--tb-long-zhan);
+  border-bottom: 1.5px solid var(--tb-long-zhan);
+}
+
+.sl-markdown-content table thead th {
+  background: rgba(95,67,33,0.055);
+  color: var(--tb-long-zhan);
+}
+
+/* ---------- 卡片 / 侧栏选中：不用高饱和实色 ---------- */
+.sidebar-content a[aria-current='page'] {
+  background: rgba(195,39,43,0.085);
+  color: var(--tb-chi);
+  font-weight: 600;
+}
+
+/* ---------- 官网入口按钮：朱砂描边，不用填充 ---------- */
+.official-cta {
+  display: inline-block;
+  padding: 0.55em 1.5em;
+  border: 1.5px solid var(--tb-chi);
+  color: var(--tb-chi) !important;
+  text-decoration: none !important;
+  letter-spacing: 0.1em;
+  border-radius: 2px;
+  transition: background 0.18s ease, color 0.18s ease;
+}
+
+.official-cta:hover {
+  background: var(--tb-chi);
+  color: #fbf7ee !important;
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="铁板神数 印">
+  <defs>
+    <filter id="rough">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g filter="url(#rough)">
+    <rect x="4" y="4" width="112" height="112" rx="7" fill="#a52a1f"/>
+    <rect x="11" y="11" width="98" height="98" rx="4" fill="none" stroke="#f4ece0" stroke-width="2.6" opacity="0.9"/>
+    <g fill="#f8f2e6" font-family="Songti SC, SimSun, Noto Serif SC, serif" font-weight="700" text-anchor="middle">
+      <text x="34" y="55" font-size="35">鐵</text>
+      <text x="86" y="55" font-size="35">板</text>
+      <text x="34" y="98" font-size="35">神</text>
+      <text x="86" y="98" font-size="35">數</text>
+    </g>
+  </g>
+</svg>

@@ -103,7 +103,7 @@ The Ten Gods classify "how other stems relate to the day master":
 
 A hexagram derived from the four pillars, used to index verses.
 
-Different systems derive it differently (see [Three systems compared](comparison.md));
+Different systems derive it differently (see [Three systems compared](/en/comparison/));
 Tieban Shenshu goes further into **number derivation** here.
 
 **You do not need to compute it**, but understand: this step determines which verses you receive.
@@ -183,7 +183,7 @@ If a sentence in a reading makes you panic — **that is exactly where it is mos
 ```
 
 These apply to **almost everyone** (generic statements).
-See [Why it is called nailed?](accuracy.md).
+See [Why it is called nailed?](/en/accuracy/).
 
 ### ⚠️ Warning 4: Being led into "resolution" sales
 
@@ -237,9 +237,9 @@ We provide **free online tools** to see the basic derivation yourself:
 | Tool | Purpose |
 |---|---|
 | [Online teaching tools](/tools/) | Ganzhi conversion, 60-cycle, term lookup, ID format check |
-| [How it is calculated](how-to-calculate.md) | The full five-step procedure |
-| [Kaoke explained](kaoke.md) | The core step |
-| [Glossary](glossary.md) | Meaning and evidence level of each term |
+| [How it is calculated](/en/how-to-calculate/) | The full five-step procedure |
+| [Kaoke explained](/en/kaoke/) | The core step |
+| [Glossary](/en/glossary/) | Meaning and evidence level of each term |
 
 **These tools will not produce a personal reading** (we do not provide personal divination),
 but they let you understand **how a reading comes about**.
@@ -259,11 +259,11 @@ but they let you understand **how a reading comes about**.
 
 | Topic | Page |
 |---|---|
-| Accuracy | [An honest analysis](accuracy.md) |
-| System comparison | [vs BaZi vs Zi Wei](comparison.md) |
-| Kaoke | [The core step](kaoke.md) |
-| What "12,000 verses" means | [The verse corpus](tiaowen-12000.md) |
-| Terminology | [Glossary](glossary.md) |
+| Accuracy | [An honest analysis](/en/accuracy/) |
+| System comparison | [vs BaZi vs Zi Wei](/en/comparison/) |
+| Kaoke | [The core step](/en/kaoke/) |
+| What "12,000 verses" means | [The verse corpus](/en/tiaowen-12000/) |
+| Terminology | [Glossary](/en/glossary/) |
 
 ---
 

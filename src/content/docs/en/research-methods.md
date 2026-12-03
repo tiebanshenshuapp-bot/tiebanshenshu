@@ -9,8 +9,8 @@ description: "Our evidence-grading standard and citation conventions: how to wei
 
 ---
 
-> Our conclusion on determinacy: [Why it is called nailed to the plate](accuracy.md).
-> The lineage: [Lineage and transmission](history.md).
+> Our conclusion on determinacy: [Why it is called nailed to the plate](/en/accuracy/).
+> The lineage: [Lineage and transmission](/en/history/).
 
 ## 1. Three hard rules
 
