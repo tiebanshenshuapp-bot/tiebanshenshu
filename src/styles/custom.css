@@ -622,3 +622,26 @@ h1#_top {
   .tieban-seal { transform: rotate(-2.5deg); }
   .tieban-huiwen i { transform: rotate(45deg); opacity: 0.85; }
 }
+/* ---------- 表格：还原为真表格布局 ----------
+ * Starlight 为移动端横向滚动把 table 设成 display:block，
+ * 副作用是桌面端列不撑开，表格只占内容宽度的一半。
+ */
+.sl-markdown-content table {
+  display: table;
+  width: 100%;
+  table-layout: auto;
+}
+
+.sl-markdown-content table th:first-child,
+.sl-markdown-content table td:first-child {
+  white-space: nowrap;
+}
+
+@media (max-width: 50rem) {
+  /* 窄屏还原横向滚动，避免长内容撑破版面 */
+  .sl-markdown-content table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
