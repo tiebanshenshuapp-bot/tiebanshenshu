@@ -21,6 +21,31 @@ Most systems answer in tendencies — "you may lean toward", "the general direct
 
 This page covers three things: what the system is, how it differs from Bazi, and where its mathematics comes from. Read on, or cast your own four pillars first with the [chart tool](/en/paipan/) — no registration, nothing uploaded.
 
+## What a reading actually contains
+
+Tieban Shenshu dares to say "nailed down" because what it returns is not a tendency — it is a **numbered entry**.
+
+Once the birth time is converged to the exact *ke* and *fen*, the batch of verses that belongs to you is pulled out of the twelve-thousand-verse corpus, one by one. Not "you may have some windfall" — verse four thousand and something states it directly. A full traditional reading covers these domains:
+
+| | Domain | What it addresses |
+|---|---|---|
+| I | **Chart foundations** | Background, family footing, native capacity, the arc of a life |
+| II | **Kin relations** | Parents' zodiac animals, number of siblings, spouse's animal, depth of bonds with children |
+| III | **Marriage** | Year of union, spouse's temperament, turning points in the relationship |
+| IV | **Career and wealth** | Suited to employment or enterprise, tier of wealth, when to advance and when to hold |
+| V | **Health** | Constitutional weak points, years requiring care |
+| VI | **Annual cycles** | Year by year, where fortune rises and where it lies low |
+| VII | **Later years** | Comfort or hardship in old age, whether children are present |
+| VIII | **Supporting conditions** | Traits of benefactors and of those who work against you, favourable directions and colours |
+
+**Why do identical four pillars produce utterly different lives?** A double-hour spans two hours, and thousands are born within it nationwide with a byte-identical chart. Subdivide the hour down to *ke* and *fen*, then verify against facts that have already happened — parents' zodiac animals, sibling counts — and only then does the single correct moment emerge. That is what separates Tieban Shenshu from every other system.
+
+<span class="tieban-huiwen" aria-hidden="true"><i></i></span>
+
+A complete reading is commissioned through the official site. To see how the calculation works, read on;
+to cast your own four pillars right now, use the [chart tool](/en/paipan/).
+
+
 ---
 
 ## 1. What it is
