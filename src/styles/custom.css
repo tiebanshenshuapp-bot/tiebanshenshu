@@ -678,37 +678,3 @@ h1#_top {
 
 .official-cta__title { color: var(--tb-long-zhan); }
 .official-cta__desc  { color: var(--tb-li-ke); }
-/* ---------- 代码块：修正对比度 ----------
- * Lighthouse 报 1.03：Expressive Code 的高亮配色是为深底设计的浅色文字（#d6deeb），
- * 但本站底色是宣纸内页 #ece0c9，浅压浅，几乎看不见。
- * 修法：代码块用深墨底（#2b2118）+ 保留原高亮色。
- * 这是元素级深色，不是页面级黑底，不违反 NO_DARK_SURFACE。
- */
-.expressive-code,
-.expressive-code pre,
-.sl-markdown-content pre:not(:where(.not-content *)) {
-  background: #241d16 !important;
-  border: 1px solid #3a2f22 !important;
-  border-radius: 3px;
-}
-
-.expressive-code code,
-.expressive-code .ec-line .code span,
-.sl-markdown-content pre:not(:where(.not-content *)) code {
-  color: #e8e2d4;
-}
-
-.expressive-code figcaption,
-.expressive-code .header {
-  background: #2e271f !important;
-  color: #d8c9a8 !important;
-  border-color: #3a2f22 !important;
-}
-
-/* 行内代码保持宣纸内页底 + 墨字 */
-.sl-markdown-content code:not(:where(.not-content *)):not(pre code) {
-  background: #f4ecdc;
-  color: #5f4321;
-  padding: 0.12em 0.35em;
-  border-radius: 2px;
-}

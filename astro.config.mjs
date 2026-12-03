@@ -42,6 +42,23 @@ export default defineConfig({
   build: { format: 'directory' },
   integrations: [
     starlight({
+      // OWNER 明令：任何地方不要黑的、恐怖的。
+      // Starlight 默认代码主题是 github-dark（深底），在宣纸站里就是一块块黑。
+      // 强制浅色代码主题，代码块也用宣纸内页底 + 墨字。
+      expressiveCode: {
+        themes: ['github-light'],
+        styleOverrides: {
+          borderRadius: '3px',
+          codeBackground: '#f7f1e3',
+          codeFontFamily: 'ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace',
+          borderColor: '#e0d3ba',
+          frames: {
+            editorBackground: '#f7f1e3',
+            terminalBackground: '#f7f1e3',
+            titleBarBackground: '#f0e8d6',
+          },
+        },
+      },
       // title / description 只接受字符串（Starlight 限制）。
       // 各语言的实际标题由每页 front matter 的 title 决定。
       title: '铁板神数',
