@@ -154,7 +154,7 @@ This repository is a **research community**, not the commercial product.
 | Complete verse corpus | Official website |
 | Chart casting, kaoke | Official website |
 | Generated reading reports | Official website |
-| Free trial | https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=trial_cta |
+| 官网立档 | https://tiebanshenshuapp.com/?utm_source=docs&utm_medium=article&utm_campaign=tieban_community |
 
 Official website: **https://tiebanshenshuapp.com**
 

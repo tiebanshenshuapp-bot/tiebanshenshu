@@ -5,7 +5,7 @@ description: "铁板神数怎么算？从立档、考刻、定分到取条文、
 
 
 很多人搜「铁板神数怎么算」「铁板神数排盘」，想知道完整流程。
-本文讲**方法流程** —— 一组八字从落笔到成书，中间到底走了哪几步。条文原文属正式命书范畴，在[官网](https://tiebanshenshuapp.com/)立档后由系统调出。
+本文讲**方法流程** —— 一组八字从落笔到成书，中间到底走了哪几步。条文原文属正式命书范畴，在[官网](https://tiebanshenshuapp.com/?utm_source=docs&utm_medium=article&utm_campaign=tieban_method)立档后由系统调出。
 
 ---
 
@@ -137,4 +137,4 @@ description: "铁板神数怎么算？从立档、考刻、定分到取条文、
 
 ---
 
-> 官方入口：[官网](https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link) ｜ [免费试算](https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=trial_cta)
+> 官方入口：[官网](https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link) ｜ [官网立档](https://tiebanshenshuapp.com/?utm_source=docs&utm_medium=article&utm_campaign=tieban_home)

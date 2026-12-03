@@ -137,4 +137,4 @@ description: "鐵板神數怎麼算？從立檔、考刻、定分到取條文、
 
 ---
 
-> 官方入口：[官網](https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link) ｜ [免費試算](https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=trial_cta)
+> 官方入口：[官網](https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link) ｜ [官网立档](https://tiebanshenshuapp.com/?utm_source=docs&utm_medium=article&utm_campaign=tieban_zh_hk)

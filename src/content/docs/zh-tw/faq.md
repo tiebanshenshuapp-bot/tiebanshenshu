@@ -39,7 +39,7 @@ description: "鐵板神數常見疑問解答：與八字的區別、考刻定分
 2. **技術上**：完整演算法不在這裡，工具只做基礎換算
 
 如果你想試用完整功能，唯一入口是官方網站的免費試算：
-https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=trial_cta
+https://tiebanshenshuapp.com/?utm_source=docs&utm_medium=article&utm_campaign=tieban_community
 
 ---
 

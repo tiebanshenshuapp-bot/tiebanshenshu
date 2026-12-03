@@ -130,5 +130,5 @@ description: "鐵板神數12000條是什麼意思？説明一萬二千條這個�
 
 ---
 
-> 官方入口：[官網](https://tiebanshenshuapp.com) ｜ [免費試算](https://tiebanshenshuapp.com/trial) ｜
+> 官方入口：[官網](https://tiebanshenshuapp.com) ｜ [官网立档](https://tiebanshenshuapp.com/?utm_source=docs&utm_medium=article&utm_campaign=tieban_zh_hk) ｜
 > [條文查詢](https://tiebanshenshuapp.com/tiaowen-chaxun/)

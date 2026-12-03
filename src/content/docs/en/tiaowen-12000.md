@@ -129,5 +129,5 @@ individual **without hour calibration**.
 ---
 
 > Official site: [tiebanshenshuapp.com](https://tiebanshenshuapp.com) ｜
-> [Free trial](https://tiebanshenshuapp.com/trial) ｜
+> [官网立档](https://tiebanshenshuapp.com/?utm_source=docs&utm_medium=article&utm_campaign=tieban_en) ｜
 > [Clause lookup](https://tiebanshenshuapp.com/tiaowen-chaxun/)

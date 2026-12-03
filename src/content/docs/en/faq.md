@@ -32,7 +32,7 @@ Two reasons: (1) we are a **textual research project**, not a reading service;
 (2) the full algorithm is not here — the tool performs only basic conversions.
 
 For the full service, use the free trial on the official website:
-https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=trial_cta
+https://tiebanshenshuapp.com/?utm_source=docs&utm_medium=article&utm_campaign=tieban_community
 
 ---
 
