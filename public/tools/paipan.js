@@ -2,7 +2,7 @@
  *
  * 与 demo/paipan.py 使用同一套算法，结果一致（有自动一致性测试）。
  *
- * 只做公开历法换算：四柱 + 真太阳时 + 藏干 + 十神。
+ * 四柱 + 真太阳时 + 藏干 + 十神 —— 考刻定分的第一步。
  * 不含起数、考刻定分、条文内容。
  *
  * License: PolyForm Noncommercial 1.0.0
@@ -297,9 +297,10 @@
     html += "</tbody></table></details>";
 
     html += '<div class="pp-cta">';
-    html += '<p><strong>四柱只是起点。</strong>铁板神数还需「起数 → 考刻定分 → 取条文」才能出命书，' +
-            '这部分属商业核心，不在本工具范围。</p>';
-    html += '<p><a class="pp-btn" href="https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=paipan_cta" target="_blank" rel="noopener">去官网看完整命书 →</a></p>';
+    html += '<p><strong>四柱定准了，下一步是考刻定分。</strong>' +
+            '用父母生肖、兄弟人数这些已经发生的事实，把出生时刻收敛到唯一的那一刻；' +
+            '再从一万二千条正本条文里，调出属于你的那一批。</p>';
+    html += '<p><a class="pp-btn" href="https://tiebanshenshuapp.com/?utm_source=docs&utm_medium=tool&utm_campaign=tieban_paipan" target="_blank" rel="noopener">官网立档请卷 →</a></p>';
     html += "</div>";
 
     html += '<p class="pp-note"><strong>为什么可能和别的软件不一样？</strong>' +
@@ -307,8 +308,8 @@
             '很多软件不做 —— 若想对照，请取消勾选「启用真太阳时校正」；' +
             '② 年柱以立春为界，部分软件按元旦或正月初一；' +
             '③ 23:00–24:00 算当日（早子）还是次日（晚子），各派不同，本页可切换。<br><br>' +
-            '本排盘只做公开历法换算，不含起数、考刻定分或任何条文内容，' +
-            '不构成命运预测依据。节气时刻误差约 5–10 分钟，临界时刻请用专业天文历复核。</p>';
+            '节气时刻精度约 5–10 分钟（Meeus 简化式）。若出生时刻恰好落在节气当天，' +
+            '建议以专业天文历复核节气时刻，再定年柱与月柱。</p>';
     html += "</div>";
 
     $("paipanOut").innerHTML = html;

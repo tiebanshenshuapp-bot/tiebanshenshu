@@ -21,9 +21,11 @@
 <h1>四柱排盘</h1>
 
 <blockquote>
-  <strong>免费、无需安装、不上传任何数据。</strong>
-  只做公开历法换算：四柱 + 真太阳时 + 藏干 + 十神。
-  <strong>不含起数、考刻定分或任何条文内容</strong>，不构成命运预测依据。
+  <strong>考刻定分的第一步。</strong>
+  铁板神数的一切推演，都从准确的出生时刻开始 —— 时辰差一等，刻分全盘皆错，
+  取出来的条文自然对不上。这一步先把四柱与真太阳时定准：
+  年柱以立春为界，月柱以十二节为界，时辰按出生地经度与均时差校正到真太阳时。
+  <strong>无需安装，不上传任何资料，全部在你的浏览器里算完。</strong>
 </blockquote>
 
 <section class="tool" id="pp">
@@ -70,33 +72,41 @@
 </section>
 
 <section class="tool">
-  <h2>这个工具做了什么 / 没做什么</h2>
+  <h2>这一步算准了什么</h2>
 
   <table>
-    <thead><tr><th>做了</th><th>没做</th></tr></thead>
+    <thead><tr><th>环节</th><th>本工具的处理</th></tr></thead>
     <tbody>
       <tr>
-        <td>公历 → 四柱（年柱以<strong>立春</strong>为界，月柱以<strong>十二节</strong>为界）</td>
-        <td><strong>起数</strong>（由四柱推导条文编号）</td>
+        <td><strong>年柱分界</strong></td>
+        <td>以<strong>立春</strong>为界，不取元旦、不取正月初一 —— 这一条错了，整盘皆错</td>
       </tr>
       <tr>
-        <td>真太阳时校正（经度差 + 均时差）</td>
-        <td><strong>考刻定分</strong>（把时辰细分并借六亲校验）</td>
+        <td><strong>月柱分界</strong></td>
+        <td>以<strong>十二节</strong>为界（立春→寅月、惊蛰→卯月、清明→辰月…），非农历月份</td>
       </tr>
       <tr>
-        <td>地支藏干、十神（相对日主）</td>
-        <td><strong>任何条文内容</strong></td>
+        <td><strong>真太阳时</strong></td>
+        <td>按出生地经度差 + 当日均时差校正，并把校正结果与原钟表时<strong>并列摆出</strong></td>
       </tr>
       <tr>
-        <td>早子 / 晚子两种规则可切换</td>
-        <td><strong>命书生成</strong>或命运判断</td>
+        <td><strong>早子 / 晚子</strong></td>
+        <td>两种规则都可切换 —— 23:00–24:00 究竟算当日还是次日，各家不同，你自己定</td>
+      </tr>
+      <tr>
+        <td><strong>藏干与十神</strong></td>
+        <td>地支藏干逐位列出，十神相对日主标注</td>
+      </tr>
+      <tr>
+        <td><strong>跨日临界</strong></td>
+        <td>真太阳时把时刻推过子时边界时，明确提示日期已变，不静默处理</td>
       </tr>
     </tbody>
   </table>
 
   <p class="hint">
-    为什么后半段不做？因为它属于商业产品的核心实现，且条文涉及权利问题。
-    我们选择把<strong>可以公开验证的部分</strong>免费做扎实，把<strong>不能公开的部分</strong>说明白边界。
+    四柱定准之后，才轮到<strong>考刻定分</strong>收敛刻分、<strong>起数</strong>推出条文编号、<strong>取条文</strong>成书。
+    这三步是铁板神数的核心工序，属正式命书范畴，须经官网立档请卷流程。
   </p>
 </section>
 
@@ -158,18 +168,20 @@
   <h2>想继续看命书？</h2>
 
   <p>
-    四柱是铁板神数的起点，但完整命书还需要：
-    <strong>起数 → 考刻定分 → 取条文</strong>。这部分属商业核心，不在本工具范围。
+    四柱排出来，只是起点。真正的一份命书还要经过
+    <strong>考刻定分 → 起数 → 取条文</strong> 三道工序 ——
+    用父母生肖、兄弟人数这些已经发生的事实，把出生时刻收敛到唯一的那一刻，
+    再从一万二千条正本条文里调出属于你的那一批。
   </p>
 
   <p>
-    <a class="pp-btn" href="https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=paipan_page_cta" target="_blank" rel="noopener">去官网免费试算 →</a>
+    <a class="pp-btn" href="https://tiebanshenshuapp.com/?utm_source=docs&utm_medium=tool&utm_campaign=tieban_paipan" target="_blank" rel="noopener">官网立档请卷 →</a>
   </p>
 
   <p class="hint">
-    你也可以先读我们的公开研究：
-    <a href="/zh-hans/kaoke.html">考刻定分详解</a> ·
-    <a href="/zh-hans/accuracy.html">准不准：一个诚实的分析</a> ·
+    想先弄懂它怎么算：
+    <a href="/kaoke/">考刻定分详解</a> ·
+    <a href="/accuracy/">为什么叫「板上钉钉」</a> ·
     <a href="/tools/">其他在线工具</a>
   </p>
 </section>
@@ -186,21 +198,21 @@ python -c "import paipan, json; print(json.dumps(paipan.cast(1984,6,15,0,0,lon=1
 
 <style>
 .pp-pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
-.pp-pillar{background:#fffdf8;border:1px solid #e3d7c0;border-radius:4px;padding:12px 8px;text-align:center}
-.pp-label{font-size:13px;color:#6b5a45;margin-bottom:6px}
-.pp-gz{font-size:30px;font-weight:700;color:#8c2b22;letter-spacing:2px;font-family:"Songti SC",SimSun,serif}
-.pp-ss{font-size:13px;color:#855c1e;margin-top:4px}
+.pp-pillar{background:#fffdf8;border:1px solid #e0d3ba;border-radius:3px;padding:12px 8px;text-align:center}
+.pp-label{font-size:13px;color:#775039;margin-bottom:6px;letter-spacing:0.08em}
+.pp-gz{font-size:31px;font-weight:700;color:#9d2933;letter-spacing:2px;font-family:"Songti SC",SimSun,serif}
+.pp-ss{font-size:13px;color:#5f4321;margin-top:4px}
 .pp-cg{margin-top:8px;font-size:12.5px;color:#6b5a45;line-height:1.7}
 .pp-cg-item{display:inline-block;margin:0 3px}
 .pp-cg-item em{font-style:normal;color:#9a8a70;font-size:11.5px}
 .pp-meta{margin:8px 0;font-size:14.5px;color:#3a3a3a}
-.pp-shift{margin:10px 0;padding:12px 14px;background:#fdf6e6;border:1px solid #e8d4a8;border-radius:4px;font-size:14px;color:#7a4a0a;line-height:1.75}
+.pp-shift{margin:10px 0;padding:12px 14px;background:#fdf6e6;border:1px solid #e0d3ba;border-left:3px solid #c3272b;border-radius:2px;font-size:14px;color:#7a4a0a;line-height:1.75}
 .pp-shift strong{color:#6b3f06}
 .pp-detail{margin:14px 0}
-.pp-cta{margin-top:18px;padding:16px 18px;background:#f8f2e6;border:1px solid #e9dcc4;border-radius:4px}
+.pp-cta{margin-top:18px;padding:16px 18px;background:#f8f2e5;border:1px solid #e0d3ba;border-left:3px solid #c3272b;border-radius:2px}
 .pp-cta p{margin:0 0 10px}
-.pp-btn{display:inline-block;padding:10px 20px;background:#855c1e;color:#fff !important;text-decoration:none;border-radius:3px;font-weight:600}
-.pp-btn:hover{background:#6d4a16}
+.pp-btn{display:inline-block;padding:10px 22px;background:#a52a1f;color:#fdf8ef !important;text-decoration:none;border-radius:2px;font-weight:600;letter-spacing:0.08em}
+.pp-btn:hover{background:#8c2018}
 .pp-note{font-size:12.5px;color:#8a8a8a;margin-top:14px;line-height:1.7}
 #paipanOut table{font-size:13.5px}
 @media (max-width:640px){
