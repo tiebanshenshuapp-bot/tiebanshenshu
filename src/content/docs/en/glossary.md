@@ -119,7 +119,7 @@ One number-assignment scheme possibly used in derivation, related to the numerol
 **What is public**: only the concept that certain stems/branches map to certain numbers.
 **What is not**: the specific values — accounts differ.
 
-> Our educational tool therefore **does not implement** taixuan assignment.
+> The complete derivation chain belongs to the formal reading workflow, run after commissioning on the official site. Here we take each step's **principle** far enough that you can recompute it yourself.
 
 ---
 

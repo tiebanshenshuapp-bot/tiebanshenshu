@@ -1,12 +1,11 @@
 ---
 title: "How Tieban Shenshu Is Calculated"
-description: "How Tieban Shenshu works: chart casting, true solar time, kaoke hour calibration, clause lookup and book compilation. Method only — no clause text."
+description: "How Tieban Shenshu is calculated: chart casting, true solar time, kaoke hour calibration, clause lookup and book compilation — the full five-step method."
 ---
 
 
 People searching "how does Tieban Shenshu work" or "Tieban Shenshu calculation"
-want the method. This page explains the **process only**. It contains no classical
-clause text and makes no prediction about any individual.
+want the method. This page explains the **process** — what actually happens between a set of four pillars and a finished reading. Clause text belongs to the formal reading workflow, retrieved after commissioning on the [official site](https://tiebanshenshuapp.com/).
 
 ---
 
