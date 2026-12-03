@@ -67,6 +67,53 @@ others invert that; some compute both and merge; some use only one.
 > *primary text*; **how they were combined into Tieban Shenshu is
 > *oral tradition* ** — no classical text fixes a single combination.
 
+#### What the Taixuan numbers actually are
+
+People often search for a "Taixuan number lookup table" as if it were a hidden
+key. It is not. The whole system is six lines of mnemonic verse:
+
+> Jia and Ji, Zi and Wu — **nine**;
+> Yi and Geng, Chou and Wei — **eight**;
+> Bing and Xin, Yin and Shen — **seven**;
+> Ding and Ren, Mao and You — **six**;
+> Wu and Gui, Chen and Xu — **five**;
+> Si and Hai alone — **four**.
+
+As a table:
+
+| Number | Heavenly stems | Earthly branches |
+|---|---|---|
+| Nine | Jia, Ji | Zi, Wu |
+| Eight | Yi, Geng | Chou, Wei |
+| Seven | Bing, Xin | Yin, Shen |
+| Six | Ding, Ren | Mao, You |
+| Five | Wu, Gui | Chen, Xu |
+| Four | — | Si, Hai |
+
+The structure is visible once you look: the five stem-pairings (Jia–Ji, Yi–Geng,
+Bing–Xin, Ding–Ren, Wu–Gui) and the six branch-clashes (Zi–Wu, Chou–Wei,
+Yin–Shen, Mao–You, Chen–Xu, Si–Hai) each share a number, counting down from nine
+to four. **The system converts the relationships of "pairing" and "clashing" into
+a single digit** — which is exactly why it could later be used to infer relatives:
+same number, related fate.
+
+Three cautions:
+
+1. **Taixuan numbers are not a Tieban Shenshu invention.** Yang Xiong (53 BCE – 18 CE)
+   wrote the *Taixuan Jing*, pairing these numbers with hexagrams — more than a
+   thousand years before Tieban Shenshu took shape.
+2. **Different schools cast with them differently.** Some sum four groups (year, month,
+   day, hour), some take only day and hour, some divide by a modulus and take the
+   remainder. Same verse, different arithmetic.
+3. **The sequence has textual variants.** Some transmissions record Si–Hai as five or
+   six rather than four. Cite the edition you are using; do not just say "the old
+   method says so."
+
+The Najia route is a different logic entirely: install stems and branches into the
+six lines of a trigram pair and read numbers off line positions. The two systems each
+stand on their own — **which one leads when they are combined is where the real
+divergence begins.**
+
 ### Reason 3 — Minute-level timing introduces a continuous variable
 
 The input is not just the Four Pillars; it also includes *ke* (刻) and *fen* (分).
