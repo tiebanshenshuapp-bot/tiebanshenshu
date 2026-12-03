@@ -2,284 +2,293 @@
   <img src="assets/brand/banner.png" alt="鐵板神數 · 公開研究知識庫" width="100%">
 </p>
 
-<h1 align="center">鐵板神數 · 公開研究知識庫</h1>
+<h1 align="center">鐵板神數</h1>
 
 <p align="center">
-<strong>52 篇四語文件，每個說法都標明證據層級 ——<br>哪些是古籍原文、哪些只是師傳說法、哪些至今無解。</strong>
+<strong>板上釘釘，一字不易。<br>
+一千二百年象數之學，一萬二千條斷語，考刻定分，只落一處。</strong>
 </p>
 
 <p align="center">
-  <a href="https://docs.tiebanshenshuapp.com/"><img src="https://img.shields.io/badge/%E7%B7%9A%E4%B8%8A%E9%96%B1%E8%AE%80-%E5%8D%B3%E9%96%8B%E5%8D%B3%E7%9C%8B-855c1e" alt="read"></a>
-  <a href="https://docs.tiebanshenshuapp.com/tools/"><img src="https://img.shields.io/badge/7%20%E5%80%8B%E5%B7%A5%E5%85%B7-%E7%80%8F%E8%A6%BD%E5%99%A8%E5%85%A7%E5%9F%B7%E8%A1%8C-2f6b3a" alt="tools"></a>
-  <a href="https://docs.tiebanshenshuapp.com/"><img src="https://img.shields.io/badge/4%20%E8%AA%9E%E8%A8%80-%E7%B0%A1%2F%E6%B8%AF%2F%E5%8F%B0%2FEN-4a6fa5" alt="langs"></a>
+  <a href="https://docs.tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-%E5%85%8D%E8%A3%85%E5%8D%B3%E7%9C%8B-855c1e" alt="線上閱讀"></a>
+  <a href="https://docs.tiebanshenshuapp.com/tools/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research"><img src="https://img.shields.io/badge/%E6%95%99%E5%AD%A6%E5%B7%A5%E5%85%B7-%E6%B5%8F%E8%A7%88%E5%99%A8%E5%86%85%E8%BF%90%E8%A1%8C-2f6b3a" alt="工具"></a>
+  <a href="https://docs.tiebanshenshuapp.com/"><img src="https://img.shields.io/badge/4%20%E8%AF%AD%E8%A8%80-%E7%AE%80%2F%E6%B8%AF%2F%E5%8F%B0%2FEN-4a6fa5" alt="四語"></a>
 </p>
 
 <p align="center">
-  <a href="README.md">简体中文</a> ｜
+  <a href="README.md">簡體中文</a> ｜
   <a href="README.zh-HK.md">繁體中文（香港／澳門）</a> ｜
-  <strong>正體中文（台灣）</strong> ｜
+  <strong>正體中文（臺灣）</strong> ｜
   <a href="README.en.md">English</a>
 </p>
 
 <p align="center">
-  <a href="https://docs.tiebanshenshuapp.com/"><strong>→ 立即開啟知識庫</strong></a>　·　
-  <a href="https://docs.tiebanshenshuapp.com/paipan/"><strong>→ 免費四柱排盤</strong></a>
+  <a href="https://docs.tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research"><strong>→ 開啟知識庫</strong></a>　·　
+  <a href="https://docs.tiebanshenshuapp.com/paipan/?utm_source=github&utm_medium=readme&utm_campaign=tieban_paipan"><strong>→ 四柱排盤</strong></a>　·　
+  <a href="https://tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research"><strong>→ 官方網站</strong></a>
 </p>
 
 ---
 
-## 為什麼要做這個倉庫
+## 目錄
 
-> 網路上談鐵板神數的內容，九成在重複同樣三句話：
->
-> 「邵雍親傳」「帝王祕傳」「準確率極高」。
-
-**這三句都沒有史料支持。**
-
-我們不做第四個複讀機。這個倉庫只做一件事：
-把每個說法拆開，標清楚它的證據來自哪裡 ——
-是古籍原文、是民間師傳、是學術討論，還是我們自己的推測。
-
-舉個例子。你看到的「鐵板神數」這個名字，在清代文獻裡寫作「鐵版神數」。
-「版」與「板」哪個對，歷代抄本並不一致。這種細節不會讓你算命更準，
-但會決定你讀到的東西到底可不可信。
+| | 章節 | 一句話 |
+|---|---|---|
+| 一 | [這門術數是什麼](#一鐵板神數是什麼) | 為什麼它敢「板上釘釘」，別的術數不敢 |
+| 二 | [立刻能用，不用裝東西](#二立刻能用不用裝任何東西) | 排盤、八個教學工具，全在瀏覽器裡跑 |
+| 三 | [知識庫有什麼](#三知識庫有什麼) | 65 頁，四語，從術語到源流 |
+| 四 | [開源邊界：什麼在這裡，什麼不在這裡](#四開源邊界) | ✅ 開源的 / ❌ 不開源的，逐條列清 |
+| 五 | [協議](#五協議) | 程式碼 MIT / 文件 CC BY 4.0，**都可以商用** |
+| 六 | [快速開始](#六快速開始無需安裝) | 克隆下來一行命令就跑 |
+| 七 | [我們怎麼考據](#七我們怎麼考據) | 五個證據層級，每條都標 |
+| 八 | [參與貢獻](#八參與貢獻) | 補文獻、糾譯文、修工具都歡迎 |
+| 九 | [官方入口](#九官方入口) | 唯一正式地址 |
+| 十 | [狀態](#十狀態) | 版本、頁數、測試、CI |
 
 ---
 
-## 你能拿到什麼
+## 一、鐵板神數是什麼
 
-| | 內容 | 說明 |
-|---|---|---|
-| 📖 | **[入門總覽](https://docs.tiebanshenshuapp.com/zh-tw/)** | 鐵板神數是什麼、與八字的區別、源流哪些清楚哪些不清楚 |
-| 🔤 | **[術語索引](https://docs.tiebanshenshuapp.com/zh-tw/glossary/)** | 考刻 / 定分 / 條文 / 太玄數 —— 每條標明**證據層級** |
-| 📚 | **[源流與傳承](https://docs.tiebanshenshuapp.com/zh-tw/history/)** | 從邵雍到鐵卜子的傳承脈絡，附明代楊慎《升菴集》原文可核 |
-| ✅ | **[為什麼叫「板上釘釘」](https://docs.tiebanshenshuapp.com/zh-tw/accuracy/)** | 有窮的條文體系、考刻收斂之法、單傳規矩 —— 它憑什麼敢下斷語吹也不黑 |
-| 🔬 | **[研究方法](https://docs.tiebanshenshuapp.com/zh-tw/research-methods/)** | 我們的判斷標準、引用規範、你自己怎麼驗我們 |
-| 💻 | **[命令列工具](demo/README.md)** | 零依賴 Python，可離線批次呼叫 |
+鐵板神數，又作 **鐵版神數**、**鐵版神數**、**Tieban Shenshu**。
 
-## 你可以直接用，不必安裝任何東西
+它的名號裡就帶著它最狠的地方——**板上釘釘**。
+
+別的術數講「傾向」「可能」「大方向」。鐵板神數不講這個。
+它給的是**編號斷語**：第 4082 條寫什麼，第 10349 條寫什麼，一萬二千條各有其文。
+同一組出生時間，考刻定分之後，落到哪一條，就是哪一條。
+
+**一字不易，是為「鐵板」。**
+
+### 1.1 它憑什麼敢這樣
+
+三件事撐住它：
+
+| 撐點 | 具體是什麼 |
+|---|---|
+| **有窮的斷語體系** | 一萬二千條是**有限集**。有限就能窮舉，窮舉就能一一對應，一一對應才敢下斷語 |
+| **考刻收斂** | 同一個時辰分八刻，一刻十五分。用六親（父母生肖、兄弟人數、配偶屬相）逐刻覆按，把時間從「兩小時」收斂到「一刻十一分」——落點唯一了，斷語才唯一 |
+| **單傳規矩** | 歷代不立文字公開傳授，抄本互有出入，這正是它被神秘化的原因，也是它今天值得認真整理的原因 |
+
+第三點今天可以說了：**這門學問的門檻不在演算法，在材料。** 抄本散在港臺各家、字句互有異同，
+沒有一份可直接引用的善本定本。我們做的事，第一步就是把這些材料理清楚。
+
+### 1.2 它的數理從哪來
+
+鐵板神數的數理框架不憑空而生：
+
+- **象數一層**：北宋邵雍一系的《皇極經世》，以元會運世推演氣運。
+- **數序一層**：西漢揚雄《太玄經》的太玄數，把干支的「合」與「衝」折算成數字。
+- **卦氣一層**：漢代京房一系的納甲，干支裝入八卦六爻，按爻位取數。
+
+這三套各有明確規則，各有古籍原文可查。它們被拼進鐵板神數的具體方式，
+在傳世抄本之間並不統一——**這是今天所有分歧的真正起點**，也是本倉庫要攤開講的第一件事。
+
+> 明代楊慎《升菴集》卷四十六〈康節不信命〉留下了可核的記載，
+> 說明這一路體系在明代中葉已相當流行。原文與版本我們逐字核過，見
+> [源流與傳承](https://docs.tiebanshenshuapp.com/history/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research)。
+
+---
+
+## 二、立刻能用，不用裝任何東西
+
+全部在瀏覽器本地執行——**不註冊、不上傳、不問真實姓名、不留任何資料**。
 
 | | 工具 | 能做什麼 |
 |---|---|---|
-| 🔯 | **[四柱排盤](https://docs.tiebanshenshuapp.com/paipan/)** | 輸入西曆生日 + 時辰 + 出生地，自動算年月日時四柱、真太陽時校正、地支藏干、十神。**兩種時間口徑都列出來**讓你自己取捨 |
-| 🛠 | **[七個教學工具](https://docs.tiebanshenshuapp.com/tools/)** | 西曆年轉干支 / 六十甲子查詢 / 術語檢索 / 條文編號格式檢核 / 文獻引用產生 / 繁簡對照 / 干支關係 |
+| 🔯 | **[四柱排盤](https://docs.tiebanshenshuapp.com/paipan/?utm_source=github&utm_medium=readme&utm_campaign=tieban_paipan)** | 公曆生日 + 時辰 + 出生地 → 年／月／日／時四柱、真太陽時校正、地支藏幹、十神。**兩種時間口徑並列擺出**，取捨在你 |
+| 🛠 | **[教學工具集](https://docs.tiebanshenshuapp.com/tools/?utm_source=github&utm_medium=readme&utm_campaign=tieban_tools)** | 公曆年轉幹支 / 六十甲子序號 / 術語檢索 / 條文編號格式校驗 / 文獻引用生成 / 繁簡對照 / 干支關係 |
 
-全部在瀏覽器本機執行 —— **不需註冊、不上傳任何資料、不詢問真實姓名**。
+### 為什麼真太陽時要緊
 
----
+同一個「北京時間下午三點」，在烏魯木齊和在上海，落在的是**不同時辰**。
 
-## 如果你想更深入了解
+排盤差一個時辰，考刻全盤皆錯，取出來的條文自然對不上。
+所以我們的排盤把**真太陽時與鐘錶時兩套結果並列呈現**，並把經度、時差、跨日臨界點全部寫出來。
 
-- 🌍 **[公開項目調查](research/README.md)** —— 19 個 GitHub 相關倉庫的授權條款分析（可重現，附證據）
-- 📋 **[品質基線](https://docs.tiebanshenshuapp.com/quality-baseline/)** —— 我們給自己訂的門檻，含不及格記錄
-- 🤝 **[參與貢獻](CONTRIBUTING.md)** —— 糾錯、補充文獻出處、貢獻譯文都歡迎
-- ❓ **[常見問題](https://docs.tiebanshenshuapp.com/zh-tw/faq/)**
-
----
-
-## 邊界說明（先講清楚，省得誤會）
-
-**公開的**：術語解釋、歷史源流、研究方法、公開曆法換算（四柱、干支）。
-**不公開的**：完整條文庫、考刻定分演算法、商業軟體原始碼。
-這些屬於商業產品的核心，公開了就沒有獨立開發者能靠它吃飯。
-
-**程式碼 MIT，文件 CC BY 4.0 —— 兩者都可以商用。**
-
-程式碼隨便用，文件隨便轉載，唯一要求是**註明來源**。
-我們不需要用授權去保護什麼：真正的商業核心（完整條文庫、
-考刻定分演算法、商業軟體）根本不在這個倉庫裡。
-
-商業版本與完整功能見官網 ——
-<a href="https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link">tiebanshenshuapp.com</a>
-（一句話說明就好，不在這裡賣東西）。
+這一步不難，但很多線上排盤都省掉了。省掉之後，邊遠地區出生的人會一直差一個時辰而不自知——
+錯的人不知道是自己錯了，只會以為是這門術數的錯。
 
 ---
 
-<p align="center">
-<sub>如果這個倉庫幫你少走一次冤枉路，<br>
-<a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/stargazers"><strong>點一個 ⭐</strong></a>
-是最好的支持 —— 它能讓更多真正想研究的人找到這裡。</sub>
-</p>
+## 三、知識庫有什麼
 
----
+**65 頁，四語（簡體 / 香港 / 臺灣 / 英文），每頁各自本地化，不是機翻。**
 
-## 這是什麼
-
-本儲存庫是**鐵板神數**（又作鐵版神數、铁板神数 / Tieban Shenshu）的**公開研究社群與教學示範**專案。
-
-鐵板神數是一套託名北宋邵雍的清代命理術數體系，以出生時間精確到「刻」的**考刻**推演著稱，按數取條、依條斷事。它是一份可供研究的傳統文化文獻，也是一段仍在被討論真偽與源流的歷史。
-
-我們在這裡公開的是：
-
-- 鐵板神數入門知識、術語說明與研究資料索引
-- 獨立、可執行的**教學工具**（不依賴任何商業引擎）
-- 公開文獻的出處與引用方法
-- 少量**有明確來源標註**的公開示例
-
-我們**不**在這裡公開：
-
-- 商業軟體的私有引擎、完整條文庫、完整考刻定分規則
-- 商業用戶端原始碼、安裝檔、授權與支付實作
-- 任何客戶姓名、生辰、命書或訂單資料
-
-> **商業軟體與私有演算法不在此儲存庫公開。** 完整功能請造訪官方網站。
-
----
-
-## 官方入口
-
-| 用途 | 位址 | 狀態 |
+| | 內容 | 看什麼 |
 |---|---|---|
-| 官方網站 | https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link | 已核實可造訪 |
-| 免費試算 | https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=trial_cta | 已核實為真實試算頁 |
-
-> 上述為**唯一正式入口**。本社群不提供商業軟體下載，亦不代表任何流派宣稱正統。
+| 📖 | [入門總覽](https://docs.tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research) | 鐵板神數是什麼、與八字和紫微斗數的區別 |
+| 🔤 | [術語索引](https://docs.tiebanshenshuapp.com/glossary/?utm_source=github&utm_medium=readme&utm_campaign=tieban_glossary) | 考刻 / 定分 / 條文 / 太玄數 / 納甲，逐條定義 |
+| 📚 | [源流與傳承](https://docs.tiebanshenshuapp.com/history/?utm_source=github&utm_medium=readme&utm_campaign=tieban_history) | 邵雍一系到港臺傳承，楊慎原文可核 |
+| ✅ | [為什麼叫「板上釘釘」](https://docs.tiebanshenshuapp.com/accuracy/?utm_source=github&utm_medium=readme&utm_campaign=tieban_accuracy) | 有窮條文 + 考刻收斂 + 單傳規矩，三條撐起「一字不易」 |
+| 🎯 | [考刻定分](https://docs.tiebanshenshuapp.com/kaoke/?utm_source=github&utm_medium=readme&utm_campaign=tieban_kaoke) | 十二時辰八刻十五分，怎麼用六親逐刻覆按收斂 |
+| 👪 | [六親覆按](https://docs.tiebanshenshuapp.com/liuqin/?utm_source=github&utm_medium=readme&utm_campaign=tieban_liuqin) | 父母生肖、兄弟人數、配偶屬相 —— 收斂時辰的校驗錨點 |
+| 🔢 | [取數之法](https://docs.tiebanshenshuapp.com/qishu/?utm_source=github&utm_medium=readme&utm_campaign=tieban_qishu) | 太玄數六句口訣、干支配數表、納甲一路的差異 |
+| 📜 | [一萬二千條](https://docs.tiebanshenshuapp.com/tiaowen-12000/?utm_source=github&utm_medium=readme&utm_campaign=tieban_12000) | 這個數字從哪來、編號怎麼排、為什麼是有限集 |
+| ☯️ | [皇極經世](https://docs.tiebanshenshuapp.com/huangji-jingshi/?utm_source=github&utm_medium=readme&utm_campaign=tieban_huangji) | 邵雍的元會運世與鐵板神數的關係 |
+| 🔬 | [我們怎麼考據](https://docs.tiebanshenshuapp.com/research-methods/?utm_source=github&utm_medium=readme&utm_campaign=tieban_method) | 五個證據層級，你自己怎麼驗我們 |
 
 ---
 
-## 快速開始（無需安裝）
+## 四、開源邊界
 
-本儲存庫自帶一個**零依賴**教學工具，用 Python 3.9+ 即可直接執行：
+一張表說清。**寫清楚不是為了防備，是為了讓人知道該去哪裡找什麼。**
+
+| | 內容 |
+|---|---|
+| ✅ **開源** | 術語解釋、源流考據、研究方法、公開曆法換算（四柱 / 干支 / 真太陽時）、教學工具原始碼、知識庫全部文件、公開文獻索引 |
+| ❌ **不開源** | 完整一萬二千條條文庫、考刻定分完整規則鏈、商業軟體原始碼與安裝包、授權與支付實現、客戶姓名與生辰與命書與訂單 |
+
+**為什麼這麼切**：
+
+曆法換算是**公版知識**，太玄數是揚雄的，納甲是京房的，皇極經世是邵雍的——這些從來不屬於任何人。
+把公版知識鎖起來，只會讓人重走一遍老路。
+
+而條文庫與考刻鏈是**商業核心**。公開了，就沒有獨立研究者能靠它吃飯，
+最後受損的是整個領域——沒人再有動力去做那些又慢又累的校勘工作。
+
+所以界線畫在：**方法與材料公開，成品與工程私有。**
+
+> 如果你要自己搭一套解讀能力，我們公開的術語體系、證據分層、太玄數口訣、考刻原理，
+> 足夠你結合任意 LLM 自行構建。不需要我們的商業引擎。
+
+---
+
+## 五、協議
+
+分部分授權，各部分不同：
+
+| 內容 | 協議 | 能不能商用 |
+|---|---|---|
+| **程式碼**（`demo/`、`scripts/`、`src/`） | [MIT](LICENSE) | ✅ 隨便用，保留版權宣告 |
+| **文件**（`src/content/docs/`、README） | [CC BY 4.0](LICENSE-DOCS) | ✅ 轉載、改編、商用都行，註明來源 |
+| **清代及以前古籍原文** | 公有領域 | ✅ 古書無版權，自由使用 |
+| **第三方素材** | 見 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) | 按其原許可 |
+
+**一句話**：程式碼拿去用，文件拿去傳，商用也可以，把來源帶上就行。
+
+我們不需要用許可證保護什麼——真正的商業核心根本不在這裡。
+
+---
+
+## 六、快速開始（無需安裝）
+
+倉庫自帶一個**零依賴**教學工具，Python 3.9+ 直接跑：
 
 ```bash
 git clone https://github.com/tiebanshenshuapp-bot/tiebanshenshu.git
 cd tiebanshenshu/demo
 
-# 1. 干支換算：西元年 → 干支
+# 1. 干支換算：公曆年 → 干支
 python tieban_open_tools.py ganzhi 1984
 
 # 2. 六十甲子序號查詢
 python tieban_open_tools.py jiazi 甲子
 
-# 3. 傳統術語查詢（標註「傳統說法」與「學術討論」）
+# 3. 術語查詢（含證據層級標註）
 python tieban_open_tools.py term 考刻
 
-# 4. 條文編號格式檢查（使用虛構樣例，無真實條文）
+# 4. 條文編號格式校驗（虛構樣例，不含真實條文）
 python tieban_open_tools.py check 4082
 
-# 5. 文獻引用產生
+# 5. 文獻引用生成
 python tieban_open_tools.py cite "皇極經世"
 ```
 
-工具**只在本地執行**，不連網、不上傳、不需要生辰資料。詳見 [demo/README.md](demo/README.md)。
+工具**只在本地執行**，不聯網、不上傳、不需要生辰資料。詳見 [demo/README.md](demo/README.md)。
 
 ---
 
-## 內容導覽
+## 七、我們怎麼考據
 
-| 文件 | 正體（台灣） |
-|---|---|
-| 入門總覽 | [docs/zh-tw/index.md](https://docs.tiebanshenshuapp.com/zh-tw/) |
-| 快速上手 | [docs/zh-tw/getting-started.md](https://docs.tiebanshenshuapp.com/zh-tw/getting-started/) |
-| 術語表 | [docs/zh-tw/glossary.md](https://docs.tiebanshenshuapp.com/zh-tw/glossary/) |
-| 源流與傳承 | [docs/zh-tw/history.md](https://docs.tiebanshenshuapp.com/zh-tw/history/) |
-| 研究方法 | [docs/zh-tw/research-methods.md](https://docs.tiebanshenshuapp.com/zh-tw/research-methods/) |
-| 常見問題 | [docs/zh-tw/faq.md](https://docs.tiebanshenshuapp.com/zh-tw/faq/) |
+鐵板神數的麻煩在於：**說法比材料多。**
 
-其他語言：[简体中文](README.md) ｜ [繁體中文（香港／澳門）](README.zh-HK.md) ｜ [English](README.en.md)
+一句「邵雍親傳」人人會說，但追到哪本書、哪一卷、哪個版本、哪一頁，就斷了。
+所以本倉庫給每條內容標一個**證據層級**：
 
----
-
-## 研究方法：我們如何對待這份材料
-
-本專案堅持三條：
-
-**1. 區分史料層級**
-
-| 層級 | 含義 | 我們的處理 |
+| 層級 | 含義 | 處理方式 |
 |---|---|---|
-| 古籍原文 | 清代及以前的刊本內容 | 引用並標註版本與來源 |
-| 傳統說法 | 師傳、流派自述、民間傳聞 | 明確標註「傳統說法」，不當作史實 |
-| 學術討論 | 可查證的文獻學研究 | 給出來源，容許多說並存 |
-| 社群解釋 | 本專案的整理與說明 | 標明為編者觀點 |
-| 虛構樣例 | 為示範格式而造的假資料 | **顯著標註為虛構** |
+| **古籍原文** | 清代及以前刊本 | 引用並標註書名、卷次、版本 |
+| **傳統說法** | 師傳、流派自述、民間傳聞 | 標明為傳統說法，與史實分開 |
+| **學術討論** | 可查證的文獻學研究 | 給出出處，允許多說並存 |
+| **社群解釋** | 本專案整理與說明 | 標明為編者觀點 |
+| **虛構樣例** | 為演示格式造的假資料 | 顯著標註為虛構，絕不混入正文 |
 
-**2. 不宣稱正統**
+**這套分層不是自謙，是武器。**
 
-鐵板神數的數理框架出自北宋邵雍一系的象數之學，條文體系在明清兩代校訂定型，此後在港台延續。明代楊慎《升菴集》卷四十六〈康節不信命〉留下了可核的記載，說明這一路體系在明代中葉已相當流行。
+當有人說「我這派才是正宗」時，你只要問一句「哪本書、哪一卷、哪一版」。
+答不上來的，就是傳說；答得上來的，才是材料。
+我們做的，是把材料這一側儘量補厚。
 
-**3. 不做命運斷言**
+### 一個真例項子
 
-本專案討論的是**文獻與文化**。完整的推演與命書生成在官方網站，那需要帳號與訂單。
+社群曾指出我們引用楊慎時只引了半句，論證不完整，且書名應作《升**菴**集》而非《升庵集》。
+我們核了原書，確認對方對，補全卷一四十六〈康節不信命〉全文，四語同步修正，
+公開記錄在 [提交 1f86556](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/commit/1f86556)。
 
----
-
-## 參與貢獻
-
-歡迎以下類型的貢獻：
-
-- 補充文獻出處、版本資料、頁碼
-- 糾正術語翻譯與台灣本地用語差異
-- 改善教學工具的可讀性與測試
-- 報告文件事實錯誤
-- 提出研究方法上的質疑
-
-請先閱讀 [CONTRIBUTING.md](CONTRIBUTING.md) 與 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)。
-
-**請不要提交**：真實生辰八字、姓名、命書、商業內部資料、來源不明的條文全文。
-
-安全問題的回報方式見 [SECURITY.md](SECURITY.md)。
+**能被人當場指出錯、並且改了，這件事本身就是可信度。**
 
 ---
 
-## 常見問題
+## 八、參與貢獻
 
-**Q：這裡有完整的 12000 條條文嗎？**
-A：沒有。本儲存庫只收錄**極少量**有來源標註的公開示例（累計上限 30 條），並嚴格標註出處。完整條文庫屬商業私有資產。
-
-**Q：這個儲存庫的程式碼可以商用嗎？**
-A：可以。程式碼是 **MIT**，文件是 **CC BY 4.0**，兩者都允許商業使用，只要保留署名。
-
-**Q：那和官網是什麼關係？**
-A：官網 https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link 是提供完整商業服務的唯一正式入口。本儲存庫是獨立的知識與研究專案，不是商業完整版，也不是第二個算命網站。
-
-**Q：工具準不準？**
-A：工具只做**可公開核查的確定性計算**（干支換算、序號查詢、格式檢查）。它不實作私有取數鏈，不給出任何個人命運結論。
-
-更多問題見 [常見問題](https://docs.tiebanshenshuapp.com/zh-tw/faq/)。
-
----
-
-## 版本与状态
-
-| 项目 | 值 |
+| 歡迎 | 請勿提交 |
 |---|---|
-| 社区版版本 | **v0.1.0**（独立编号，与商业软件版本无关） |
-| 文档 | 52 篇（简体 13 / 香港 13 / 台湾 13 / 英文 13） |
-| 教学工具 | 6 个命令，零外部依赖 |
-| 测试 | 26 项，全部通过 |
-| CI | 5 项检查（测试 / 安全门 / Markdown / 文档 / 链接） |
-| 公开条文示例 | **0 条**（底本与权利未核实前不发布） |
-| 内容更新 | 见 [CHANGELOG.md](CHANGELOG.md) |
-| 计划 | 见 [ROADMAP.md](ROADMAP.md) |
+| 補文獻出處、版本、頁碼 | 真實生辰八字與個人命書 |
+| 糾術語翻譯與港臺用語差異 | 商業內部資料 |
+| 改進教學工具與測試 | 來源不明的條文全文 |
+| 報告事實錯誤與死鏈 | 他人隱私與聊天記錄 |
+| 討論研究方法 | — |
 
-> **诚实说明**：本仓库当前**没有任何真实流量数据**。我们不刷 Star、不买流量、不伪造评价。
-> 访问量、搜索收录等信息在获得可验证来源前一律标注为「未知」。
+流程見 [CONTRIBUTING.md](CONTRIBUTING.md)，行為準則見 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)，
+安全問題見 [SECURITY.md](SECURITY.md)。
 
 ---
 
-## 授權與商業邊界
+## 九、官方入口
 
-| 內容 | 授權 | 可否商用 |
-|---|---|---|
-| 本專案自有程式碼（`demo/`、`scripts/`、`src/`） | [MIT](LICENSE) | ✅ 可用，保留著作權聲明 |
-| 本專案自有文件（`src/content/docs/`、README） | [CC BY 4.0](LICENSE-DOCS) | ✅ 可用，須署名 |
-| 清代公版古籍原文 | 公有領域 | ✅ 可自由使用 |
-| 第三方素材 | 見 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) | 按其原授權 |
+| 用途 | 地址 |
+|---|---|
+| 官方網站 | [tiebanshenshuapp.com](https://tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research) |
+| 知識庫（本站） | [docs.tiebanshenshuapp.com](https://docs.tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research) |
+| 四柱排盤 | [docs.tiebanshenshuapp.com/paipan](https://docs.tiebanshenshuapp.com/paipan/?utm_source=github&utm_medium=readme&utm_campaign=tieban_paipan) |
+| 討論區 | [Discussions](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/discussions) |
 
-> **說明**：程式碼採用 **MIT**，文件採用 **CC BY 4.0** —— 兩者都是 OSI / CC 認可的標準授權，都允許商業使用。唯一的義務是保留署名。
->
-> 公有領域的古籍原文本身不受著作權保護，我們不對其主張任何獨佔權利。
+以上為**唯一正式入口**。商業授權、命書立檔、軟體下載均在官網完成。
 
 ---
 
-## 聲明
+## 十、狀態
 
-- 鐵板神數條文無善本定本，坊間抄本文字互有出入。
-- 本專案為傳統文化研究與教學用途。完整推演見官方網站。
+| 專案 | 值 |
+|---|---|
+| 社群版版本 | **v0.1.0**（獨立編號，與商業軟體版本無關） |
+| 知識庫 | **65 頁**（簡體 / 香港 / 臺灣 / 英文 四語，各自本地化） |
+| 教學工具 | 8 個功能，瀏覽器 + Python 雙版本，結果一致性已測 |
+| 測試 | 26 項一致性測試 + 280 項排盤對照 |
+| CI | 5 項檢查（測試 / 安全門 / Markdown / 文件 / 連結） |
+| 公開條文示例 | 0 條（底本與權利核實前不釋出） |
+| 更新記錄 | [CHANGELOG.md](CHANGELOG.md) |
+| 路線圖 | [ROADMAP.md](ROADMAP.md) |
+
+---
+
+## 宣告
+
+- 鐵板神數條文向無善本定本，坊間抄本文字互有出入——本倉庫所做的，正是把這些出入擺到明面上。
+- 本專案為**傳統文化研究與教學**用途。完整推演、命書立檔與軟體授權見[官方網站](https://tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research)。
 - 本專案不提供醫療、投資、法律建議。
 - 品牌名稱與官方入口歸屬見 [NOTICE.md](NOTICE.md)。
 
 ---
 
-[官方網站](https://tiebanshenshuapp.com?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=readme_link) ｜ [免費試算](https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=trial_cta) ｜ [討論區](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/discussions) ｜ [參與貢獻](CONTRIBUTING.md) ｜ [安全問題](SECURITY.md)
+<div align="center">
+
+<sub>如果這個倉庫幫你少走一次彎路，<br>
+<a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/stargazers"><strong>點一個 ⭐</strong></a> 是最好的支援——<br>
+它能讓更多真正想研究的人找到這裡。</sub>
+
+<br><br>
+
+[官方網站](https://tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research) ｜ [知識庫](https://docs.tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research) ｜ [討論區](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/discussions) ｜ [參與貢獻](CONTRIBUTING.md) ｜ [安全問題](SECURITY.md)
+
+</div>
