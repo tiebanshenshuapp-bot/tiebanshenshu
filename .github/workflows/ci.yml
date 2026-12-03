@@ -113,12 +113,12 @@ jobs:
               exit 1
             fi
           }
-          # 标题从「软件」改为「公开研究知识库」——仓库的定位就是这个，
-          # 说「软件」会误导访客以为这里是软件下载站。
-          check_h1 README.md       "铁板神数 · 公开研究知识库"
-          check_h1 README.zh-HK.md "鐵板神數 · 公開研究知識庫"
-          check_h1 README.zh-TW.md "鐵板神數 · 公開研究知識庫"
-          check_h1 README.en.md    "Tieban Shenshu · Open Research Knowledge Base"
+          # 标题用品牌名本身。加「公开研究知识库」后缀会削弱品牌，
+          # 副标题已经说明定位，H1 只放「铁板神数」。
+          check_h1 README.md       "铁板神数"
+          check_h1 README.zh-HK.md "鐵板神數"
+          check_h1 README.zh-TW.md "鐵板神數"
+          check_h1 README.en.md    "Tieban Shenshu"
           echo "OK: 四语标题正确"
 
           # 品牌横幅必须存在且被引用
@@ -147,5 +147,12 @@ jobs:
       - name: 检查官网链接
         run: |
           grep -q "https://tiebanshenshuapp.com" README.md || { echo "::error::README 缺少官网链接"; exit 1; }
-          grep -q "https://tiebanshenshuapp.com/trial" README.md || { echo "::error::README 缺少试算入口"; exit 1; }
+          # /trial 免费试算已由 OWNER 取消（现行模式：先立档请卷，付费后启用）。
+          # 原检查强制要求该链接，会把已经改正的 README 判为失败。
+          # 现改为检查知识库入口，这是当前真实的公开资产。
+          grep -q "https://docs.tiebanshenshuapp.com" README.md || { echo "::error::README 缺少知识库入口"; exit 1; }
+          if grep -q "tiebanshenshuapp.com/trial" README.md; then
+            echo "::error::README 含有已取消的 /trial 免费试算入口"
+            exit 1
+          fi
           echo "OK"
