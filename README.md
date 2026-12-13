@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/brand/banner.png" alt="铁板神数 · 公开研究知识库" width="100%">
+  <img src="assets/brand/banner.svg" alt="铁板神数 · 公开研究知识库" width="100%">
 </p>
 
 <h1 align="center">铁板神数</h1>
@@ -20,6 +20,11 @@
   <a href="README.zh-HK.md">繁體中文（香港／澳門）</a> ｜
   <a href="README.zh-TW.md">正體中文（台灣）</a> ｜
   <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
+  <a href="https://tiebanshenshuapp.com/about-tieban?utm_source=github&utm_medium=readme&utm_campaign=tieban_why"><strong>铁板神数为何称神</strong></a>
+  　—　源流、九十六刻、六亲覆按、一卷何以千金
 </p>
 
 <p align="center">
@@ -59,7 +64,19 @@
 
 **一字不易，是为「铁板」。**
 
-### 1.1 它凭什么敢这样
+### 1.1 为何称神
+
+「神」不在玄虚，在**刻分能落到一处**。
+
+一时辰剖为八刻，一刻再剖为十五分，共九十六刻分位。刻位不同，所取之文即不同；故铁板不称「算」，而称「考」——以父母生肖、兄弟行序、婚配迟早、子息有无这些**已成之定局**去反推刻位，用既成事实校验未定之数。
+
+> 八刻分命妙无穷，九十六局见天工。——《大纲歌》
+
+源流上它托名北宋邵雍，明人杨慎《升庵集》已辨其伪，四库馆臣亦称「宋以后术数之家，大抵托邵子以神其说」。这些质疑本仓库照录不讳，因为**能经得起查，才是它值得整理的理由**。
+
+完整论述见官网专页：[铁板神数为何称神 →](https://tiebanshenshuapp.com/about-tieban?utm_source=github&utm_medium=readme&utm_campaign=tieban_why)
+
+### 1.2 它凭什么敢这样
 
 三件事撑住它：
 
@@ -72,7 +89,7 @@
 第三点今天可以说了：**这门学问的门槛不在算法，在材料。** 抄本散在港台各家、字句互有异同，
 没有一份可直接引用的善本定本。我们做的事，第一步就是把这些材料理清楚。
 
-### 1.2 它的数理从哪来
+### 1.3 它的数理从哪来
 
 铁板神数的数理框架不凭空而生：
 
