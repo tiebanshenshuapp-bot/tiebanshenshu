@@ -50,4 +50,4 @@ dist/
 node_modules/
 .astro/
 dist/
-.pnpm-store/
+.pnpm-store/backups
