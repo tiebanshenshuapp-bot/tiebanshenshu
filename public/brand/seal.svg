@@ -1,18 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="铁板神数 印">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="铁板神数">
   <defs>
-    <filter id="rough">
-      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="7" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
-    </filter>
+    <linearGradient id="tbRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B73023"/>
+      <stop offset="0.5" stop-color="#A6261C"/>
+      <stop offset="1" stop-color="#87190F"/>
+    </linearGradient>
+    <linearGradient id="tbGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EFD79F"/>
+      <stop offset="0.45" stop-color="#C5A15B"/>
+      <stop offset="1" stop-color="#A17E38"/>
+    </linearGradient>
+    <linearGradient id="tbCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF9E9"/>
+      <stop offset="1" stop-color="#EFD9A9"/>
+    </linearGradient>
   </defs>
-  <g filter="url(#rough)">
-    <rect x="4" y="4" width="112" height="112" rx="7" fill="#a52a1f"/>
-    <rect x="11" y="11" width="98" height="98" rx="4" fill="none" stroke="#f4ece0" stroke-width="2.6" opacity="0.9"/>
-    <g fill="#f8f2e6" font-family="Songti SC, SimSun, Noto Serif SC, serif" font-weight="700" text-anchor="middle">
-      <text x="34" y="55" font-size="35">鐵</text>
-      <text x="86" y="55" font-size="35">板</text>
-      <text x="34" y="98" font-size="35">神</text>
-      <text x="86" y="98" font-size="35">數</text>
-    </g>
+
+  <rect x="2" y="2" width="124" height="124" rx="15" fill="url(#tbGold)"/>
+  <rect x="5.5" y="5.5" width="117" height="117" rx="12" fill="url(#tbRed)"/>
+  <rect x="10.5" y="10.5" width="107" height="107" rx="8.5"
+        fill="none" stroke="#E4C88E" stroke-width="1.2" opacity="0.62"/>
+
+  <!-- 四角回纹：贴边，短促 -->
+  <g fill="none" stroke="#E7CC92" stroke-width="1.6" stroke-linecap="square" opacity="0.75">
+    <path d="M18 25 V18 H25"/>
+    <path d="M110 25 V18 H103"/>
+    <path d="M18 103 V110 H25"/>
+    <path d="M110 103 V110 H103"/>
+  </g>
+
+  <!-- 中心十字：只在四字之间的空隙，不穿字 -->
+  <g stroke="#DDBE7E" stroke-width="1.1" opacity="0.5">
+    <line x1="64" y1="56" x2="64" y2="72"/>
+    <line x1="56" y1="64" x2="72" y2="64"/>
+  </g>
+  <circle cx="64" cy="64" r="3.4" fill="none" stroke="#E7CC92" stroke-width="1.1" opacity="0.85"/>
+  <circle cx="64" cy="64" r="1.2" fill="#F4E4BF" opacity="0.9"/>
+
+  <!-- 四字：2×2，字号 38，四周留白，字不触金线 -->
+  <g font-family="'Noto Serif SC','Source Han Serif CN','Source Han Serif SC','Songti SC','STSong',SimSun,serif"
+     font-size="36" font-weight="700" fill="url(#tbCream)"
+     text-anchor="middle" dominant-baseline="central" letter-spacing="0">
+    <text x="40" y="42">铁</text>
+    <text x="88" y="42">板</text>
+    <text x="40" y="86">神</text>
+    <text x="88" y="86">数</text>
   </g>
 </svg>
