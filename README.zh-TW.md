@@ -25,7 +25,8 @@
 <p align="center">
   <a href="https://docs.tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research"><strong>→ 開啟知識庫</strong></a>　·　
   <a href="https://docs.tiebanshenshuapp.com/paipan/?utm_source=github&utm_medium=readme&utm_campaign=tieban_paipan"><strong>→ 四柱排盤</strong></a>　·　
-  <a href="https://tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research"><strong>→ 官方網站</strong></a>
+  <a href="https://tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research"><strong>→ 官方網站</strong></a>　·　
+  <a href="https://tiebanshenshuapp.com/zh-tw/trial?utm_source=github&utm_medium=readme&utm_campaign=tieban_trial"><strong>→ 免費試算</strong></a>
 </p>
 
 ---
@@ -249,6 +250,7 @@ python tieban_open_tools.py cite "皇極經世"
 | 用途 | 地址 |
 |---|---|
 | 官方網站 | [tiebanshenshuapp.com](https://tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research) |
+| 免費試算 | [tiebanshenshuapp.com/zh-tw/trial](https://tiebanshenshuapp.com/zh-tw/trial?utm_source=github&utm_medium=readme&utm_campaign=tieban_trial) |
 | 知識庫（本站） | [docs.tiebanshenshuapp.com](https://docs.tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research) |
 | 四柱排盤 | [docs.tiebanshenshuapp.com/paipan](https://docs.tiebanshenshuapp.com/paipan/?utm_source=github&utm_medium=readme&utm_campaign=tieban_paipan) |
 | 討論區 | [Discussions](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/discussions) |
