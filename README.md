@@ -30,7 +30,8 @@
 <p align="center">
   <a href="https://docs.tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research"><strong>→ 打开知识库</strong></a>　·　
   <a href="https://docs.tiebanshenshuapp.com/paipan/?utm_source=github&utm_medium=readme&utm_campaign=tieban_paipan"><strong>→ 四柱排盘</strong></a>　·　
-  <a href="https://tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research"><strong>→ 官方网站</strong></a>
+  <a href="https://tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research"><strong>→ 官方网站</strong></a>　·　
+  <a href="https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=readme&utm_campaign=tieban_trial"><strong>→ 免费试算</strong></a>
 </p>
 
 ---
@@ -266,6 +267,7 @@ python tieban_open_tools.py cite "皇极经世"
 | 用途 | 地址 |
 |---|---|
 | 官方网站 | [tiebanshenshuapp.com](https://tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research) |
+| 免费试算 | [tiebanshenshuapp.com/trial](https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=readme&utm_campaign=tieban_trial) |
 | 知识库（本站） | [docs.tiebanshenshuapp.com](https://docs.tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research) |
 | 四柱排盘 | [docs.tiebanshenshuapp.com/paipan](https://docs.tiebanshenshuapp.com/paipan/?utm_source=github&utm_medium=readme&utm_campaign=tieban_paipan) |
 | 讨论区 | [Discussions](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/discussions) |
