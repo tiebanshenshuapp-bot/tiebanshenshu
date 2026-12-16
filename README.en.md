@@ -25,8 +25,7 @@ Twelve centuries of numerical cosmology. Twelve thousand verses. One converged r
 <p align="center">
   <a href="https://docs.tiebanshenshuapp.com/en/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research"><strong>→ Open the library</strong></a>　·　
   <a href="https://docs.tiebanshenshuapp.com/en/paipan/?utm_source=github&utm_medium=readme&utm_campaign=tieban_paipan"><strong>→ Cast a chart</strong></a>　·　
-  <a href="https://tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research"><strong>→ Official site</strong></a>　·　
-  <a href="https://tiebanshenshuapp.com/en/trial/?utm_source=github&utm_medium=readme&utm_campaign=tieban_trial"><strong>→ Free reading</strong></a>
+  <a href="https://tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research"><strong>→ Official site</strong></a>
 </p>
 
 ---
@@ -275,7 +274,6 @@ and [SECURITY.md](SECURITY.md) for security reports.
 | Purpose | Address |
 |---|---|
 | Official site | [tiebanshenshuapp.com](https://tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research) |
-| Free reading | [tiebanshenshuapp.com/en/trial/](https://tiebanshenshuapp.com/en/trial/?utm_source=github&utm_medium=readme&utm_campaign=tieban_trial) |
 | Library (this project) | [docs.tiebanshenshuapp.com](https://docs.tiebanshenshuapp.com/en/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research) |
 | Chart casting | [docs.tiebanshenshuapp.com/en/paipan](https://docs.tiebanshenshuapp.com/en/paipan/?utm_source=github&utm_medium=readme&utm_campaign=tieban_paipan) |
 | Discussions | [GitHub Discussions](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/discussions) |
