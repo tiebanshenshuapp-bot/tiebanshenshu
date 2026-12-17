@@ -678,3 +678,61 @@ h1#_top {
 
 .official-cta__title { color: var(--tb-long-zhan); }
 .official-cta__desc  { color: var(--tb-li-ke); }
+
+/* ============================================================
+   [DOCS-CTA-20261215] 文章末尾转化卡片
+   来历：Bing 搜「铁板神数」本站排第 1，但每篇文章 0 个出口，
+         流量 100% 漏光。此卡片由 astro.config.mjs 的 head 注入，
+         覆盖全部文章页，不依赖逐篇改 md。
+   配色沿用宣纸系（--tb-*），与 .official-cta 视觉统一。
+   ============================================================ */
+.tb-cta-card {
+  margin: 2.6rem 0 0.6rem;
+  padding: 1.25rem 1.4rem;
+  border: 1px solid var(--tb-hairline, #e0d3ba);
+  border-left: 3px solid var(--tb-chi, #a6261c);
+  border-radius: 4px;
+  background: #f7f1e3;
+}
+.tb-cta-lead {
+  margin: 0 0 0.9rem;
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: var(--tb-li-ke, #5a4a38);
+}
+.tb-cta-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin: 0;
+}
+.tb-cta-b {
+  display: inline-block;
+  padding: 0.55rem 1.15rem;
+  border-radius: 3px;
+  font-size: 0.9rem;
+  text-decoration: none;
+  border: 1px solid #c9ae84;
+  color: #6b4a22 !important;
+  background: #fffdf8;
+  transition: 0.18s;
+}
+.tb-cta-b:hover {
+  background: #f4ecdc;
+  border-color: var(--tb-chi, #a6261c);
+  color: var(--tb-chi, #a6261c) !important;
+}
+.tb-cta-b:not(.tb-cta-2) {
+  background: var(--tb-chi, #a6261c);
+  border-color: var(--tb-chi, #a6261c);
+  color: #fff9f0 !important;
+  font-weight: 600;
+}
+.tb-cta-b:not(.tb-cta-2):hover {
+  background: #8c2018;
+  border-color: #8c2018;
+  color: #fff9f0 !important;
+}
+@media (max-width: 520px) {
+  .tb-cta-b { flex: 1 1 100%; text-align: center; }
+}

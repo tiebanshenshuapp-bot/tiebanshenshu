@@ -137,6 +137,56 @@ export default defineConfig({
       ],
       head: [
         {
+          // [DOCS-CTA-20261215] 全站转化入口：文章读完直达试算/价格。
+          // 为什么：Bing 搜索「铁板神数」本站排第 1，但每篇文章 0 个出口，
+          // 流量 100% 漏光。这里在正文末尾追加一张卡片，改一处覆盖全部 65 页。
+          tag: 'script',
+          attrs: { defer: true },
+          content: `(function () {
+  function init() {
+    var main = document.querySelector('.sl-markdown-content') ||
+               document.querySelector('main .content-panel') ||
+               document.querySelector('main');
+    if (!main || main.querySelector('.tb-cta-card')) return;
+
+    var lang = (document.documentElement.lang || 'zh-CN').toLowerCase();
+    var txt;
+    if (lang.indexOf('en') === 0) {
+      txt = {
+        lead: 'Want to see this applied to your own birth data?',
+        a: 'Free trial chart', b: 'View pricing', c: 'Sample report'
+      };
+    } else if (lang.indexOf('hk') > -1 || lang.indexOf('tw') > -1 || lang.indexOf('hant') > -1) {
+      txt = {
+        lead: '想用自己生辰走一次考時定刻？先看初卷，條文對得上再結緣。',
+        a: '免費試算初卷', b: '看三檔結緣價', c: '命書樣卷'
+      };
+    } else {
+      txt = {
+        lead: '想用自己生辰走一次考刻定分？先看初卷，条文对得上再请正式命书。',
+        a: '免费试算命局初卷', b: '看三档价格', c: '命书样卷'
+      };
+    }
+
+    var U = 'https://tiebanshenshuapp.com';
+    var q = '?utm_source=docs&utm_medium=article_cta&utm_campaign=tieban_community';
+    var d = document.createElement('div');
+    d.className = 'tb-cta-card';
+    d.innerHTML =
+      '<p class="tb-cta-lead">' + txt.lead + '</p>' +
+      '<p class="tb-cta-btns">' +
+        '<a class="tb-cta-b" href="' + U + '/trial' + q + '">' + txt.a + '</a>' +
+        '<a class="tb-cta-b tb-cta-2" href="' + U + '/products' + q + '">' + txt.b + '</a>' +
+        '<a class="tb-cta-b tb-cta-2" href="' + U + '/sample-book' + q + '">' + txt.c + '</a>' +
+      '</p>';
+    main.appendChild(d);
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else { init(); }
+})();`,
+        },
+        {
           tag: 'meta',
           attrs: { name: 'author', content: 'Tieban Shenshu Community' },
         },
