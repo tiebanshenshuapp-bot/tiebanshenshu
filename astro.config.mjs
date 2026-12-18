@@ -105,6 +105,7 @@ export default defineConfig({
             { label: '历代批命名家', translations: { 'zh-HK': '歷代批命名家', 'zh-TW': '歷代批命名家', en: 'The masters' }, slug: 'masters' },
             { label: '皇极经世', translations: { 'zh-HK': '皇極經世', 'zh-TW': '皇極經世', en: 'Huangji Jingshi' }, slug: 'huangji-jingshi' },
             { label: '三大体系对比', translations: { 'zh-HK': '三大體系對比', 'zh-TW': '三大體系對比', en: 'System comparison' }, slug: 'comparison' },
+            { label: '古籍名段选读', translations: { 'zh-HK': '古籍名段選讀', 'zh-TW': '古籍名段選讀', en: 'Classical readings' }, slug: 'gujimingduan' },
             { label: '研究方法', translations: { 'zh-HK': '研究方法', 'zh-TW': '研究方法', en: 'Research methods' }, slug: 'research-methods' },
             { label: '常见问题', translations: { 'zh-HK': '常見問題', 'zh-TW': '常見問題', en: 'FAQ' }, slug: 'faq' },
           ],
