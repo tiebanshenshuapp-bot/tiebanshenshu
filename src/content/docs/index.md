@@ -213,6 +213,15 @@ description: "铁板神数是按数取条的传统术数体系。本文说明它
   本条不收取任何费用，也不含推广返利 —— 只是把边界说清楚。
 </p>
 
+### 两条不同的路
+
+官网有两个不同产品，按你的实际用途选，不必两样都买：
+
+- **在线单卷 · ¥198** —— 一人一档、一命一卷，付款后在网页里直接出完整命书。适合第一次接触、只想先给自己出一卷的人。[查看在线单卷](https://tiebanshenshuapp.com/products?sku=r2_online_yiyuan&utm_source=docs&utm_medium=article&utm_campaign=tieban_products&utm_content=index_yiyuan)
+- **Windows 电脑版 · ¥3,600** —— 在自己的 Windows 电脑上录入生辰、六亲考刻、逐次推演、本机成书不限次，可导出 TXT / PDF / 打印。适合需要反复考刻、多卷互参、长期研习的人；一机一授权，首次激活与推演需联网。[查看电脑版实机与授权](https://tiebanshenshuapp.com/windows/?utm_source=docs&utm_medium=article&utm_campaign=tieban_products&utm_content=index_win3600)
+
+> 本站不代收款项、不参与售后；价格、授权、交付与退款规则以官网协议与结缘须知为准。
+
 
 ## 七、一句提醒
 

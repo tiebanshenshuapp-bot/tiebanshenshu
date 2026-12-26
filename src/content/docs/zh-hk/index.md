@@ -212,6 +212,14 @@ description: "鐵板神數是按數取條的傳統術數體系。本文説明它
   <span aria-hidden="true">ⓘ</span>
   本條不收取任何費用，也不含推廣返利 —— 只是把邊界説清楚。
 </p>
+### 兩條不同的路
+
+官網有兩個不同產品，按實際用途選，不必兩樣都買：
+
+- **網上單卷 · ¥198** —— 一人一檔、一命一卷，付款後在網頁裡直接出完整命書。適合第一次接觸、只想先給自己出一卷的人。[查看網上單卷](https://tiebanshenshuapp.com/products?sku=r2_online_yiyuan&utm_source=docs&utm_medium=article&utm_campaign=tieban_products&utm_content=zhhk_index_yiyuan)
+- **Windows 電腦版 · ¥3,600** —— 在自己的 Windows 電腦上錄入生辰、六親考刻、逐次推演、本機成書不限次，可導出 TXT / PDF / 列印。適合需要反覆考刻、多卷互參、長期研習的人；一機一授權，首次啟用與推演需連網。[查看電腦版實機與授權](https://tiebanshenshuapp.com/windows/?utm_source=docs&utm_medium=article&utm_campaign=tieban_products&utm_content=zhhk_index_win3600)
+
+> 本站不代收款項、不參與售後；價格、授權、交付與退款規則以官網協議與結緣須知為準。
 
 
 ## 七、一句提醒
