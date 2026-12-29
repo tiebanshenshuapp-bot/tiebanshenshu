@@ -138,6 +138,13 @@ export default defineConfig({
       ],
       head: [
         {
+          // [DOCS-REPO-LINK] CTA 卡片里的 GitHub 行样式
+          tag: 'style',
+          content: '.tb-cta-repo{margin:.6rem 0 0;font-size:.82rem;opacity:.78}'
+                 + '.tb-cta-repo a{text-decoration:none;border-bottom:1px solid currentColor}'
+                 + '.tb-cta-repo a:hover{opacity:1}',
+        },
+        {
           // [DOCS-CTA-20261215] 全站转化入口：文章读完直达试算/价格。
           // 为什么：Bing 搜索「铁板神数」本站排第 1，但每篇文章 0 个出口，
           // 流量 100% 漏光。这里在正文末尾追加一张卡片，改一处覆盖全部 65 页。
@@ -154,18 +161,21 @@ export default defineConfig({
     var txt;
     if (lang.indexOf('en') === 0) {
       txt = {
-        lead: 'Want to see this applied to your own birth data?',
-        a: 'Free trial chart', b: 'View pricing', c: 'Sample report'
+        lead: 'Want the full folio, calibrated to your own birth moment?',
+        a: 'Choose a volume', b: 'How the chart works', c: 'Sample folio',
+        repo: 'Source & citations on GitHub'
       };
     } else if (lang.indexOf('hk') > -1 || lang.indexOf('tw') > -1 || lang.indexOf('hant') > -1) {
       txt = {
-        lead: '想用自己生辰走一次考時定刻？先看初卷，條文對得上再結緣。',
-        a: '免費試算初卷', b: '看三檔結緣價', c: '命書樣卷'
+        lead: '想用自己生辰走一次考時定刻？先看排盤方法，條文對得上再結緣。',
+        a: '看三檔結緣價', b: '排盤怎麼做', c: '命書樣卷',
+        repo: '出處與考據在 GitHub'
       };
     } else {
       txt = {
-        lead: '想用自己生辰走一次考刻定分？先看初卷，条文对得上再请正式命书。',
-        a: '免费试算命局初卷', b: '看三档价格', c: '命书样卷'
+        lead: '想用自己生辰走一次考刻定分？先看排盘方法，条文对得上再请正式命书。',
+        a: '看三档价格', b: '排盘怎么做', c: '命书样卷',
+        repo: '出处与考据在 GitHub'
       };
     }
 
@@ -173,12 +183,28 @@ export default defineConfig({
     var q = '?utm_source=docs&utm_medium=article_cta&utm_campaign=tieban_community';
     var d = document.createElement('div');
     d.className = 'tb-cta-card';
+    /* 注意：/trial 已被 301 到 /products（OWNER 取消免费试算）。
+       所以第一颗按钮直接指 /products，文案也用「请卷」而不再说「免费试算」,
+       否则文案与落地页不符，点进去的人会觉得被骗。 */
     d.innerHTML =
       '<p class="tb-cta-lead">' + txt.lead + '</p>' +
       '<p class="tb-cta-btns">' +
-        '<a class="tb-cta-b" href="' + U + '/trial' + q + '">' + txt.a + '</a>' +
-        '<a class="tb-cta-b tb-cta-2" href="' + U + '/products' + q + '">' + txt.b + '</a>' +
+        '<a class="tb-cta-b" href="' + U + '/products' + q + '">' + txt.a + '</a>' +
+        '<a class="tb-cta-b tb-cta-2" href="' + U + '/paipan' + q + '">' + txt.b + '</a>' +
         '<a class="tb-cta-b tb-cta-2" href="' + U + '/sample-book' + q + '">' + txt.c + '</a>' +
+      '</p>' +
+      '<p class="tb-cta-repo">' +
+        '<a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu' +
+           '?utm_source=docs&utm_medium=article_cta&utm_campaign=repo_star">' +
+           '<svg height="14" width="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" ' +
+             'style="vertical-align:-2px;margin-right:4px">' +
+             '<path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 ' +
+             '0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 ' +
+             '1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 ' +
+             '0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 ' +
+             '2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 ' +
+             '3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>' +
+           '</svg>' + txt.repo + '</a>' +
       '</p>';
     main.appendChild(d);
   }
