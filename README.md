@@ -10,6 +10,13 @@
 </p>
 
 <p align="center">
+<sub>
+铁板神数 · 铁版神数 · 鐵板神數 · 鐵版神數 · Tieban Shenshu<br>
+<b>排盘</b>（八刻考时、起数、条文对照） · <b>考刻定分</b>（同辰再分刻） · <b>条文查询</b>（一万二千条编号规律） · <b>六亲生肖覆按</b> · <b>命书阅读</b> · <b>真太阳时换算</b>
+</sub>
+</p>
+
+<p align="center">
   <a href="https://docs.tiebanshenshuapp.com/paipan/?utm_source=github&utm_medium=readme&utm_campaign=tieban_paipan"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%9C%A8%E7%BA%BF%E6%8E%92%E7%9B%98-%E6%89%93%E5%BC%80%E5%B0%B1%E7%94%A8-855c1e?style=for-the-badge" alt="在线排盘"></a>
   <a href="https://docs.tiebanshenshuapp.com/tools/?utm_source=github&utm_medium=readme&utm_campaign=tieban_tools"><img src="https://img.shields.io/badge/%E2%96%B6%208%20%E4%B8%AA%E6%95%99%E5%AD%A6%E5%B7%A5%E5%85%B7-%E6%B5%8F%E8%A7%88%E5%99%A8%E5%86%85%E8%B7%91-2f6b3a?style=for-the-badge" alt="教学工具"></a>
   <a href="https://docs.tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research"><img src="https://img.shields.io/badge/%E2%96%B6%2065%20%E9%A1%B5%E7%9F%A5%E8%AF%86%E5%BA%93-%E5%9B%9B%E8%AF%AD-4a6fa5?style=for-the-badge" alt="知识库"></a>
