@@ -152,9 +152,17 @@ export default defineConfig({
           attrs: { defer: true },
           content: `(function () {
   function init() {
+    /* 容器：标准 Starlight 文章 -> 内容面板 -> main -> 自定义应用页兜底。
+       /paipan/ 与 /tools/ 是独立应用页（main.pp-wrap / #app），
+       不吃 Starlight 模板；全站流量最大的排盘页若没有出口，流量照样漏光。 */
     var main = document.querySelector('.sl-markdown-content') ||
                document.querySelector('main .content-panel') ||
                document.querySelector('main');
+    if (main && main.tagName === 'MAIN' &&
+        (main.className || '').indexOf('pp-wrap') > -1) {
+      main = document.querySelector('#app') || document.body;
+    }
+    if (!main) main = document.body;
     if (!main || main.querySelector('.tb-cta-card')) return;
 
     var lang = (document.documentElement.lang || 'zh-CN').toLowerCase();
