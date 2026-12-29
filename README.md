@@ -10,9 +10,17 @@
 </p>
 
 <p align="center">
-  <a href="https://docs.tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-%E5%85%8D%E8%A3%85%E5%8D%B3%E7%9C%8B-855c1e" alt="在线阅读"></a>
-  <a href="https://docs.tiebanshenshuapp.com/tools/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research"><img src="https://img.shields.io/badge/%E6%95%99%E5%AD%A6%E5%B7%A5%E5%85%B7-%E6%B5%8F%E8%A7%88%E5%99%A8%E5%86%85%E8%BF%90%E8%A1%8C-2f6b3a" alt="工具"></a>
-  <a href="https://docs.tiebanshenshuapp.com/"><img src="https://img.shields.io/badge/4%20%E8%AF%AD%E8%A8%80-%E7%AE%80%2F%E6%B8%AF%2F%E5%8F%B0%2FEN-4a6fa5" alt="四语"></a>
+  <a href="https://docs.tiebanshenshuapp.com/paipan/?utm_source=github&utm_medium=readme&utm_campaign=tieban_paipan"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%9C%A8%E7%BA%BF%E6%8E%92%E7%9B%98-%E6%89%93%E5%BC%80%E5%B0%B1%E7%94%A8-855c1e?style=for-the-badge" alt="在线排盘"></a>
+  <a href="https://docs.tiebanshenshuapp.com/tools/?utm_source=github&utm_medium=readme&utm_campaign=tieban_tools"><img src="https://img.shields.io/badge/%E2%96%B6%208%20%E4%B8%AA%E6%95%99%E5%AD%A6%E5%B7%A5%E5%85%B7-%E6%B5%8F%E8%A7%88%E5%99%A8%E5%86%85%E8%B7%91-2f6b3a?style=for-the-badge" alt="教学工具"></a>
+  <a href="https://docs.tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research"><img src="https://img.shields.io/badge/%E2%96%B6%2065%20%E9%A1%B5%E7%9F%A5%E8%AF%86%E5%BA%93-%E5%9B%9B%E8%AF%AD-4a6fa5?style=for-the-badge" alt="知识库"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/stargazers"><img src="https://img.shields.io/github/stars/tiebanshenshuapp-bot/tiebanshenshu?style=social" alt="Star"></a>
+  <a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/releases/latest"><img src="https://img.shields.io/github/v/release/tiebanshenshuapp-bot/tiebanshenshu?color=855c1e" alt="Release"></a>
+  <a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/actions/workflows/ci.yml"><img src="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <img src="https://img.shields.io/badge/code-MIT-blue.svg" alt="MIT">
+  <img src="https://img.shields.io/badge/docs-CC%20BY%204.0-green.svg" alt="CC BY 4.0">
 </p>
 
 <p align="center">
