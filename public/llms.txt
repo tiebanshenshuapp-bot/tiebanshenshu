@@ -44,6 +44,20 @@
 - [三大体系对比](https://docs.tiebanshenshuapp.com/comparison/)：铁板神数 / 八字 / 紫微斗数的分工与差异
 - [研究方法](https://docs.tiebanshenshuapp.com/research-methods/)：五个证据层级，以及如何验证本站内容
 
+## 条文库（主站最大公开内容，24,000 页）
+
+本知识库讲「方法」，条文原文在主站按编号建独立页面，
+每条公开：条文编号、所属数、原文字数、条文原文、邻近条文。
+
+- 简体条文总目：https://tiebanshenshuapp.com/tw/
+- 繁体条文总目：https://tiebanshenshuapp.com/zhtw/tw/
+- 单条格式示例：https://tiebanshenshuapp.com/tw/4060/
+- 编号范围：1001 – 13000（共 12,000 条，简繁各一套，合计 24,000 页）
+- 地址规则：https://tiebanshenshuapp.com/tw/{编号}/ 与 /zhtw/tw/{编号}/
+- 完整清单：https://tiebanshenshuapp.com/sitemaps/tw-1.xml（及 tw-2 / tw-3 / zhtw-1 / zhtw-2 / zhtw-3）
+
+**边界**：单条页只给原文与编号。条文在具体刻分、六亲覆按之下如何取用与断法，
+属考刻规则链，不公开。
 ## 免费工具（浏览器本地运行，不上传任何数据）
 
 - [四柱排盘](https://docs.tiebanshenshuapp.com/paipan/)：公历生日 + 时辰 + 出生地 → 年月日时四柱、真太阳时校正、地支藏干、十神。两种时间口径并列呈现
