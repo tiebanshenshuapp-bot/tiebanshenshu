@@ -35,6 +35,31 @@
   　—　源流、九十六刻、六亲覆按、一卷何以千金
 </p>
 
+<table>
+<thead>
+<tr>
+<th align="center" width="130">知识库</th>
+<th align="center" width="130">可访问页面</th>
+<th align="center" width="150">教学工具</th>
+<th align="center" width="150">对照测试</th>
+<th align="center" width="170">证据分层</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"><b>65 页 × 4 语</b><br><sub>简 / 港 / 台 / EN</sub></td>
+<td align="center"><b>79 个</b><br><sub>全部可访问</sub></td>
+<td align="center"><b>8 个</b><br><sub>免安装 · 浏览器内跑</sub></td>
+<td align="center"><b>280 + 26 项</b><br><sub>排盘对照 · 一致性</sub></td>
+<td align="center"><b>5 级</b><br><sub>追到书名 · 卷次 · 版本</sub></td>
+</tr>
+</tbody>
+</table>
+
+<p align="center">
+  <sub>古籍原文 · 传统说法 · 学术讨论 · 社区解释 · 虚构样例 —— 五级标注，绝不混写。</sub>
+</p>
+
 <p align="center">
   <a href="https://docs.tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research"><strong>→ 打开知识库</strong></a>　·　
   <a href="https://docs.tiebanshenshuapp.com/paipan/?utm_source=github&utm_medium=readme&utm_campaign=tieban_paipan"><strong>→ 四柱排盘</strong></a>　·　
