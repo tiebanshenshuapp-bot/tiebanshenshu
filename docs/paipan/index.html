@@ -152,7 +152,12 @@ layout: default
   </p>
 
   <p>
-    <a class="pp-btn" href="https://tiebanshenshuapp.com/trial?utm_source=github&utm_medium=referral&utm_campaign=tieban_community&utm_content=paipan_page_cta" target="_blank" rel="noopener">去官网免费试算 →</a>
+    <!-- [FIX-20261229] 原按钮指向 /trial，但该地址已被 301 到 /products（免费试算已取消）。
+         文案写「免费试算」而落地是购买页，点进去的人会觉得被骗，是最伤转化的一种错。
+         改为直接指 /products，文案同步改为「看三档结缘价」。 -->
+    <a class="pp-btn" href="https://tiebanshenshuapp.com/products?utm_source=docs&utm_medium=paipan_cta&utm_campaign=paipan_page" target="_blank" rel="noopener">看三档结缘价 →</a>
+    　
+    <a class="pp-btn" style="background:#f8f2e6;color:#855c1e !important;border:1px solid #d9c9a8" href="https://tiebanshenshuapp.com/paipan?utm_source=docs&utm_medium=paipan_cta&utm_campaign=method" target="_blank" rel="noopener">排盘方法怎么用</a>
   </p>
 
   <p class="hint">
@@ -171,6 +176,12 @@ cd tiebanshenshu/demo
 python -c "import paipan, json; print(json.dumps(paipan.cast(1984,6,15,0,0,lon=114.17), ensure_ascii=False, indent=2))"</code></pre>
 
   <p class="hint">网页版与命令行版使用同一套算法，有自动一致性测试保证结果相同。</p>
+
+  <p class="hint">
+    这套算法、测试用例和每一条出处的考据记录都在公开仓库里：
+    <a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu?utm_source=docs&utm_medium=paipan_page&utm_campaign=repo_star" target="_blank" rel="noopener"><strong>GitHub 开源研究仓库 →</strong></a>
+    　（代码 MIT / 文档 CC BY 4.0，可商用）
+  </p>
 </section>
 
 <style>
