@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/brand/banner.svg" alt="铁板神数 · 公开研究知识库" width="100%">
+  <img src="assets/brand/banner.png" alt="铁板神数 · 公开研究知识库" width="100%">
 </p>
 
 <h1 align="center">铁板神数</h1>
