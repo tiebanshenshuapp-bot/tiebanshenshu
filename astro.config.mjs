@@ -166,15 +166,32 @@ export default defineConfig({
           content: `(function(){
   if (typeof document === 'undefined') return;
   function run(){
-    var url = location.origin + location.pathname;
+    var origin = location.origin;
     var parts = location.pathname.split('/').filter(Boolean);
-    var crumbs = [{"@type":"ListItem","position":1,"name":"研究知识库","item":location.origin + "/"}];
-    var acc = location.origin;
+    // 用页面自己的中文标题作为末级名；中间层用页面 <title> 里的分隔片段或映射表
+    var pageTitle = (document.title || '').split('|')[0].split('·')[0].trim();
+    var MAP = {
+      'classics': '古籍导读', 'duipan': '三本对照', 'tools': '在线工具',
+      'paipan': '四柱排盘', 'kaoke': '考刻定分', 'liuqin': '六亲覆按',
+      'qishu': '取数之法', 'tiaowen-12000': '一万二千条', 'glossary': '术语索引',
+      'comparison': '三大体系对比', 'history': '源流与传承', 'masters': '历代批命名家',
+      'research-methods': '研究方法', 'accuracy': '为什么叫板上钉钉',
+      'getting-started': '上手指引', 'faq': '常见问题', 'price': '价格与授权',
+      'tieban': '铁板神数', 'reading-a-report': '命书怎么看',
+      'huangji-jingshi': '皇极经世', 'yujiao-wendui': '渔樵问对',
+      'yichuan-jishi': '伊川击壤集', 'taixuanjing': '太玄经', 'zhouyi': '周易',
+      'jingshi-yizhuan': '京氏易传', 'huozhu-lin': '火珠林',
+      'yuanhai-ziping': '渊海子平', 'sanming-tonghui': '三命通会',
+      'ditiansui': '滴天髓', 'qiongtong-baojian': '穷通宝鉴',
+      'siku-shushu': '四库总目·术数类', 'gujin-tushu-jicheng': '古今图书集成'
+    };
+    var crumbs = [{"@type":"ListItem","position":1,"name":"研究知识库","item":origin + "/"}];
+    var acc = origin;
     for (var i = 0; i < parts.length; i++) {
       acc += '/' + parts[i];
-      var name = decodeURIComponent(parts[i]);
-      if (name === 'classics') name = '古籍导读';
-      crumbs.push({"@type":"ListItem","position":i+2,"name":name,"item":acc + "/"});
+      var key = decodeURIComponent(parts[i]);
+      var nm = MAP[key] || (i === parts.length - 1 && pageTitle ? pageTitle : key);
+      crumbs.push({"@type":"ListItem","position":i+2,"name":nm,"item":acc + "/"});
     }
     var bl = {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":crumbs};
     var s1 = document.createElement('script');
@@ -185,27 +202,30 @@ export default defineConfig({
     // FAQPage：抓正文里的「常见问题」小节
     var main = document.querySelector('.sl-markdown-content') || document.querySelector('main');
     if (!main) return;
-    var h2s = main.querySelectorAll('h2');
+    // 兜底：找页面里所有 h3，只在「常见问题」之后的才算问答
+    var all = main.querySelectorAll('h2, h3');
     var qa = [];
-    for (var j = 0; j < h2s.length; j++) {
-      var t = (h2s[j].textContent || '').trim();
-      if (t.indexOf('常见问题') < 0 && t.indexOf('常見問題') < 0) continue;
-      var n = h2s[j].nextElementSibling;
-      while (n && n.tagName !== 'H2') {
-        if (n.tagName === 'H3') {
-          var q = (n.textContent || '').trim();
-          var ans = '';
-          var m = n.nextElementSibling;
-          while (m && m.tagName !== 'H2' && m.tagName !== 'H3') {
-            ans += (m.textContent || '').trim() + ' ';
-            m = m.nextElementSibling;
-          }
-          if (q && ans.trim().length > 20) {
-            qa.push({"@type":"Question","name":q,
-                     "acceptedAnswer":{"@type":"Answer","text":ans.trim().slice(0,500)}});
-          }
-        }
-        n = n.nextElementSibling;
+    var inFaq = false;
+    for (var j = 0; j < all.length; j++) {
+      var el = all[j];
+      var txt = (el.textContent || '').trim();
+      if (el.tagName === 'H2') {
+        inFaq = (txt.indexOf('常见问题') > -1 || txt.indexOf('常見問題') > -1);
+        continue;
+      }
+      if (!inFaq) continue;
+      // h3 是问题，后续到下一个 h2/h3 之前是答案
+      var q = txt;
+      var ans = '';
+      var m = el.nextElementSibling;
+      while (m && m.tagName !== 'H2' && m.tagName !== 'H3') {
+        ans += (m.textContent || '').trim() + ' ';
+        m = m.nextElementSibling;
+      }
+      ans = ans.trim();
+      if (q && q.length > 3 && ans.length > 15) {
+        qa.push({"@type":"Question","name":q,
+                 "acceptedAnswer":{"@type":"Answer","text":ans.slice(0,600)}});
       }
     }
     if (qa.length >= 3) {
