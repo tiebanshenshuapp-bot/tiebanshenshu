@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三本对照 · 铁板神数与邵子神数条文异文查询</title>
+<meta name="description" content="同一编号，三套读本原文并列对照。23999 个编号中 12000 个可交叉比对，其中 2359 个判定为不同体系。输入编号即可查。">
+<link rel="canonical" href="https://docs.tiebanshenshuapp.com/duipan/">
+<style>
+:root{--paper:#FAF4E8;--paper2:#F4EBD9;--paper3:#FFFBF1;--ink:#33251E;--note:#675547;
+--mute:#8A7A6C;--zhu:#982C1C;--gold:#B99763;--line:rgba(164,122,61,.28);
+--serif:"Noto Serif SC","Source Han Serif SC","Songti SC",STSong,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);line-height:1.85;
+font-size:16px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{padding:32px 0 8px;border-bottom:1px solid var(--line)}
+h1{font-size:26px;margin:0 0 10px;letter-spacing:.02em}
+.sub{color:var(--note);font-size:14.5px;margin:0 0 20px;line-height:1.85}
+nav.crumb{font-size:13.5px;color:var(--mute);margin-bottom:14px}
+nav.crumb a{color:var(--mute);text-decoration:none}
+.box{background:var(--paper3);border:1px solid var(--line);border-radius:8px;padding:22px;margin:24px 0}
+label{display:block;font-size:14px;color:var(--note);margin-bottom:8px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+input[type=number]{flex:1 1 180px;padding:11px 14px;font-size:17px;border:1px solid var(--line);
+border-radius:5px;background:#fff;font-family:var(--serif);min-width:0}
+button{padding:11px 24px;font-size:16px;border:1px solid #855c1e;background:#855c1e;color:#fff;
+border-radius:5px;cursor:pointer;font-family:var(--serif)}
+button:hover{background:#6d4a16}
+.stat{display:flex;gap:24px;flex-wrap:wrap;margin:22px 0;font-size:13.5px;color:var(--note)}
+.stat b{display:block;font-size:21px;color:var(--ink)}
+.kind{display:inline-block;padding:2px 10px;border-radius:3px;font-size:12.5px;letter-spacing:.05em}
+.k0{background:#e8f0e8;color:#2f6b3a}
+.k1{background:#f5f0e0;color:#8a6a20}
+.k2{background:#f7e8e6;color:#982C1C}
+.k3{background:#eee;color:#777}
+table.dual{width:100%;border-collapse:collapse;margin-top:14px;table-layout:fixed}
+table.dual th{text-align:left;font-size:12.5px;color:var(--note);font-weight:400;
+letter-spacing:.05em;padding:9px 10px;border-bottom:1px solid var(--line);
+vertical-align:bottom;line-height:1.6}
+table.dual th span{display:block;font-size:11px;color:var(--mute);letter-spacing:0}
+table.dual td{padding:13px 10px;border-bottom:1px solid var(--line);vertical-align:top;
+font-size:16px;line-height:1.95;word-break:break-word}
+table.dual td.empty{color:#bbb;font-size:13px}
+.tags{margin:14px 0 0;font-size:13px;color:var(--mute)}
+.tags a{color:var(--note)}
+.note{background:var(--paper2);border-left:3px solid var(--gold);padding:14px 18px;
+margin:20px 0;font-size:14px;line-height:1.9;color:var(--note)}
+.note a{color:var(--zhu)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:6px;margin-top:12px}
+.grid a{display:block;text-align:center;padding:7px 2px;font-size:13px;color:var(--note);
+text-decoration:none;border:1px solid var(--line);border-radius:4px;background:#fff}
+.grid a:hover{border-color:var(--zhu);color:var(--zhu)}
+h2{font-size:19px;margin:34px 0 10px;padding-left:10px;border-left:3px solid var(--zhu)}
+footer{margin:44px 0 30px;padding-top:18px;border-top:1px solid var(--line);
+font-size:13px;color:var(--mute);line-height:1.95}
+footer a{color:var(--note)}
+.loading{color:var(--mute);font-size:14px;padding:16px 0}
+@media(max-width:720px){
+table.dual,table.dual tbody,table.dual tr,table.dual td{display:block;width:100%}
+table.dual thead{display:none}
+table.dual td{padding:8px 0;border-bottom:none;font-size:15.5px}
+table.dual td::before{content:attr(data-l);display:block;font-size:11.5px;color:var(--mute);
+letter-spacing:.06em;margin-bottom:2px}
+table.dual td:last-child{padding-bottom:14px;border-bottom:1px solid var(--line)}
+table.dual td.empty{display:none}
+h1{font-size:21px}
+.stat{gap:16px;font-size:12.5px}
+.stat b{font-size:18px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<nav class="crumb"><a href="https://docs.tiebanshenshuapp.com/">研究知识库</a> ／ 三本对照</nav>
+<h1>三本对照 · 条文异文查询</h1>
+<p class="sub">
+同一个编号，在三套读本里写的分别是哪一句？<br>
+两套通行读本（各 12,000 条）外加一套民国钞本（4,607 条），逐条并列。
+</p>
+</header>
+
+<div class="stat" id="stat"><div class="loading">正在载入对照数据…</div></div>
+
+<div class="box">
+<label for="code">输入条文编号（1001 – 25000）</label>
+<div class="row">
+<input type="number" id="code" min="1001" max="25000" placeholder="例如 1111" inputmode="numeric">
+<button id="go">查询</button>
+</div>
+<div class="tags">试查：<a href="#" data-c="1111">1111</a> ·
+<a href="#" data-c="1112">1112</a> · <a href="#" data-c="3186">3186</a> ·
+<a href="#" data-c="4060">4060</a> · <a href="#" data-c="5088">5088</a></div>
+</div>
+
+<div id="out"></div>
+
+<h2>一个必须说明的发现</h2>
+<div class="note">
+比对时发现一件事，比「哪本对」重要得多：<br><br>
+<b>民国钞本与通行读本，在同一个编号上讲的根本不是同一件事。</b><br><br>
+以 1111 为例 —— 通行读本写「如履虎尾，翼翼小心」，是一句八字式短断语；
+民国钞本写「子時初刻弟兄稀，妻非趙姓必分離，長子水土得全保，父母宮中數不齊」，
+是「时辰刻 ＋ 六亲」型的长条文。<br><br>
+这不是抄写错漏，而是<b>两套不同的条文编制体系</b>。通行读本按数取条，一条一句；
+钞本按刻取条，一条涵盖弟兄、妻族、子息、父母四事。<br><br>
+本站给出「不同体系」这一判定，不做孰优孰劣的结论 —— 这个分野本身，
+正是今天铁板神数各派分歧的根源。
+</div>
+
+<h2>统计</h2>
+<div class="note" id="detail">载入后显示。</div>
+
+<h2>按百位区间浏览</h2>
+<div class="grid" id="grid"></div>
+
+<footer>
+三套读本：两套通行读本各 12,000 条；民国钞本 4,607 条（编号 1111–9887，收藏者公开）。<br>
+条文原文按编号在主站公开可查：<a href="https://tiebanshenshuapp.com/tw/">tiebanshenshuapp.com/tw/</a><br>
+考刻定分规则链与条文取用方法不在公开范围。<br>
+<a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu">GitHub 开源研究仓库</a> ／
+<a href="https://docs.tiebanshenshuapp.com/">研究知识库</a>
+</footer>
+</div>
+
+<script>
+const KIND = ['三本一致', '两本一致', '两本一致 · 第三本不同体系',
+              '三本皆不同 · 同量级', '三本皆不同 · 跨体系', '仅一本有内容'];
+const KCLS = ['k0', 'k1', 'k2', 'k1', 'k2', 'k3'];
+const LABELS = ['A 本', 'B 本', 'C 本'];
+const HEADS = [
+  'A 本<span>简体读本 · 12,000 条</span>',
+  'B 本<span>繁体读本 · 23,999 条</span>',
+  'C 本<span>民国钞本 · 4,607 条</span>'
+];
+let R = null, M = null;
+const out = document.getElementById('out');
+
+function esc(s){
+  return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+}
+
+function show(code){
+  if(!R) return;
+  const v = R[String(code)];
+  if(!v){
+    out.innerHTML = '<div class="box" style="border-color:#c88">编号 ' + code +
+      ' 暂无可对照内容。</div>';
+    return;
+  }
+  const k = v[3];
+  let tds = '';
+  for(let i = 0; i < 3; i++){
+    const txt = v[i];
+    tds += txt
+      ? '<td data-l="' + LABELS[i] + '">' + esc(txt) + '</td>'
+      : '<td class="empty" data-l="' + LABELS[i] + '">（此本无此号）</td>';
+  }
+  out.innerHTML =
+    '<div class="box">' +
+    '<div style="font-size:15px;color:#675547;margin-bottom:4px">条文 ' + code +
+    '　<span class="kind ' + KCLS[k] + '">' + KIND[k] + '</span></div>' +
+    '<table class="dual"><thead><tr>' +
+    HEADS.map(h => '<th>' + h + '</th>').join('') +
+    '</tr></thead><tbody><tr>' + tds + '</tr></tbody></table>' +
+    '<div class="tags">主站对应页：' +
+    '<a href="https://tiebanshenshuapp.com/tw/' + code + '/" target="_blank" rel="noopener">简体</a> ／ ' +
+    '<a href="https://tiebanshenshuapp.com/zhtw/tw/' + code + '/" target="_blank" rel="noopener">繁体</a>' +
+    '</div></div>';
+}
+
+(async function(){
+  try {
+    let r = await fetch('./duipan_data.json');
+    if(!r.ok) r = await fetch('https://tiebanshenshuapp.com/duipan_data.json');
+    const d = await r.json();
+    R = d.rows; M = d.meta;
+    const s = M.stat;
+    const multi = s[0] + s[1] + s[2] + s[3] + s[4];
+
+    document.getElementById('stat').innerHTML =
+      '<div><b>' + Object.keys(R).length.toLocaleString() + '</b>编号条目</div>' +
+      '<div><b>' + multi.toLocaleString() + '</b>至少两本可比</div>' +
+      '<div><b>' + (s[1] + s[2]).toLocaleString() + '</b>两本一致</div>' +
+      '<div><b>' + (s[2] + s[4]).toLocaleString() + '</b>跨体系</div>';
+
+    document.getElementById('detail').innerHTML =
+      '共 ' + Object.keys(R).length.toLocaleString() + ' 个编号条目，其中 ' +
+      multi.toLocaleString() + ' 个至少有两本可比对：<br>' +
+      '· 三本一致 <b>' + s[0] + '</b><br>' +
+      '· 两本一致，第三本文字不同 <b>' + s[1].toLocaleString() + '（' +
+      (Math.round(1000 * s[1] / multi) / 10) + '%）</b><br>' +
+      '· 两本一致，第三本属不同体系 <b>' + s[2].toLocaleString() + '（' +
+      (Math.round(1000 * s[2] / multi) / 10) + '%）</b><br>' +
+      '· 三本皆不同，但字数同量级 <b>' + s[3].toLocaleString() + '（' +
+      (Math.round(1000 * s[3] / multi) / 10) + '%）</b><br>' +
+      '· 三本皆不同，且跨体系 <b>' + s[4].toLocaleString() + '（' +
+      (Math.round(1000 * s[4] / multi) / 10) + '%）</b><br><br>' +
+      '判定方法：去标点后做繁简归一（OpenCC）再逐字比对；归一后相同判「一致」；' +
+      '不同则比较字数，最长／最短 ≥ 2 倍判「不同体系」。<br>' +
+      '另有 ' + s[5].toLocaleString() + ' 个编号仅一本书有内容，无法交叉比对。';
+
+    const blocks = [];
+    for(let b = 10; b <= 250; b++) blocks.push(b);
+    document.getElementById('grid').innerHTML = blocks.map(b => {
+      const lo = b * 100;
+      let has = false;
+      for(let c = lo; c <= lo + 99; c++){ if(R[c] !== undefined){ has = true; break; } }
+      return has ? '<a href="#" data-c="' + lo + '">' + lo + '</a>' : '';
+    }).join('');
+
+    document.querySelectorAll('#grid a, [data-c]').forEach(a => {
+      a.onclick = e => {
+        e.preventDefault();
+        document.getElementById('code').value = a.dataset.c;
+        show(a.dataset.c);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+    });
+
+    const q = new URLSearchParams(location.search).get('c');
+    if(q){ document.getElementById('code').value = q; show(parseInt(q, 10)); }
+  } catch(e){
+    document.getElementById('stat').innerHTML =
+      '<div class="loading">对照数据载入失败，请刷新重试。</div>';
+  }
+})();
+document.getElementById('go').onclick = () => {
+  const c = parseInt(document.getElementById('code').value, 10);
+  if(c) show(c);
+};
+document.getElementById('code').addEventListener('keydown', e => {
+  if(e.key === 'Enter') document.getElementById('go').click();
+});
+</script>
+</body>
+</html>
