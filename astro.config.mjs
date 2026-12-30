@@ -159,6 +159,68 @@ export default defineConfig({
       ],
       head: [
         {
+          // [SEO-STRUCTURED-DATA 20261230] 给每个页面注入 BreadcrumbList；有 FAQ 的页面再加 FAQPage。
+          // 为什么放客户端：Starlight 的 head 是静态字符串，构建期拿不到当前页数据；
+          // JSON-LD 不要求服务端渲染，脚本注入同样可被搜索引擎读取。
+          tag: 'script',
+          content: `(function(){
+  if (typeof document === 'undefined') return;
+  function run(){
+    var url = location.origin + location.pathname;
+    var parts = location.pathname.split('/').filter(Boolean);
+    var crumbs = [{"@type":"ListItem","position":1,"name":"研究知识库","item":location.origin + "/"}];
+    var acc = location.origin;
+    for (var i = 0; i < parts.length; i++) {
+      acc += '/' + parts[i];
+      var name = decodeURIComponent(parts[i]);
+      if (name === 'classics') name = '古籍导读';
+      crumbs.push({"@type":"ListItem","position":i+2,"name":name,"item":acc + "/"});
+    }
+    var bl = {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":crumbs};
+    var s1 = document.createElement('script');
+    s1.type = 'application/ld+json';
+    s1.textContent = JSON.stringify(bl);
+    document.head.appendChild(s1);
+
+    // FAQPage：抓正文里的「常见问题」小节
+    var main = document.querySelector('.sl-markdown-content') || document.querySelector('main');
+    if (!main) return;
+    var h2s = main.querySelectorAll('h2');
+    var qa = [];
+    for (var j = 0; j < h2s.length; j++) {
+      var t = (h2s[j].textContent || '').trim();
+      if (t.indexOf('常见问题') < 0 && t.indexOf('常見問題') < 0) continue;
+      var n = h2s[j].nextElementSibling;
+      while (n && n.tagName !== 'H2') {
+        if (n.tagName === 'H3') {
+          var q = (n.textContent || '').trim();
+          var ans = '';
+          var m = n.nextElementSibling;
+          while (m && m.tagName !== 'H2' && m.tagName !== 'H3') {
+            ans += (m.textContent || '').trim() + ' ';
+            m = m.nextElementSibling;
+          }
+          if (q && ans.trim().length > 20) {
+            qa.push({"@type":"Question","name":q,
+                     "acceptedAnswer":{"@type":"Answer","text":ans.trim().slice(0,500)}});
+          }
+        }
+        n = n.nextElementSibling;
+      }
+    }
+    if (qa.length >= 3) {
+      var fp = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":qa};
+      var s2 = document.createElement('script');
+      s2.type = 'application/ld+json';
+      s2.textContent = JSON.stringify(fp);
+      document.head.appendChild(s2);
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+  else run();
+})();`,
+        },
+        {
           // [DOCS-REPO-LINK] CTA 卡片里的 GitHub 行样式
           tag: 'style',
           content: '.tb-cta-repo{margin:.6rem 0 0;font-size:.82rem;opacity:.78}'
