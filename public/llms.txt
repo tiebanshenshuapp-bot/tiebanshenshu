@@ -34,6 +34,7 @@
 
 - [入门总览](https://docs.tiebanshenshuapp.com/)：铁板神数是什么、与八字的区别、数理来源
 - [价格与授权](https://docs.tiebanshenshuapp.com/price/)：铁板神数多少钱 —— 在线单卷 ¥198、Windows 电脑版 ¥3,600，两档各含什么、为何不设免费试算
+- [铁板神数排盘](https://docs.tiebanshenshuapp.com/tieban-paipan/)：免费在线排四柱 + 真太阳时 + 八刻考时位次，浏览器本地算，免注册
 - [术语索引](https://docs.tiebanshenshuapp.com/glossary/)：考刻、定分、条文、太玄数、纳甲，逐条定义
 - [考刻定分](https://docs.tiebanshenshuapp.com/kaoke/)：十二时辰八刻十五分，如何用六亲逐刻覆按收敛
 - [六亲覆按](https://docs.tiebanshenshuapp.com/liuqin/)：父母生肖、兄弟人数、配偶属相作为校验锚点

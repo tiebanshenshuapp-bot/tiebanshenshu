@@ -19,7 +19,7 @@ Most systems answer in tendencies — "you may lean toward", "the general direct
 
 <span class="tieban-huiwen" aria-hidden="true"><i></i></span>
 
-This page covers three things: what the system is, how it differs from Bazi, and where its mathematics comes from. Read on, or cast your own four pillars first with the [chart tool](/en/paipan/) — no registration, nothing uploaded.
+This page covers three things: what the system is, how it differs from Bazi, and where its mathematics comes from. Read on, or cast your own chart first with the [Tieban Shenshu chart tool](/tieban-paipan/) — Four Pillars plus the eight-ke birth position, no registration, nothing uploaded.
 
 ## What a reading actually contains
 
@@ -164,7 +164,8 @@ Every claim in this project carries one of these labels:
 | What is Huangji Jingshi? | [Shao Yong's cycle system](/en/huangji-jingshi/) |
 | How does it differ from BaZi/Zi Wei? | [Three systems compared](/en/comparison/) |
 | How do I read a report? | [Section-by-section guide](/en/reading-a-report/) |
-| 🔯 Want to cast a chart? | [Four Pillars, free online (true solar time)](/paipan/) |
+| 🔯 Want to cast a chart? | [Tieban Shenshu chart — Four Pillars + eight-ke timing (free)](/tieban-paipan/) |
+| Four Pillars only? | [Four Pillars, free online (true solar time)](/paipan/) |
 | What are the 12,000 verses? | [Count and provenance](/en/tiaowen-12000/) |
 | Get started fast | [Getting started](/en/getting-started/) |
 | 🧭 [How it is calculated](/en/how-to-calculate/) | Five steps: record → cast → calibrate → derive → compile |
