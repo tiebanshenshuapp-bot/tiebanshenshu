@@ -36,6 +36,7 @@ from .tools import (
     cite,
     term,
 )
+from . import corpus
 from .data import GAN, ZHI, JIAZI, EVIDENCE_TIERS
 
 __version__ = "0.1.0"
@@ -55,6 +56,7 @@ __all__ = [
     "check_verse_number",
     "cite",
     "term",
+    "corpus",
     "GAN",
     "ZHI",
     "JIAZI",

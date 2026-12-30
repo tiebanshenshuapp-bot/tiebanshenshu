@@ -63,6 +63,12 @@ def _build() -> argparse.ArgumentParser:
     v.add_argument("num", type=int)
 
     sub.add_parser("tiers", help="列出五级证据分层")
+
+    co = sub.add_parser("corpus", help="条文编号结构（不含原文）")
+    co.add_argument("action", choices=["stats", "shu", "url", "unannotated"],
+                    help="stats=概况；shu=某所属数下的条文；url=主站地址；unannotated=未标注清单")
+    co.add_argument("value", nargs="?", help="shu 时为所属数；url 时为编号")
+    co.add_argument("--lang", default="zh", choices=["zh", "tw"], help="url 的语言版本")
     return p
 
 
@@ -93,6 +99,29 @@ def main(argv=None) -> int:
         from .data import EVIDENCE_TIERS
         for i, t in enumerate(EVIDENCE_TIERS, 1):
             print("%d. %s" % (i, t))
+    elif args.cmd == "corpus":
+        from . import corpus
+        if args.action == "stats":
+            _dump(corpus.stats())
+        elif args.action == "shu":
+            if args.value is None:
+                print("用法：tieban corpus shu 15", file=sys.stderr)
+                return 2
+            nums = corpus.verses_in_shu(int(args.value))
+            print("所属数 %s 共 %d 条：" % (args.value, len(nums)))
+            for n in nums:
+                print("  %d  %s" % (n, corpus.verse_url(n, args.lang)))
+        elif args.action == "url":
+            if args.value is None:
+                print("用法：tieban corpus url 4060", file=sys.stderr)
+                return 2
+            print(corpus.verse_url(int(args.value), args.lang))
+        elif args.action == "unannotated":
+            nums = corpus.unannotated()
+            print("原谱未标注所属数的条文共 %d 条（约占 %.0f%%）：" % (
+                len(nums), 100.0 * len(nums) / 12000))
+            print("  前 20 条:", nums[:20])
+            print("  完整清单：python -c \"from tieban import corpus; print(corpus.unannotated())\"")
     return 0
 
 

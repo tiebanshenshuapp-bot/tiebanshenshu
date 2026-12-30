@@ -73,6 +73,34 @@ $ tieban verse 4060
 | `tieban cite 皇极经世` | 文献引用 |
 | `tieban verse 4060` | 条文编号校验 |
 | `tieban tiers` | 列出证据分层 |
+| `tieban corpus stats` | 条文编号结构概况 |
+| `tieban corpus shu 15` | 某所属数下的全部条文 |
+| `tieban corpus url 4060` | 条文的主站地址 |
+
+---
+
+## 条文编号结构（公开数据集）
+
+包内附一份 **12,000 条的编号结构索引**，不含条文原文：
+
+```python
+>>> from tieban import corpus
+>>> s = corpus.stats()
+>>> s["total"], s["shu_groups"]
+(12000, 107)
+
+>>> corpus.shu_of(4060)          # 这条的所属数
+15
+>>> corpus.verses_in_shu(15)[:6]  # 同数下的其他条文
+[2182, 3284, 3699, 4060, 4776, 4787]
+>>> len(corpus.unannotated())    # 原谱未标注所属数的条数
+8838
+>>> corpus.verse_url(4060)
+'https://tiebanshenshuapp.com/tw/4060/'
+```
+
+**这份数据回答的是「一万二千条怎么编号」**，不是「第 4060 条写了什么」。
+编号、所属数、字数结构全公开；条文原文按编号在主站页面可查；条文如何取用与断法不公开。
 
 ---
 
