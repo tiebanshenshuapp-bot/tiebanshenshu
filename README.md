@@ -355,6 +355,21 @@ python tieban_open_tools.py cite "皇极经世"
 
 ---
 
+## 常见问题
+
+四个最常被问到的问题，答案里都有可跑的代码：
+
+- [真太阳时到底差多少？为什么同一个「午时」在不同城市算出来的时柱不一样](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/discussions/4)
+  　—— 新加坡与东经 120° 差 65 分钟，时柱从癸巳变甲午
+- [铁板神数与八字的区别：为什么一个是「倾向」一个是「编号」](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/discussions/5)
+  　—— 共用四柱，分岔在考刻
+- [「铁板」还是「铁版」？这两个写法到底哪个对](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/discussions/6)
+  　—— 两种都成立，意象不同
+- [一万二千条是怎么编号的？1001–13000 缺了哪些号](https://github.com/tiebanshenshuapp-bot/tiebanshenshu/discussions/7)
+  　—— 编号连续无缺，但 74% 未标注所属数
+
+---
+
 <div align="center">
 
 <sub>如果这个仓库帮你少走一次弯路，<br>
