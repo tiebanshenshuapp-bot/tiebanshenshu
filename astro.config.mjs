@@ -184,23 +184,77 @@ export default defineConfig({
     var parts = location.pathname.split('/').filter(Boolean);
     // 用页面自己的中文标题作为末级名；中间层用页面 <title> 里的分隔片段或映射表
     var pageTitle = (document.title || '').split('|')[0].split('·')[0].trim();
-    var MAP = {
-      'classics': '古籍导读', 'duipan': '三本对照', 'tools': '在线工具',
-      'paipan': '四柱排盘', 'kaoke': '考刻定分', 'liuqin': '六亲覆按',
-      'qishu': '取数之法', 'tiaowen-12000': '一万二千条', 'glossary': '术语索引',
-      'comparison': '三大体系对比', 'history': '源流与传承', 'masters': '历代批命名家',
-      'research-methods': '研究方法', 'accuracy': '为什么叫板上钉钉',
-      'getting-started': '上手指引', 'faq': '常见问题', 'price': '价格与授权',
-      'tieban': '铁板神数', 'reading-a-report': '命书怎么看',
-      'huangji-jingshi': '皇极经世', 'yujiao-wendui': '渔樵问对',
-      'yichuan-jishi': '伊川击壤集', 'taixuanjing': '太玄经', 'zhouyi': '周易',
-      'jingshi-yizhuan': '京氏易传', 'huozhu-lin': '火珠林',
-      'yuanhai-ziping': '渊海子平', 'sanming-tonghui': '三命通会',
-      'ditiansui': '滴天髓', 'qiongtong-baojian': '穷通宝鉴',
-      'siku-shushu': '四库总目·术数类', 'gujin-tushu-jicheng': '古今图书集成'
+    // [SEO-BREADCRUMB-I18N 20261230] 面包屑必须跟页面语言一致。
+    // 原先三语页面包屑仍输出简体名（「zh-tw / guides / 研究知识库」），既不是中文名也不是英文名。
+    var LOCLES = ['zh-hk', 'zh-tw', 'en'];
+    var loc = LOCLES.indexOf(parts[0]) > -1 ? parts.shift() : '';
+    var ROOTS = { '': '研究知识库', 'zh-hk': '研究知識庫', 'zh-tw': '研究知識庫', 'en': 'Research library' };
+    var MAPS = {
+      '': {
+        'classics': '古籍导读', 'duipan': '三本对照', 'tools': '在线工具',
+        'paipan': '四柱排盘', 'kaoke': '考刻定分', 'liuqin': '六亲覆按',
+        'qishu': '取数之法', 'tiaowen-12000': '一万二千条', 'glossary': '术语索引',
+        'comparison': '三大体系对比', 'history': '源流与传承', 'masters': '历代批命名家',
+        'research-methods': '研究方法', 'accuracy': '为什么叫板上钉钉',
+        'getting-started': '上手指引', 'faq': '常见问题', 'price': '价格与授权',
+        'tieban': '铁板神数', 'reading-a-report': '命书怎么看', 'guides': '问题指南',
+        'huangji-jingshi': '皇极经世', 'yujiao-wendui': '渔樵问对',
+        'yichuan-jishi': '伊川击壤集', 'taixuanjing': '太玄经', 'zhouyi': '周易',
+        'jingshi-yizhuan': '京氏易传', 'huozhu-lin': '火珠林',
+        'yuanhai-ziping': '渊海子平', 'sanming-tonghui': '三命通会',
+        'ditiansui': '滴天髓', 'qiongtong-baojian': '穷通宝鉴',
+        'siku-shushu': '四库总目·术数类', 'gujin-tushu-jicheng': '古今图书集成'
+      },
+      'zh-tw': {
+        'classics': '古籍導讀', 'duipan': '三本對照', 'tools': '線上工具',
+        'paipan': '四柱排盤', 'kaoke': '考刻定分', 'liuqin': '六親覆按',
+        'qishu': '取數之法', 'tiaowen-12000': '一萬二千條', 'glossary': '術語索引',
+        'comparison': '三大體系對比', 'history': '源流與傳承', 'masters': '歷代批命名家',
+        'research-methods': '研究方法', 'accuracy': '為什麼叫板上釘釘',
+        'getting-started': '上手指引', 'faq': '常見問題', 'price': '價格與授權',
+        'tieban': '鐵板神數', 'reading-a-report': '命書怎麼看', 'guides': '問題指南',
+        'huangji-jingshi': '皇極經世', 'yujiao-wendui': '漁樵問對',
+        'yichuan-jishi': '伊川擊壤集', 'taixuanjing': '太玄經', 'zhouyi': '周易',
+        'jingshi-yizhuan': '京氏易傳', 'huozhu-lin': '火珠林',
+        'yuanhai-ziping': '淵海子平', 'sanming-tonghui': '三命通會',
+        'ditiansui': '滴天髓', 'qiongtong-baojian': '窮通寶鑑',
+        'siku-shushu': '四庫總目·術數類', 'gujin-tushu-jicheng': '古今圖書集成'
+      },
+      'zh-hk': {
+        'classics': '古籍導讀', 'duipan': '三本對照', 'tools': '線上工具',
+        'paipan': '四柱排盤', 'kaoke': '考刻定分', 'liuqin': '六親覆按',
+        'qishu': '取數之法', 'tiaowen-12000': '一萬二千條', 'glossary': '術語索引',
+        'comparison': '三大體系對比', 'history': '源流與傳承', 'masters': '歷代批命名家',
+        'research-methods': '研究方法', 'accuracy': '點解叫板上釘釘',
+        'getting-started': '上手指引', 'faq': '常見問題', 'price': '價格與授權',
+        'tieban': '鐵板神數', 'reading-a-report': '命書點睇', 'guides': '問題指南',
+        'huangji-jingshi': '皇極經世', 'yujiao-wendui': '漁樵問對',
+        'yichuan-jishi': '伊川擊壤集', 'taixuanjing': '太玄經', 'zhouyi': '周易',
+        'jingshi-yizhuan': '京氏易傳', 'huozhu-lin': '火珠林',
+        'yuanhai-ziping': '淵海子平', 'sanming-tonghui': '三命通會',
+        'ditiansui': '滴天髓', 'qiongtong-baojian': '窮通寶鑑',
+        'siku-shushu': '四庫總目·術數類', 'gujin-tushu-jicheng': '古今圖書集成'
+      },
+      'en': {
+        'classics': 'Classics', 'duipan': 'Three-text comparison', 'tools': 'Tools',
+        'paipan': 'Four Pillars chart', 'kaoke': 'Kaoke and dingfen', 'liuqin': 'Six relations',
+        'qishu': 'Deriving the numbers', 'tiaowen-12000': 'The verse corpus', 'glossary': 'Glossary',
+        'comparison': 'System comparison', 'history': 'Lineage', 'masters': 'The masters',
+        'research-methods': 'Research methods', 'accuracy': 'Why "nailed to the plate"',
+        'getting-started': 'Getting started', 'faq': 'FAQ', 'price': 'Pricing',
+        'tieban': 'Tieban Shenshu', 'reading-a-report': 'Reading a report', 'guides': 'Practical guides',
+        'huangji-jingshi': 'Huangji Jingshi', 'yujiao-wendui': 'Yujiao Wendui',
+        'yichuan-jishi': 'Yichuan Jishi', 'taixuanjing': 'Taixuanjing', 'zhouyi': 'Zhouyi',
+        'jingshi-yizhuan': 'Jingshi Yizhuan', 'huozhu-lin': 'Huozhulin',
+        'yuanhai-ziping': 'Yuanhai Ziping', 'sanming-tonghui': 'Sanming Tonghui',
+        'ditiansui': 'Ditiansui', 'qiongtong-baojian': 'Qiongtong Baojian',
+        'siku-shushu': 'Siku Shushu', 'gujin-tushu-jicheng': 'Gujin Tushu Jicheng'
+      }
     };
-    var crumbs = [{"@type":"ListItem","position":1,"name":"研究知识库","item":origin + "/"}];
-    var acc = origin;
+    var MAP = MAPS[loc] || MAPS[''];
+    var crumbs = [{"@type":"ListItem","position":1,"name":ROOTS[loc] || ROOTS[''],
+                   "item": origin + '/' + (loc ? loc + '/' : '')}];
+    var acc = origin + (loc ? '/' + loc : '');
     for (var i = 0; i < parts.length; i++) {
       acc += '/' + parts[i];
       var key = decodeURIComponent(parts[i]);
@@ -224,17 +278,27 @@ export default defineConfig({
       var el = all[j];
       var txt = (el.textContent || '').trim();
       if (el.tagName === 'H2') {
-        inFaq = (txt.indexOf('常见问题') > -1 || txt.indexOf('常見問題') > -1);
+        var low = txt.toLowerCase();
+        inFaq = (txt.indexOf('常见问题') > -1 || txt.indexOf('常見問題') > -1
+                 || low === 'common questions' || low === 'faq' || low.indexOf('frequently asked') > -1);
         continue;
       }
       if (!inFaq) continue;
       // h3 是问题，后续到下一个 h2/h3 之前是答案
+      // 关键：Starlight 把每个标题包在 <div class="sl-heading-wrapper"> 里，标题的
+      // nextElementSibling 只是那个「Section titled …」锚点链接，真正的正文在 wrapper 外面。
+      // 所以必须从 wrapper 开始向后走，否则抓到的全是锚点文字。
       var q = txt;
       var ans = '';
-      var m = el.nextElementSibling;
-      while (m && m.tagName !== 'H2' && m.tagName !== 'H3') {
-        ans += (m.textContent || '').trim() + ' ';
-        m = m.nextElementSibling;
+      var wrap = el.closest ? (el.closest('.sl-heading-wrapper') || el) : el;
+      var m2 = wrap.nextElementSibling;
+      while (m2) {
+        var cls = ' ' + (m2.className || '') + ' ';
+        if (cls.indexOf('sl-heading-wrapper') > -1) break;   // 下一节开始
+        if (cls.indexOf('sl-anchor-link') > -1) { m2 = m2.nextElementSibling; continue; }
+        if (m2.tagName === 'H2' || m2.tagName === 'H3') break;
+        ans += (m2.textContent || '').trim() + ' ';
+        m2 = m2.nextElementSibling;
       }
       ans = ans.trim();
       if (q && q.length > 3 && ans.length > 15) {
