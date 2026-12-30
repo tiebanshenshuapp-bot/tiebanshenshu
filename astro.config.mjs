@@ -79,7 +79,7 @@ export default defineConfig({
           label: '开始使用',
           translations: { 'zh-HK': '開始使用', 'zh-TW': '開始使用', en: 'Getting started' },
           items: [
-            { label: '铁板神数', translations: { 'zh-HK': '鐵板神數', 'zh-TW': '鐵板神數', en: 'Tieban Shenshu' }, slug: 'tieban' },
+            { label: '铁板神数是什么', translations: { 'zh-HK': '鐵板神數是什麼', 'zh-TW': '鐵板神數是什麼', en: 'What Is Tieban Shenshu' }, slug: 'tieban' },
             { label: '总览', translations: { 'zh-HK': '總覽', 'zh-TW': '總覽', en: 'Overview' }, slug: 'index' },
             { label: '上手指引', translations: { 'zh-HK': '上手指引', 'zh-TW': '上手指引', en: 'Getting started' }, slug: 'getting-started' },
             { label: '价格与授权', translations: { 'zh-HK': '價格與授權', 'zh-TW': '價格與授權', en: 'Pricing' }, slug: 'price' },
@@ -349,7 +349,10 @@ export default defineConfig({
     var rawPath = location.pathname;
     var segs0 = rawPath.split('/').filter(Boolean);
     if (segs0.length > 0 && (segs0[0] === 'zh-hk' || segs0[0] === 'zh-tw' || segs0[0] === 'en')) segs0.shift();
-    var isLeaf = segs0.length === 2 && (segs0[0] === 'guides' || segs0[0] === 'classics');
+    // [SEO-ARTICLE 20261230-ext] 「是什么」总纲页 /tieban/ 也补 Article：
+    // 这是新客搜「铁板神数是什么」的落页，AI 引擎引用时同样需要「这是什么、谁写的、何时改的」。
+    var isLeaf = (segs0.length === 2 && (segs0[0] === 'guides' || segs0[0] === 'classics'))
+              || (segs0.length === 1 && segs0[0] === 'tieban');
     if (isLeaf) {
       var h1el = main.querySelector('h1');
       var headline = h1el ? (h1el.textContent || '').trim() : pageTitle;

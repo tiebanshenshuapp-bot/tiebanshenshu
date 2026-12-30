@@ -1,9 +1,9 @@
 ---
-title: "Tieban Shenshu: Eight Ke, Hour Calibration, and Verse Lookup"
+title: "What Is Tieban Shenshu: Ke Calibration, Hour Verification & Verse Lookup"
 description: "What Tieban Shenshu is: how kaoke converges a birth moment to a single ke and fen, how the twelve thousand verses are numbered, and why three editions assign different subjects to the same number. Includes four-pillars charting, verse lookup and a three-text comparison."
 ---
 
-# Tieban Shenshu
+# What Is Tieban Shenshu
 
 **Tieban Shenshu** (also written 鐵板神數, 鐵版神數, 铁板神数, 铁版神数; Tie Ban Shen Shu)
 is a Chinese divination system traditionally attributed to Shao Yong of the Northern Song.
