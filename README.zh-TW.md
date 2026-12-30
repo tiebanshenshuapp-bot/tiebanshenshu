@@ -127,6 +127,17 @@
 | ☯️ | [皇極經世](https://docs.tiebanshenshuapp.com/huangji-jingshi/?utm_source=github&utm_medium=readme&utm_campaign=tieban_huangji) | 邵雍的元會運世與鐵板神數的關係 |
 | 🔬 | [我們怎麼考據](https://docs.tiebanshenshuapp.com/research-methods/?utm_source=github&utm_medium=readme&utm_campaign=tieban_method) | 五個證據層級，你自己怎麼驗我們 |
 
+**問題指南** —— 按你真正會問的問題寫，不按術語寫。[總目](https://docs.tiebanshenshuapp.com/zh-tw/guides/?utm_source=github&utm_medium=readme&utm_campaign=tieban_guides) · 六篇，四語各一份。
+
+| 你可能正在問 | 直接看 |
+|---|---|
+| 出生時辰不確定，還能算嗎？ | [先分清「不知道」的三種情況](https://docs.tiebanshenshuapp.com/zh-tw/guides/unknown-birth-time/?utm_source=github&utm_medium=readme&utm_campaign=tieban_guides) |
+| 想排盤，要事先準備什麼？ | [六項清單](https://docs.tiebanshenshuapp.com/zh-tw/guides/paipan-checklist/?utm_source=github&utm_medium=readme&utm_campaign=tieban_guides) |
+| 為什麼不同網站排出的四柱不一樣？ | [四個常見原因](https://docs.tiebanshenshuapp.com/zh-tw/guides/why-different-results/?utm_source=github&utm_medium=readme&utm_campaign=tieban_guides) |
+| 六親資訊怎麼拿來對？ | [鐵板神數的六親怎麼對](https://docs.tiebanshenshuapp.com/zh-tw/guides/liuqin-how-to-check/?utm_source=github&utm_medium=readme&utm_campaign=tieban_guides) |
+| 「條文」到底是什麼？ | [條文是什麼、為何它不解釋](https://docs.tiebanshenshuapp.com/zh-tw/guides/what-is-tiaowen/?utm_source=github&utm_medium=readme&utm_campaign=tieban_guides) |
+| 鐵板神數和八字該選哪個？ | [兩者給的東西不一樣](https://docs.tiebanshenshuapp.com/zh-tw/guides/tieban-vs-bazi/?utm_source=github&utm_medium=readme&utm_campaign=tieban_guides) |
+
 ---
 
 ## 四、開源邊界

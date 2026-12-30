@@ -144,7 +144,8 @@ English) — each genuinely localised, not machine-translated.
 | 🔢 | [Numerical derivation](https://docs.tiebanshenshuapp.com/en/qishu/?utm_source=github&utm_medium=readme&utm_campaign=tieban_qishu) | The six-line taixuan mnemonic, the full stem-branch table, and how Najia differs |
 | 📜 | [Twelve thousand verses](https://docs.tiebanshenshuapp.com/en/tiaowen-12000/?utm_source=github&utm_medium=readme&utm_campaign=tieban_12000) | Where the number comes from, how numbering works, why it must be finite |
 | ☯️ | [Huangji Jingshi](https://docs.tiebanshenshuapp.com/en/huangji-jingshi/?utm_source=github&utm_medium=readme&utm_campaign=tieban_huangji) | Shao Yong's epoch cosmology and its relation to Tieban Shenshu |
-| 🔬 | [How we source claims](https://docs.tiebanshenshuapp.com/en/research-methods/?utm_source=github&utm_medium=readme&utm_campaign=tieban_method) | Five evidence tiers, and how to check us |
+| 🔬 | [How we source claims](https://docs.tiebanshenshuapp.com/en/research-methods/?utm_source=github&utm_medium=readme&utm_campaign=tieban_method) | Five evidence tiers, so you can check us yourself |
+| 🧭 | [**Practical guides**](https://docs.tiebanshenshuapp.com/en/guides/?utm_source=github&utm_medium=readme&utm_campaign=tieban_guides) | Six answers written around the question you actually typed |
 
 ---
 
