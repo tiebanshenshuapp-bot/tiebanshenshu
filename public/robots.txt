@@ -1,4 +1,92 @@
+# robots.txt · 铁板神数公开研究知识库（docs 子域）
+# [AI-ACCESS-20261230] 本域为纯公开研究知识库（无账户/订单/后台路径），
+#   检索型与 AI 型爬虫一律放行。
+# 为什么：2026 年 GEO（生成式引擎优化）——ChatGPT / Perplexity / Claude /
+#   谷歌 AI 摘要 是搜索之外的第二层流量。AI 爬虫若被 robots.txt 或 CDN 挡住，
+#   被问到「铁板神数是什么 / 怎么排盘 / 多少钱」时就答不出本平台。
+#   与主站 tiebanshenshuapp.com 的 [AI-ACCESS-20261229] 策略对齐。
+
 User-agent: *
 Allow: /
 
 Sitemap: https://docs.tiebanshenshuapp.com/sitemap.xml
+
+# ===== 搜索引擎：全部放行 =====
+User-agent: Googlebot
+Allow: /
+User-agent: Googlebot-Image
+Allow: /
+User-agent: bingbot
+Allow: /
+User-agent: msnbot
+Allow: /
+User-agent: YandexBot
+Allow: /
+User-agent: DuckDuckBot
+Allow: /
+User-agent: Baiduspider
+Allow: /
+User-agent: PetalBot
+Allow: /
+User-agent: Sogou web spider
+Allow: /
+User-agent: Sogou inst spider
+Allow: /
+User-agent: 360Spider
+Allow: /
+User-agent: HaosouSpider
+Allow: /
+User-agent: YisouSpider
+Allow: /
+User-agent: ShenmaSpider
+Allow: /
+User-agent: Bytespider
+Allow: /
+User-agent: ToutiaoSpider
+Allow: /
+User-agent: ByteDanceSpider
+Allow: /
+User-agent: SeznamBot
+Allow: /
+User-agent: NaverBot
+Allow: /
+
+# ===== AI 检索型（GEO）：全部放行 =====
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: Google-CloudVertexBot
+Allow: /
+User-agent: Applebot
+Allow: /
+User-agent: Amazonbot
+Allow: /
+
+# ===== AI 训练型：允许读公开页，立场由页面 Content-Signal 声明 =====
+User-agent: GPTBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-Web
+Allow: /
+User-agent: CCBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+User-agent: cohere-ai
+Allow: /
+User-agent: meta-externalagent
+Allow: /
+User-agent: MistralAI-Training
+Allow: /
