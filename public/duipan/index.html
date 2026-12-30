@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="zh-Hans">
 <head>
 <meta charset="utf-8">
@@ -81,7 +81,7 @@ h1{font-size:21px}
 </p>
 </header>
 
-<div class="stat" id="stat"><div class="loading">正在载入对照数据…</div></div>
+<div class="stat" id="stat"><div class="loading">正在载入统计…</div></div>
 
 <div class="box">
 <label for="code">输入条文编号（1001 – 25000）</label>
@@ -134,16 +134,41 @@ const HEADS = [
   'B 本<span>繁体读本 · 23,999 条</span>',
   'C 本<span>民国钞本 · 4,607 条</span>'
 ];
-let R = null, M = null;
+let M = null, MAN = null;
+const CACHE = {};
 const out = document.getElementById('out');
 
 function esc(s){
   return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 }
 
-function show(code){
-  if(!R) return;
-  const v = R[String(code)];
+function shardPath(n){
+  const s = Math.floor(n / 1000);
+  const info = MAN.shards[String(s)];
+  return info ? './duipan_shards/' + info.file : null;
+}
+
+async function loadShard(n){
+  const s = Math.floor(n / 1000);
+  if(CACHE[s]) return CACHE[s];
+  const p = shardPath(n);
+  if(!p) return null;
+  try {
+    let r = await fetch(p);
+    if(!r.ok) r = await fetch('https://docs.tiebanshenshuapp.com/duipan/duipan_shards/' + MAN.shards[String(s)].file);
+    if(!r.ok) return null;
+    CACHE[s] = await r.json();
+    return CACHE[s];
+  } catch(e){
+    return null;
+  }
+}
+
+async function show(code){
+  if(!MAN) return;
+  out.innerHTML = '<div class="box"><span class="loading">查询中…</span></div>';
+  const d = await loadShard(code);
+  const v = d && d[String(code)];
   if(!v){
     out.innerHTML = '<div class="box" style="border-color:#c88">编号 ' + code +
       ' 暂无可对照内容。</div>';
@@ -172,24 +197,24 @@ function show(code){
 
 (async function(){
   try {
-    let r = await fetch('./duipan_data.json');
-    if(!r.ok) r = await fetch('https://tiebanshenshuapp.com/duipan_data.json');
+    let r = await fetch('./duipan_manifest.json');
+    if(!r.ok) r = await fetch('https://docs.tiebanshenshuapp.com/duipan/duipan_manifest.json');
     const d = await r.json();
-    R = d.rows; M = d.meta;
+    MAN = d; M = d.meta;
     const s = M.stat;
     const multi = s[0] + s[1] + s[2] + s[3] + s[4];
 
     document.getElementById('stat').innerHTML =
-      '<div><b>' + Object.keys(R).length.toLocaleString() + '</b>编号条目</div>' +
+      '<div><b>' + M.total.toLocaleString() + '</b>编号条目</div>' +
       '<div><b>' + multi.toLocaleString() + '</b>至少两本可比</div>' +
       '<div><b>' + (s[1] + s[2]).toLocaleString() + '</b>两本一致</div>' +
       '<div><b>' + (s[2] + s[4]).toLocaleString() + '</b>跨体系</div>';
 
     document.getElementById('detail').innerHTML =
-      '共 ' + Object.keys(R).length.toLocaleString() + ' 个编号条目，其中 ' +
+      '共 ' + M.total.toLocaleString() + ' 个编号条目，其中 ' +
       multi.toLocaleString() + ' 个至少有两本可比对：<br>' +
       '· 三本一致 <b>' + s[0] + '</b><br>' +
-      '· 两本一致，第三本文字不同 <b>' + s[1].toLocaleString() + '（' +
+      '· 两本一致 <b>' + s[1].toLocaleString() + '（' +
       (Math.round(1000 * s[1] / multi) / 10) + '%）</b><br>' +
       '· 两本一致，第三本属不同体系 <b>' + s[2].toLocaleString() + '（' +
       (Math.round(1000 * s[2] / multi) / 10) + '%）</b><br>' +
@@ -202,12 +227,12 @@ function show(code){
       '另有 ' + s[5].toLocaleString() + ' 个编号仅一本书有内容，无法交叉比对。';
 
     const blocks = [];
-    for(let b = 10; b <= 250; b++) blocks.push(b);
+    for(let b = 1; b <= 25; b++){
+      if(MAN.shards[String(b)]) blocks.push(b);
+    }
     document.getElementById('grid').innerHTML = blocks.map(b => {
-      const lo = b * 100;
-      let has = false;
-      for(let c = lo; c <= lo + 99; c++){ if(R[c] !== undefined){ has = true; break; } }
-      return has ? '<a href="#" data-c="' + lo + '">' + lo + '</a>' : '';
+      const info = MAN.shards[String(b)];
+      return '<a href="#" data-c="' + info.lo + '">' + info.lo + '</a>';
     }).join('');
 
     document.querySelectorAll('#grid a, [data-c]').forEach(a => {
