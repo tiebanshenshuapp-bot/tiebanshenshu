@@ -79,6 +79,7 @@ export default defineConfig({
           label: '开始使用',
           translations: { 'zh-HK': '開始使用', 'zh-TW': '開始使用', en: 'Getting started' },
           items: [
+            { label: '铁板神数', translations: { 'zh-HK': '鐵板神數', 'zh-TW': '鐵板神數', en: 'Tieban Shenshu' }, slug: 'tieban' },
             { label: '总览', translations: { 'zh-HK': '總覽', 'zh-TW': '總覽', en: 'Overview' }, slug: 'index' },
             { label: '上手指引', translations: { 'zh-HK': '上手指引', 'zh-TW': '上手指引', en: 'Getting started' }, slug: 'getting-started' },
             { label: '价格与授权', translations: { 'zh-HK': '價格與授權', 'zh-TW': '價格與授權', en: 'Pricing' }, slug: 'price' },
