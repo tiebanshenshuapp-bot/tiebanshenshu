@@ -31,12 +31,20 @@ permissions:
 
 jobs:
   test:
-    name: 测试 ${{ matrix.python }}
-    runs-on: ubuntu-latest
+    name: 测试 ${{ matrix.python }} @ ${{ matrix.os }}
+    # ubuntu-26.04 的 setup-python 已不再提供 3.9 / 3.10 缓存。
+    # 旧版本必须落在 ubuntu-22.04，否则 job 卡在「装 Python」这一步，
+    # 与代码无关却一直飘红。
+    runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
-        python: ["3.9", "3.10", "3.11", "3.12", "3.13"]
+        include:
+          - { python: "3.9",  os: ubuntu-22.04 }
+          - { python: "3.10", os: ubuntu-22.04 }
+          - { python: "3.11", os: ubuntu-latest }
+          - { python: "3.12", os: ubuntu-latest }
+          - { python: "3.13", os: ubuntu-latest }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
