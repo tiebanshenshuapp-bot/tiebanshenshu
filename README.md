@@ -17,6 +17,11 @@
 </p>
 
 <p align="center">
+  <code>pip install tieban</code>
+  　—　四柱排盘、真太阳时校正、干支换算、术语检索。<b>零依赖</b>，只用 Python 标准库。
+</p>
+
+<p align="center">
   <a href="https://docs.tiebanshenshuapp.com/paipan/?utm_source=github&utm_medium=readme&utm_campaign=tieban_paipan"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%9C%A8%E7%BA%BF%E6%8E%92%E7%9B%98-%E6%89%93%E5%BC%80%E5%B0%B1%E7%94%A8-855c1e?style=for-the-badge" alt="在线排盘"></a>
   <a href="https://docs.tiebanshenshuapp.com/tools/?utm_source=github&utm_medium=readme&utm_campaign=tieban_tools"><img src="https://img.shields.io/badge/%E2%96%B6%208%20%E4%B8%AA%E6%95%99%E5%AD%A6%E5%B7%A5%E5%85%B7-%E6%B5%8F%E8%A7%88%E5%99%A8%E5%86%85%E8%B7%91-2f6b3a?style=for-the-badge" alt="教学工具"></a>
   <a href="https://docs.tiebanshenshuapp.com/?utm_source=github&utm_medium=readme&utm_campaign=tieban_research"><img src="https://img.shields.io/badge/%E2%96%B6%2065%20%E9%A1%B5%E7%9F%A5%E8%AF%86%E5%BA%93-%E5%9B%9B%E8%AF%AD-4a6fa5?style=for-the-badge" alt="知识库"></a>
@@ -24,6 +29,7 @@
 
 <p align="center">
   <a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/stargazers"><img src="https://img.shields.io/github/stars/tiebanshenshuapp-bot/tiebanshenshu?style=social" alt="Star"></a>
+  <a href="https://pypi.org/project/tieban/"><img src="https://img.shields.io/badge/pip%20install-tieban-4a6fa5" alt="pip install tieban"></a>
   <a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/releases/latest"><img src="https://img.shields.io/github/v/release/tiebanshenshuapp-bot/tiebanshenshu?color=855c1e" alt="Release"></a>
   <a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/actions/workflows/ci.yml"><img src="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/code-MIT-blue.svg" alt="MIT">
@@ -65,6 +71,11 @@
 
 <p align="center">
   <sub>古籍原文 · 传统说法 · 学术讨论 · 社区解释 · 虚构样例 —— 五级标注，绝不混写。</sub>
+</p>
+
+<p align="center">
+  <code>pip install tieban</code>
+  　—　四柱排盘、真太阳时校正、干支换算、术语检索。<b>零依赖</b>，只用 Python 标准库。
 </p>
 
 <p align="center">
