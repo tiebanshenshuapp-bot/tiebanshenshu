@@ -8,7 +8,7 @@ import tieban
 
 
 def test_version():
-    assert tieban.__version__ == "0.1.0"
+    assert tieban.__version__ == "0.2.0"
 
 
 def test_ganzhi_of_year():

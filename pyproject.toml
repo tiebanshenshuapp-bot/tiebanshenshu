@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tieban"
-version = "0.1.0"
+version = "0.2.0"
 description = "铁板神数公开工具库 — 四柱排盘、真太阳时校正、干支换算、术语检索、条文编号结构（零依赖）"
 readme = "README.md"
 requires-python = ">=3.9"
