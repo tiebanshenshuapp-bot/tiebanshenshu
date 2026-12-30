@@ -249,6 +249,44 @@ export default defineConfig({
       s2.textContent = JSON.stringify(fp);
       document.head.appendChild(s2);
     }
+
+    // [SEO-ARTICLE 20261230] 内容型页面补 Article。
+    // 为什么：BreadcrumbList 只说明「在哪」，Article 才说明「这是什么、谁写的、何时改的」。
+    // 只给 guides/ 与 classics/ 下的叶子页，索引页与工具页不给（否则 Article 与 CollectionPage 语义打架）。
+    // 注意：这里不能用正则字面量 —— 本段整体是模板字符串，\/ 会被吃掉转义，正则直接碎裂。
+    var rawPath = location.pathname;
+    var segs0 = rawPath.split('/').filter(Boolean);
+    if (segs0.length > 0 && (segs0[0] === 'zh-hk' || segs0[0] === 'zh-tw' || segs0[0] === 'en')) segs0.shift();
+    var isLeaf = segs0.length === 2 && (segs0[0] === 'guides' || segs0[0] === 'classics');
+    if (isLeaf) {
+      var h1el = main.querySelector('h1');
+      var headline = h1el ? (h1el.textContent || '').trim() : pageTitle;
+      var md = document.querySelector('meta[name="description"]');
+      var desc = md ? (md.getAttribute('content') || '') : '';
+      var art = {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "@id": origin + location.pathname + '#article',
+        "headline": headline.slice(0, 110),
+        "url": origin + location.pathname,
+        "mainEntityOfPage": {"@type": "WebPage", "@id": origin + location.pathname},
+        "inLanguage": (document.documentElement.lang || 'zh-Hans'),
+        "isPartOf": {"@id": origin + "/#website"},
+        "publisher": {"@id": origin + "/#org"},
+        "author": {"@type": "Organization", "name": "铁板神数公开研究社群",
+                   "url": origin + "/"}
+      };
+      if (desc) art.description = desc;
+      // document.lastModified 取的是 HTTP Last-Modified，GitHub Pages 上等于部署时间
+      if (document.lastModified) {
+        var d = new Date(document.lastModified);
+        if (!isNaN(d.getTime())) art.dateModified = d.toISOString();
+      }
+      var s3 = document.createElement('script');
+      s3.type = 'application/ld+json';
+      s3.textContent = JSON.stringify(art);
+      document.head.appendChild(s3);
+    }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
   else run();
