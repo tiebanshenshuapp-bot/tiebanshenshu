@@ -165,14 +165,50 @@ export default defineConfig({
         // 顶栏给一个显眼的官网入口。当前站是免费公开研究内容，
         // 完整命书/考刻定分在官网 —— 让访客知道下一步去哪，
         // 而不是读完就走。
+        // 注意：Starlight 的 social 链接 schema 不支持 translations（会被 strip），
+        // 所以这里的 label 只是默认值，三语由下面 head 里的脚本按页面语言替换。
         {
           icon: 'external',
           label: '官方网站 · 完整版',
-          translations: { 'zh-HK': '官方網站 · 完整版', 'zh-TW': '官方網站 · 完整版', en: 'Official site · full version' },
+          attrs: { 'data-tb-social-site': '1' },
           href: 'https://tiebanshenshuapp.com?utm_source=docs&utm_medium=header&utm_campaign=tieban_community',
         },
       ],
       head: [
+        {
+          // [NAV-I18N 20261230] 顶栏官网入口的三语标签。
+          // Starlight 的 social schema 不透传自定义属性，也 strip 掉 translations，
+          // 所以按 href 精确定位后改写可见文本 —— 只改这一个链接，不动别的。
+          tag: 'script',
+          content: `(function(){
+  function run(){
+    var loc = document.documentElement.lang || '';
+    var labelByLang = {
+      'zh-HK': '官方網站 · 完整版',
+      'zh-TW': '官方網站 · 完整版',
+      'en': 'Official site · full version'
+    };
+    var want = labelByLang[loc];
+    if (!want) return;                       // 简中保持配置里的原文
+    var links = document.querySelectorAll('a[href*="tiebanshenshuapp.com"]');
+    for (var i = 0; i < links.length; i++) {
+      var a = links[i];
+      if ((a.getAttribute('href') || '').indexOf('utm_medium=header') === -1) continue;
+      // 结构是 <a class="sl-flex"><svg/><span>标签</span></a>，
+      // 直接写 a.textContent 会把图标一起抹掉，必须只改那个纯文本子节点。
+      var target = null;
+      for (var k = 0; k < a.children.length; k++) {
+        var ch = a.children[k];
+        if (ch.tagName === 'SPAN' && ch.children.length === 0 && (ch.textContent || '').trim()) { target = ch; break; }
+      }
+      if (target) { target.textContent = want; continue; }
+      if (a.children.length === 0 && (a.textContent || '').trim()) a.textContent = want;
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+  else run();
+})();`,
+        },
         {
           // [SEO-STRUCTURED-DATA 20261230] 给每个页面注入 BreadcrumbList；有 FAQ 的页面再加 FAQPage。
           // 为什么放客户端：Starlight 的 head 是静态字符串，构建期拿不到当前页数据；
