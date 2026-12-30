@@ -1,63 +1,96 @@
 ---
-title: "Classics Guide: Public-Domain Texts Behind Tieban Shenshu"
-description: "Guides to thirteen public-domain classics — Huangji Jingshi, Taixuanjing, Jingshi Yizhuan, Yuanhai Ziping, Ditiansui and more: what each book is, how it relates to Tieban Shenshu, and where to start reading. Guides only, no source text."
+title: "Classics Guide: The Four Layers Behind Tieban Shenshu"
+description: "Every step of Tieban Shenshu traces to a specific book: time graduation to Huangji Jingshi, stems and branches into numbers to Taixuanjing, numbers into hexagrams to Jingshi Yizhuan, the six relations to Huozhulin. Guides only, no source text."
 ---
 
 # Classics guide
 
-Tieban Shenshu did not appear out of nowhere. Its derivation has three layers, and every layer has a classical source you can check:
+Tieban Shenshu did not appear out of nowhere. Its derivation has four layers, and each traces to one specific book:
 
-| Layer | What it settles | Principal texts |
+| Layer | What it settles | Source |
 |---|---|---|
-| **Image-number** | How time is graduated | Shao Yong, *Huangji Jingshi*, *Yujiao Wendui*, *Yichuan Jishi* |
-| **Numerical order** | How stems and branches become numbers | Yang Xiong, *Taixuanjing*; *Zhouyi* |
-| **Hexagram qi** | How stems and branches are lodged in hexagrams | Jing Fang, *Jingshi Yizhuan*; *Huozhulin* |
+| **Image-number** | How time is graduated | Shao Yong, *Huangji Jingshi* |
+| **Numerical order** | How stems and branches become numbers | Yang Xiong, *Taixuanjing* |
+| **Hexagram qi** | How stems and branches enter a hexagram | Jing Fang, *Jingshi Yizhuan* |
+| **Six relations** | How the six relations are read off a hexagram | *Huozhulin* |
 
-Two further groups — comparison and textual criticism — are listed as well.
+**These four layers are this system's own chain, not a general reading list of Chinese culture.**
+Whether other systems use these four books is irrelevant; without them, Tieban Shenshu's derivation breaks.
 
 > **This series writes guides only, not source text.** The classical texts are public domain and freely consultable;
 > the readings and judgements here are original to this project. Please cite the source when quoting.
 
 ---
 
-## Image-number layer · the Shao Yong line
+## 1. Image-number layer — how time is graduated
 
-- [Huangji Jingshi](/en/classics/huangji-jingshi/) — epochs and cycles; how time is laid out as a grid
-- [Yujiao Wendui](/en/classics/yujiao-wendui/) — Shao Yong's shortest work; where number comes from
-- [Yichuan Jishi](/en/classics/yichuan-jishi/) — numerical thinking inside Shao Yong's poetry
+### [Huangji Jingshi](/en/classics/huangji-jingshi/)
 
-## Numerical order layer · how stems and branches become numbers
+Shao Yong lays time out as a nested grid: yuan, hui, yun, shi.
 
-- [Taixuanjing](/en/classics/taixuanjing/) — Yang Xiong's imitation of the *Yi*; the source of taixuan numbers
-- [Zhouyi](/en/classics/zhouyi/) — what is shared is the hexagram structure, not the line statements
-
-## Hexagram qi layer · how stems and branches enter the hexagrams
-
-- [Jingshi Yizhuan](/en/classics/jingshi-yizhuan/) — the eight-palace sequence and najia
-- [Huozhulin](/en/classics/huozhu-lin/) — the early formative text of najia divination
-
-## Comparison · neighbouring systems
-
-- [Yuanhai Ziping](/en/classics/yuanhai-ziping/) — the systematising text of BaZi; the split comes after the four pillars
-- [Sanming Tonghui](/en/classics/sanming-tonghui/) — the compendium; a reference tool for older doctrines
-- [Ditiansui](/en/classics/ditiansui/) — the text most concerned with momentum, set against "one verse, nailed down"
-- [Qiongtong Baojian](/en/classics/qiongtong-baojian/) — seasonal adjustment by month order; a different kind of subdivision
-
-## Textual criticism · how authenticity is judged
-
-- [Siku Quanshu Zongmu · Shushu section](/en/classics/siku-shushu/) — the first-hand reference for dating and authenticity
-- [Gujin Tushu Jicheng · Arts section](/en/classics/gujin-tushu-jicheng/) — a great encyclopaedia that preserved lost material
+Tieban Shenshu's requirement that a birth moment be subdivided down to a single ke and fen has its origin here —
+**only once time is treated as a computable grid does subdividing to the ke become a meaningful act.**
 
 ---
 
-## Why read these
+## 2. Numerical order layer — how stems and branches become numbers
 
-Discussion of Tieban Shenshu fails in two predictable ways.
+### [Taixuanjing](/en/classics/taixuanjing/)
 
-**Believing everything.** Someone hears "transmitted personally by Shao Yong" and treats it as a Song-dynasty original. Check the record and the documented part only reaches the Ming.
+Yang Xiong built eighty-one "heads" in imitation of the *Zhouyi*. More importantly, he converted the combining and clashing relations of the stems and branches into numbers.
 
-**Believing nothing.** Someone hears "attributed" and concludes the whole thing is fake. But attribution is not the same as worthlessness — the book is real, the method is real, only the authorship claim is in question.
+The mnemonic "jia and ji, zi and wu are nine; yi and geng, chou and wei are eight" is the common shape of the taixuan numbers.
+**This is the first layer of Tieban Shenshu's derivation.**
 
-The point of reading these guides is to let you separate **the book itself** from **claims about the book**. The two are constantly mixed together.
+Note: transmitted editions disagree on the values, and several versions of the mnemonic exist. Whichever set you use, use it throughout.
+
+---
+
+## 3. Hexagram qi layer — how stems and branches enter a hexagram
+
+### [Jingshi Yizhuan](/en/classics/jingshi-yizhuan/)
+
+Jing Fang did two things: arranged the sixty-four hexagrams into eight palaces, and lodged the stems and branches into each line — najia.
+
+From that point on hexagrams had coordinates and lines had stems and branches. **That is the precondition for divination to be computable.**
+Tieban Shenshu substitutes stems and branches into those coordinates and takes a number by line position.
+
+This is also where the schools diverge most sharply: change the rule for taking a line position and the same set of stems and branches yields entirely different numbers.
+
+---
+
+## 4. Six relations layer — how the six relations are read off a hexagram
+
+### [Huozhulin](/en/classics/huozhu-lin/)
+
+An early formative text of najia divination. Assembling the hexagram, najia, ruler and respondent, the six relations — the whole framework is already present here.
+
+Tieban Shenshu's kin cross-checking compares parents' zodiac signs and sibling counts ke by ke.
+How those six-relation facts are read out of a hexagram has its source in this book.
+
+---
+
+## Why only these four
+
+The commonest failure in discussing Tieban Shenshu is to lump it in with other systems.
+
+Half of the pages online about "Tieban Shenshu" spend their space on BaZi, Zi Wei, six-line divination, Qimen.
+None of that has anything to do with Tieban Shenshu's derivation chain. **Mix them together and the reader never learns what Tieban Shenshu actually does.**
+
+So this group holds four books and no more, each matching one link in the chain. Read them and you will know
+**how the twelve thousand verses are computed** — not which schools of Chinese divination exist.
+
+---
+
+## Reading order
+
+Follow the chain, not the chronology:
+
+1. **Huangji Jingshi** — first accept that time can be graduated
+2. **Taixuanjing** — then learn how stems and branches become numbers
+3. **Jingshi Yizhuan** — then how numbers land in hexagram lines
+4. **Huozhulin** — finally how the six relations are read out
+
+After those four, why kaoke converges and why verses can be retrieved is no longer a mystery.
 
 <sub>When citing this page, please credit https://docs.tiebanshenshuapp.com/en/classics/</sub>
