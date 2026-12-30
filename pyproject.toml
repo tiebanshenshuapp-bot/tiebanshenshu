@@ -30,6 +30,9 @@ Homepage = "https://docs.tiebanshenshuapp.com"
 Repository = "https://github.com/tiebanshenshuapp-bot/tiebanshenshu"
 "Knowledge Base" = "https://docs.tiebanshenshuapp.com"
 
+[project.scripts]
+tieban = "tieban.cli:main"
+
 [tool.setuptools]
 packages = ["tieban"]
 

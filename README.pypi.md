@@ -30,8 +30,49 @@ pip install tieban
 
 # 术语检索（带证据层级）
 >>> tieban.term("考刻")["tier"]
-'学术讨论'
+'传统说法'
 ```
+
+---
+
+## 命令行也能直接用
+
+```bash
+$ tieban cast 1984 6 15 0 0 --lon 114.17
+{
+  "solar_correction_minutes": -23.6,
+  "adjusted_time": "23:36",
+  "pillars": {
+    "year": "甲子", "month": "庚午", "day": "己卯", "hour": "甲子"
+  },
+  "day_master": "己",
+  "day_master_wuxing": "土",
+  ...
+}
+
+$ tieban ganzhi 1984
+甲子
+
+$ tieban jiazi 甲子
+0
+
+$ tieban verse 4060
+{
+  "number": 4060,
+  "valid": true,
+  "url": "https://tiebanshenshuapp.com/tw/4060/"
+}
+```
+
+| 命令 | 作用 |
+|---|---|
+| `tieban cast Y M D H [Mi] --lon L` | 四柱排盘 |
+| `tieban ganzhi YEAR` | 公历年 → 干支 |
+| `tieban jiazi 甲子` / `jiazi 0` | 六十甲子互查 |
+| `tieban term 考刻` | 术语检索 |
+| `tieban cite 皇极经世` | 文献引用 |
+| `tieban verse 4060` | 条文编号校验 |
+| `tieban tiers` | 列出证据分层 |
 
 ---
 
