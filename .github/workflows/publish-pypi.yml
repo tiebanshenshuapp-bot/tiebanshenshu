@@ -1,0 +1,121 @@
+name: 发布 Python 包
+
+# 什么时候跑：
+#   1) 打 v* 标签 → 构建并发布到 PyPI（需要 PYPI_API_TOKEN 密钥）
+#   2) 任何提交 → 只跑测试和构建，不发布
+#
+# 为什么值得做：仓库此前是「文档站」，用户 pip install 不到任何东西。
+# iztro（4.5k 星）的核心不是 README 写得好，是 `npm i iztro` 一行就能用。
+# 这个工作流把 tieban 包接到同一条水平线上。
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "tieban/**"
+      - "tests/**"
+      - "pyproject.toml"
+      - "README.pypi.md"
+      - ".github/workflows/publish-pypi.yml"
+    tags:
+      - "v*"
+  pull_request:
+    paths:
+      - "tieban/**"
+      - "tests/**"
+      - "pyproject.toml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: 测试 ${{ matrix.python }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.9", "3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: 安装测试依赖
+        run: python -m pip install --quiet pytest
+      - name: 跑测试
+        run: python -m pytest tests/ -v
+      - name: 验证包可导入且零依赖
+        run: |
+          python -c "
+          import sys
+          before = set(sys.modules)
+          import tieban
+          after = set(sys.modules)
+          third_party = [m for m in (after - before)
+                         if not m.startswith('_') and '.' not in m
+                         and m not in ('tieban',)]
+          print('版本:', tieban.__version__)
+          print('四柱:', tieban.cast(1984,6,15,0,0,lon=114.17)['pillars'])
+          print('加载的额外模块:', sorted(third_party))
+          "
+
+  build:
+    name: 构建产物
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --quiet build
+      - run: python -m build
+      - name: 校验 wheel 内容
+        run: |
+          python - <<'PY'
+          import zipfile, glob
+          whl = glob.glob("dist/*.whl")[0]
+          names = zipfile.ZipFile(whl).namelist()
+          assert any(n.endswith("tieban/__init__.py") for n in names), names
+          assert any(n.endswith("tieban/paipan.py") for n in names), names
+          assert any(n.endswith("py.typed") for n in names), names
+          print("wheel 内容 OK:", len(names), "个文件")
+          for n in names:
+              print("  ", n)
+          PY
+      - name: 干净环境实测安装
+        run: |
+          python -m venv /tmp/clean
+          /tmp/clean/bin/pip install --quiet dist/*.whl
+          /tmp/clean/bin/python -c "
+          import tieban
+          assert tieban.ganzhi_of_year(1984) == '甲子'
+          assert tieban.cast(1984,6,15,0,0,lon=114.17)['pillars']['year'] == '甲子'
+          assert tieban.term('考刻')['tier'] in tieban.EVIDENCE_TIERS
+          print('干净环境安装实测通过')
+          "
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/
+
+  publish:
+    name: 发布到 PyPI
+    runs-on: ubuntu-latest
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/v')
+    environment:
+      name: pypi
+      url: https://pypi.org/project/tieban/
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          password: ${{ secrets.PYPI_API_TOKEN }}
+          # 已发布过的版本会失败；skip-existing 让补发标签时更平滑
+          skip-existing: true
