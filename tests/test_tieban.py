@@ -8,7 +8,7 @@ import tieban
 
 
 def test_version():
-    assert tieban.__version__ == "0.2.0"
+    assert tieban.__version__ == "0.3.0"
 
 
 def test_ganzhi_of_year():
@@ -93,3 +93,28 @@ def test_data_integrity():
     assert len(tieban.ZHI) == 12
     for i, gz in enumerate(tieban.JIAZI):
         assert gz == tieban.GAN[i % 10] + tieban.ZHI[i % 12]
+
+def test_warnings_no_lon():
+    """未传 lon 必须给出警告，不能静默返回校正 0。"""
+    r = tieban.cast(1984, 6, 15, 0, 0)
+    assert any("未提供出生地经度" in w for w in r["warnings"])
+
+
+def test_warnings_large_correction():
+    """大校正（新加坡）必须给出提示。"""
+    r = tieban.cast(1990, 6, 15, 12, 0, lon=103.8, tz=8)
+    assert any("超过 1 小时" in w for w in r["warnings"])
+
+
+def test_no_false_warning_on_date_rollback():
+    """早子换日导致的日期回退不应报「跨整点」。"""
+    r = tieban.cast(1984, 6, 15, 0, 0, lon=114.17)
+    assert r["adjusted_time"] == "23:36"
+    assert r["warnings"] == []
+
+
+def test_warnings_present_key():
+    """warnings 键必须始终存在（空列表也算）。"""
+    r = tieban.cast(1990, 6, 15, 12, 0, lon=116.4, tz=8)
+    assert "warnings" in r
+    assert isinstance(r["warnings"], list)

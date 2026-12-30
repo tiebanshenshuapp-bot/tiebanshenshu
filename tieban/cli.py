@@ -76,11 +76,15 @@ def main(argv=None) -> int:
     args = _build().parse_args(argv)
 
     if args.cmd == "cast":
-        _dump(cast(
+        r = cast(
             args.year, args.month, args.day, args.hour, args.minute,
             tz=args.tz, lon=args.lon,
             late_zi_next_day=args.late_zi,
-        ))
+        )
+        _dump(r)
+        # 警告打到 stderr，不污染 JSON 输出（方便管道处理）
+        for w in r.get("warnings", []):
+            print("警告: " + w, file=sys.stderr)
     elif args.cmd == "ganzhi":
         print(ganzhi_of_year(args.year))
     elif args.cmd == "jiazi":

@@ -195,6 +195,8 @@ def cast(y, mo, d, h, mi=0, tz=8, lon=None, early_zi=True, late_zi_next_day=True
     hour = h
     minute = mi
     corr = 0.0
+    date_rolled = False
+    d_in = d
 
     if lon is not None:
         jd_ut0 = local_to_ut(y, mo, d, h, mi, tz)
@@ -210,6 +212,7 @@ def cast(y, mo, d, h, mi=0, tz=8, lon=None, early_zi=True, late_zi_next_day=True
             d += 1
         hour = int(total // 60)
         minute = int(total % 60)
+        date_rolled = (d != d_in)
 
     # 日柱：以（校正后的）当地日期为准
     day_carry = 1 if (hour >= 23 and not early_zi and late_zi_next_day) else 0
@@ -256,6 +259,27 @@ def cast(y, mo, d, h, mi=0, tz=8, lon=None, early_zi=True, late_zi_next_day=True
             "gan_wuxing": TIANGAN_WUXING[gan],
         })
 
+    # 警告：把「可能算错」的情况明确说出来，而不是静默返回
+    warnings = []
+    if lon is None:
+        warnings.append(
+            "未提供出生地经度（lon），真太阳时校正为 0。"
+            "出生时间靠近时辰边界时，时柱可能整体偏一格。"
+            "请传入 --lon（东经为正、西经为负）后重算。"
+        )
+    elif abs(corr) >= 60:
+        warnings.append(
+            "真太阳时校正达 %.1f 分钟（超过 1 小时）。" % corr
+            + "这通常意味着出生地经度与所用时区基准差距很大"
+            "（例如新加坡用 UTC+8 但经度仅 103.8°E），请确认经度是否正确。"
+        )
+    if abs(corr) > 0 and minute != mi and hour != h and not date_rolled:
+        # 时刻本身跨过整点，且不是日期回退造成的
+        warnings.append(
+            "校正后时刻跨了小时边界（%02d:%02d → %02d:%02d），时柱已改变。"
+            % (h, mi, hour, minute)
+        )
+
     return {
         "input": {
             "date": f"{y}-{mo:02d}-{d:02d}",
@@ -277,6 +301,7 @@ def cast(y, mo, d, h, mi=0, tz=8, lon=None, early_zi=True, late_zi_next_day=True
         "day_master_wuxing": TIANGAN_WUXING[day[0]],
         "jie": JIE_NAME[jie_idx],
         "detail": detail,
+        "warnings": warnings,
         "disclaimer": (
             "本排盘只做公开历法换算，不含起数、考刻定分或任何条文内容，"
             "不构成命运预测依据。"
