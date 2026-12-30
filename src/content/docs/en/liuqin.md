@@ -124,7 +124,154 @@ the public tools stop there.
 
 ---
 
-## 5. Common misconceptions
+## 5. Definitions: where kin data most often goes wrong
+
+The previous section said "prepare high-quality facts". But what makes a fact high quality?
+
+The reality is that **the same family matter, asked by a different person or phrased differently, produces a different answer.** Let us go item by item.
+
+### Father's and mother's zodiac signs
+
+These look like the firmest items, and there is one trap: **step-parents and adoptive parents.**
+
+- A birth father and a stepfather with different signs register as two entirely different anchors
+- Someone adopted young, or who started calling a stepfather "dad" after a divorce, must first say which one is meant
+
+**Ask**: "What sign is your birth father?" — not "What sign is your dad?"
+
+### Number of siblings
+
+This item carries the most ambiguity, with at least four conventions:
+
+| Convention question | Two readings | Effect |
+|---|---|---|
+| Counting yourself | siblings only / all children of the parents | off by 1 |
+| Counting the deceased | infant deaths excluded / included | off by 1 or more |
+| Half-siblings | full siblings only / all included | off by 1 or more |
+| Adopted or lost | excluded / included | off by 1 |
+
+**Four items each off by one puts the error at four.** And a single double-hour holds only eight ke — an error of four is enough to defeat the whole convergence.
+
+**Ask**: not "how many siblings do you have", but "**of the same parents, living, including yourself — how many in total**". Pin the convention down in one question.
+
+### Siblings' zodiac signs
+
+Discriminating power is genuinely higher than a headcount, but with a precondition: **you have to know every one of them.**
+
+Remembering "I have an older sister, a rat" while forgetting the other two means this anchor is only half usable — and half an anchor is more dangerous than none, because you cannot tell whether the missing half contradicts it.
+
+### Spouse's zodiac sign
+
+Only exists in adulthood, strong in certainty, with two limits:
+
+- **The unmarried have no such item**; "no spouse" cannot be used as a filtering condition
+- For the divorced or remarried, which spouse? This must be settled first
+
+### One general principle
+
+**Better one item missing than one item of unclear definition.**
+
+A missing item leaves more candidates and ends in an honest "did not converge" — an honest failure. A wrongly defined item silently eliminates the correct ke, the procedure runs through smoothly, and the result is wrong — a dangerous failure.
+
+> **Evidence tier**: the definitional ambiguities are scholarly-discussion level (checkable against common sense and family circumstances); "better missing" is an **editorial view**.
+
+---
+
+## 6. How to ask so the answer is usable
+
+Collecting kin data is not like telling fortunes — **you have to keep your own phrasing from contaminating the answer.**
+
+### Three sources of contamination
+
+**One: leading questions**
+
+> Bad: "Is your father a tiger?"
+> Good: "What sign is your father?"
+
+The first hands over the answer; the person will very likely agree.
+
+**Two: giving the conclusion before asking the detail**
+
+If you first say "my reckoning points to the third ke" and then ask "what sign is your father", the person unconsciously aligns with that conclusion.
+
+**The order must be: collect every fact first, look at the derivation second.** Reversed, all of it is void.
+
+**Three: asking the same person repeatedly**
+
+Ask again a few days later and the answer often changes — not because they misremembered, but because they thought harder this time and filled "uncertain" in as "certain".
+
+**Do this**: ask once, write down what was said at the time, and mark it "certain / probably / cannot recall". Do not keep pressing until it becomes "certain" — that is manufacturing an answer.
+
+### A collection sheet you can use as is
+
+| Item | Ask | Record |
+|---|---|---|
+| Birth father's sign | "What sign is your birth father?" | certain / probably / unknown |
+| Birth mother's sign | "What sign is your birth mother?" | certain / probably / unknown |
+| Total siblings | "Same parents, living, including yourself — how many?" | a number |
+| Each sibling's sign | "What sign is each of them?" | record one by one, leave gaps |
+| Spouse's sign | "What sign is your spouse?" (married only) | certain / probably / not applicable |
+
+**Record "probably" and "unknown" faithfully.** They are used quite differently in convergence: "probably" can generate hypotheses, "unknown" can only be left blank.
+
+> **Evidence tier**: an **editorial view**, drawn from ordinary methodological requirements for data collection, not from any lineage secret.
+
+---
+
+## 7. The arithmetic of discriminating power
+
+This is the most concrete part of the page. The previous section claimed zodiac signs discriminate better than headcounts — by how much?
+
+### What matters is distribution, not range
+
+There are twelve possible signs and perhaps one to five siblings. The sign seems to have the "wider range", but what actually determines discriminating power is not range — it is **how evenly the answers are spread across the eight ke positions.**
+
+An example. Suppose under some lineage the projected father's signs across eight ke are:
+
+```
+ke 1 rat · ke 2 ox · ke 3 tiger · ke 4 rabbit
+ke 5 dragon · ke 6 snake · ke 7 horse · ke 8 goat
+```
+
+Eight ke, eight distinct signs. Answer "tiger" and **the field goes from eight to one in a single question.**
+
+Now suppose instead:
+
+```
+ke 1 tiger · ke 2 tiger · ke 3 tiger · ke 4 rabbit
+ke 5 rabbit · ke 6 rabbit · ke 7 dragon · ke 8 dragon
+```
+
+The same answer "tiger" leaves three. **The same question, three times weaker.**
+
+### So "which anchor is best" has no universal answer
+
+It depends on **how your lineage distributes answers across your candidate ke positions.** This is exactly what the [kaoke page](/en/kaoke/) means by "anchors differ in discriminating power":
+
+| Situation | Left after one answer | Assessment |
+|---|---|---|
+| Eight ke, eight answers | 1 | excellent, settled in one question |
+| Distributed 4 + 4 | 4 | ordinary, halves the field |
+| Distributed 3 + 3 + 2 | 3 | weak |
+| Only two answers across eight ke | 4–5 | poor, effectively no information |
+
+**Which is why the old practitioners did not ask in a fixed order** — they asked first whichever had the best chance of cutting the field cleanly, then the next.
+
+### A self-check you can run
+
+You do not need the correspondence table to judge whether an anchor is worth using:
+
+**Ask: "across how many different moments would this same answer hold?"**
+
+If the answer is "almost any moment", it has no discriminating power — do not use it. If it is "only a very few moments", it is valuable.
+
+This requires **no secret material at all**; plain logic gets you there.
+
+> **Evidence tier**: distribution determining discriminating power is scholarly-discussion level (information-theoretic common sense); the specific distributions belong to individual lineages and are outside the public scope.
+
+---
+
+## 8. Common misconceptions
 
 ### Misconception 1 — "If the six relations match, the whole system is validated"
 
@@ -158,7 +305,7 @@ Other possibilities first:
 
 ---
 
-## 6. Evidence tiers
+## 9. Evidence tiers
 
 | Claim | Tier |
 |---|---|
