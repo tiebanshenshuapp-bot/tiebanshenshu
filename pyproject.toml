@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tieban"
+version = "0.1.0"
+description = "铁板神数公开工具库 — 四柱排盘、真太阳时校正、干支换算、术语检索（零依赖）"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Tieban Shenshu Community" }]
+keywords = [
+    "铁板神数", "铁版神数", "鐵板神數", "鐵版神數", "tieban", "tieban-shenshu",
+    "四柱", "排盘", "干支", "真太阳时", "八字", "bazi", "chinese-astrology",
+    "chinese-metaphysics", "astrology", "calendar",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Natural Language :: Chinese (Simplified)",
+    "Natural Language :: Chinese (Traditional)",
+    "Topic :: Religion",
+    "Topic :: Scientific/Engineering :: Astronomy",
+]
+
+[project.urls]
+Homepage = "https://docs.tiebanshenshuapp.com"
+Repository = "https://github.com/tiebanshenshuapp-bot/tiebanshenshu"
+"Knowledge Base" = "https://docs.tiebanshenshuapp.com"
+
+[tool.setuptools]
+packages = ["tieban"]
+
+[tool.setuptools.package-data]
+tieban = ["py.typed"]
