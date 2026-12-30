@@ -355,6 +355,26 @@ python tieban_open_tools.py cite "皇极经世"
 
 ---
 
+## 古籍导读 · 十三种公版典籍
+
+[**→ 打开导读总目**](https://docs.tiebanshenshuapp.com/classics/)
+
+铁板神数的数理分三层，每层都有可查的古籍来源。这里把十三种公版典籍各做一页导读：
+
+| 层 | 典籍 |
+|---|---|
+| **象数层**（时间怎么刻度） | [皇极经世](https://docs.tiebanshenshuapp.com/classics/huangji-jingshi/) · [渔樵问对](https://docs.tiebanshenshuapp.com/classics/yujiao-wendui/) · [伊川击壤集](https://docs.tiebanshenshuapp.com/classics/yichuan-jishi/) |
+| **数序层**（干支怎么成数） | [太玄经](https://docs.tiebanshenshuapp.com/classics/taixuanjing/) · [周易](https://docs.tiebanshenshuapp.com/classics/zhouyi/) |
+| **卦气层**（干支怎么入卦） | [京氏易传](https://docs.tiebanshenshuapp.com/classics/jingshi-yizhuan/) · [火珠林](https://docs.tiebanshenshuapp.com/classics/huozhu-lin/) |
+| **对照** | [渊海子平](https://docs.tiebanshenshuapp.com/classics/yuanhai-ziping/) · [三命通会](https://docs.tiebanshenshuapp.com/classics/sanming-tonghui/) · [滴天髓](https://docs.tiebanshenshuapp.com/classics/ditiansui/) · [穷通宝鉴](https://docs.tiebanshenshuapp.com/classics/qiongtong-baojian/) |
+| **考据** | [四库总目·术数类](https://docs.tiebanshenshuapp.com/classics/siku-shushu/) · [古今图书集成](https://docs.tiebanshenshuapp.com/classics/gujin-tushu-jicheng/) |
+
+每页含：这本书是什么 / 作者与成书 / 与铁板神数的关系 / 读法建议 / 关键概念 / 版本提示 / 一个常见误解。
+
+**只写导读，不录原文。** 全部为清代及以前著作，属公有领域。
+
+---
+
 ## 三本对照 · 同一编号，三套读本原文并列
 
 [**→ 打开对照查询**](https://docs.tiebanshenshuapp.com/duipan/)
