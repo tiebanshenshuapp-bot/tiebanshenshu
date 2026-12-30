@@ -151,7 +151,129 @@ with the first gate passed, the verses downstream carry weight.
 
 ---
 
-## 5. Why schools disagree
+## 5. How large is the candidate space? Let us count
+
+No mysticism in this section. Just arithmetic.
+
+```
+One day        = 12 double-hours
+One double-hour = 8 ke            -> 96 ke per day
+One ke          = 15 fen          -> 1,440 fen per day
+```
+
+**A single day holds 1,440 distinguishable moments.** That number is hard; check it yourself.
+
+So the question becomes: how far can your information shrink 1,440?
+
+| What you have | Ke remaining | Fen remaining |
+|---|---|---|
+| Date only | 96 | 1,440 |
+| The double-hour (e.g. "the wu hour") | **8** | 120 |
+| To the half hour | 2 | 30 |
+| To 15 minutes | 1 | 15 |
+| To the minute | 1 | 1 |
+
+**Most people are stuck on the second row: they know only the double-hour. Eight candidates.**
+
+That is why kaoke exists. Not because the old practitioners were sloppy, but because in an age without precise timekeeping, "the wu hour" was already the limit of what could be recorded — and verses are retrieved by ke, so choosing one of eight had to be solved.
+
+### How many anchors to converge eight candidates
+
+If each anchor roughly halves the field:
+
+```
+8  ->  4  (father's zodiac sign)
+   ->  2  (mother's zodiac sign)
+   ->  1  (number of siblings)
+```
+
+Three or four hard anchors usually suffice. **That is the ideal case.**
+
+Reality is not that tidy, for three reasons:
+
+1. **Anchors differ in discriminating power across ke positions.** Under a given ke, the parents' zodiac signs may allow several combinations, so that anchor is effectively silent there.
+2. **Anchors may not be independent.** Parents' signs and sibling count are coupled at some ke positions, so their combined eliminating power is less than the product of their separate powers.
+3. **The fact itself may be misremembered.** One wrong character in a father's zodiac sign eliminates the correct ke outright.
+
+Which is why the traditional procedure is not "compute", but **compare ke by ke and admit how many are left**.
+
+> **Evidence tier**: the ke and fen conversions are classical-text level; 1,440 is arithmetic and school-independent; "how many anchors suffice" is a traditional account, and experience differs.
+
+---
+
+## 6. A full convergence, step by step (constructed example)
+
+The data below is **invented**, purely to show the shape of the procedure.
+It comes from no real case and represents no correspondence table of this system.
+
+**Assume**: all you know is "born in the wu hour" — eight candidate ke.
+
+| Ke | Window | Father's sign (projected) | Mother's sign (projected) | Siblings (projected) |
+|---|---|---|---|---|
+| 1st | 11:00–11:15 | rat | ox | 2 |
+| 2nd | 11:15–11:30 | ox | tiger | 1 |
+| 3rd | 11:30–11:45 | tiger | rabbit | 3 |
+| 4th | 11:45–12:00 | rabbit | dragon | 2 |
+| 5th | 12:00–12:15 | dragon | snake | 1 |
+| 6th | 12:15–12:30 | snake | horse | 2 |
+| 7th | 12:30–12:45 | horse | goat | 3 |
+| 8th | 12:45–13:00 | goat | monkey | 1 |
+
+**Question one: what sign is your father?** Answer: "tiger".
+
+-> Only the third ke remains (11:30–11:45). Eight candidates down to one.
+
+One question and it converged — but this is invented, and real cases rarely go that cleanly. Suppose the answer had been "tiger, I think, maybe rabbit". Two candidates remain and you must ask again.
+
+**Question two: how many siblings?** Answer: "three".
+
+-> The third ke projects three, the fourth projects two. The fourth is eliminated, **converging on the third: 11:30–11:45**.
+
+**Only now can verses be retrieved.** And what comes out is a whole batch, not just the two rows for parents and siblings — marriage, career, children, annual cycles, all of it.
+
+**And none of that was ever asked about.**
+
+This is what the [previous section](/en/kaoke/#4-why-kaoke-is-the-first-gate) means: matching what you asked about proves nothing; matching what you never asked about is the real test.
+
+> **Evidence tier: constructed example.** Every zodiac sign and figure in the table was made up to demonstrate a format. It relates to no real case and constitutes no correspondence table of this system. The real table is outside the public scope.
+
+---
+
+## 7. What to do when convergence fails
+
+Three kinds of failure, handled differently.
+
+### One: insufficient evidence
+
+All you know is "sometime in the morning", and you cannot supply a single piece of kin data.
+
+-> **Admit it cannot be fixed.** Report the candidate range, labelled "candidates, not a conclusion". Do not invent a time just to finish the procedure.
+
+### Two: contradictory evidence
+
+The father's sign points to the third ke, the sibling count to the sixth. They do not overlap.
+
+-> **Declare this convergence failed.** Two possibilities: one fact is misremembered, or the correspondence does not hold for this person. Say both. Do not pick whichever looks closer and force it.
+
+### Three: the evidence itself is wrong
+
+The father's sign was recorded as tiger when it is actually rabbit.
+
+-> **This is the most dangerous case**, because the procedure runs through smoothly and the result is wrong. A wrong anchor raises no error; it quietly eliminates the correct ke.
+
+**So kaoke demands more of the truth of the data than of its completeness.** Better a missing item than a false one.
+
+### Where this site stands
+
+**Better to say "cannot be fixed" than to force a choice.**
+
+The cost of forcing is not "this reading is off" — it is that **the entire batch of verses downstream is void**. Wrong ke, every retrieved verse wrong. And wrong in an orderly way, looking exactly as tidy as a correct one.
+
+That matters more than any secret mnemonic.
+
+---
+
+## 8. Why schools disagree
 
 If you check different sources, you will find:
 
@@ -176,7 +298,7 @@ If you check different sources, you will find:
 
 ---
 
-## 6. What we publish and what we do not
+## 9. What we publish and what we do not
 
 This section matters. Please read it.
 
@@ -215,7 +337,7 @@ instead of being vague.
 
 ---
 
-## 7. If you want to research it yourself
+## 10. If you want to research it yourself
 
 | Step | Do this |
 |---|---|
@@ -234,7 +356,7 @@ instead of being vague.
 
 ---
 
-## 8. One-line summary
+## 11. One-line summary
 
 > **Kaoke** exists to solve the physical problem that people born within the same two-hour
 > shichen share an identical chart.
