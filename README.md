@@ -32,7 +32,7 @@
 
 <p align="center">
   <a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/stargazers"><img src="https://img.shields.io/github/stars/tiebanshenshuapp-bot/tiebanshenshu?style=social" alt="Star"></a>
-  <a href="https://pypi.org/project/tieban/"><img src="https://img.shields.io/badge/pip%20install-tieban-4a6fa5" alt="pip install tieban"></a>
+  <a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/releases/latest"><img src="https://img.shields.io/badge/download-tieban--0.3.0.whl-4a6fa5" alt="下载 tieban-0.3.0 wheel"></a>
   <a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/releases/latest"><img src="https://img.shields.io/github/v/release/tiebanshenshuapp-bot/tiebanshenshu?color=855c1e" alt="Release"></a>
   <a href="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/actions/workflows/ci.yml"><img src="https://github.com/tiebanshenshuapp-bot/tiebanshenshu/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/code-MIT-blue.svg" alt="MIT">

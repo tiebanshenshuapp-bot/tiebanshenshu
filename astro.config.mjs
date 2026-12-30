@@ -81,6 +81,7 @@ export default defineConfig({
           items: [
             { label: '总览', translations: { 'zh-HK': '總覽', 'zh-TW': '總覽', en: 'Overview' }, slug: 'index' },
             { label: '上手指引', translations: { 'zh-HK': '上手指引', 'zh-TW': '上手指引', en: 'Getting started' }, slug: 'getting-started' },
+            { label: '价格与授权', translations: { 'zh-HK': '價格與授權', 'zh-TW': '價格與授權', en: 'Pricing' }, slug: 'price' },
             { label: '术语索引', translations: { 'zh-HK': '術語索引', 'zh-TW': '術語索引', en: 'Glossary' }, slug: 'glossary' },
           ],
         },
