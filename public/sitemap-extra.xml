@@ -83,4 +83,23 @@
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
+  <!-- [AI-READABLE 20261230] 供 AI 代理直接读取的机器可读文件 -->
+  <url>
+    <loc>https://docs.tiebanshenshuapp.com/pricing.md</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://docs.tiebanshenshuapp.com/AGENTS.md</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://docs.tiebanshenshuapp.com/llms.txt</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

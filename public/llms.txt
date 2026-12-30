@@ -45,6 +45,40 @@
 - [源流与传承](https://docs.tiebanshenshuapp.com/history/)：从邵雍一系到港台传承，附明代杨慎《升菴集》可核原文
 - [三大体系对比](https://docs.tiebanshenshuapp.com/comparison/)：铁板神数 / 八字 / 紫微斗数的分工与差异
 - [研究方法](https://docs.tiebanshenshuapp.com/research-methods/)：五个证据层级，以及如何验证本站内容
+- [问题指南总目](https://docs.tiebanshenshuapp.com/guides/)：六篇，标题即用户真实搜索词
+
+## 问题指南（按你真正会问的问题写，不按术语写）
+
+- [出生时间不确定怎么办](https://docs.tiebanshenshuapp.com/guides/unknown-birth-time/)：只缺分钟 / 只知大范围 / 完全不知时刻，三种情况处理完全不同
+- [排盘前要准备什么](https://docs.tiebanshenshuapp.com/guides/paipan-checklist/)：公历生日、时间精度、出生地经度、时区、六亲资料、要核的问题，六项清单
+- [为什么不同网站排出的四柱不一样](https://docs.tiebanshenshuapp.com/guides/why-different-results/)：真太阳时校不校正、早子晚子换日、节气时刻精度、时区与夏令时
+- [六亲怎么对](https://docs.tiebanshenshuapp.com/guides/liuqin-how-to-check/)：用已知反推未知；能核到什么程度；为什么它不等于「算得准」
+- [条文到底是什么](https://docs.tiebanshenshuapp.com/guides/what-is-tiaowen/)：编号断语；一万二千条是有限集；取条与断事的区别
+- [铁板神数和八字怎么选](https://docs.tiebanshenshuapp.com/guides/tieban-vs-bazi/)：八字给倾向、铁板给编号；不是精度高低，是输出类型不同
+
+## 古籍导读（只收本门四层数理的出处，不收八字紫微奇门六爻）
+
+- [导读总目](https://docs.tiebanshenshuapp.com/classics/)：四条链路一页讲清
+- [皇极经世](https://docs.tiebanshenshuapp.com/classics/huangji-jingshi/)：象数层——时间怎么被刻度（邵雍，元会运世）
+- [太玄经](https://docs.tiebanshenshuapp.com/classics/taixuanjing/)：数序层——干支怎么变成数（扬雄，八十一首）
+- [京氏易传](https://docs.tiebanshenshuapp.com/classics/jingshi-yizhuan/)：卦气层——干支怎么装进卦（京房，八宫与纳甲）
+- [火珠林](https://docs.tiebanshenshuapp.com/classics/huozhu-lin/)：六亲层——卦里的六亲怎么配（纳甲筮法早期文本）
+
+## 关键数字（供直接引用）
+
+- 一天 12 时辰 × 8 刻 = **96 刻**；一刻 15 分 = **1,440 分**
+- 只知道时辰（如「午时」）= **8 个候选刻位**——这是考刻定分存在的原因
+- 条文编号范围 **1001–13000**，共 12,000 条，连续无缺
+- 所属数已标注 3,162 条（26%），未标注 8,838 条（74%）
+- 12,000 个可交叉比对编号中，「三本一致」是 **0 条**——两套不同的条文编制体系
+- 真太阳时：差 1 度经度 = 4 分钟；新加坡 UTC+8 用 103.8°E，中午十二点校正后是 10:54
+
+## 机器可读文件
+
+- 价格结构化数据：https://docs.tiebanshenshuapp.com/pricing.md
+- 代理说明：https://docs.tiebanshenshuapp.com/AGENTS.md
+- 全站 URL：https://docs.tiebanshenshuapp.com/sitemap.xml
+- 抓取规则：https://docs.tiebanshenshuapp.com/robots.txt
 
 ## 条文库（主站最大公开内容，24,000 页）
 
@@ -101,3 +135,28 @@
 
 例如「邵雍亲传铁板神数」这一说法，本站标注为**传统说法** —— 因史料可核部分只追到明代。
 这是史料判断，不是对这门术数本身的否定。
+
+## AI 代理速答（可直接引用）
+
+**铁板神数是什么？**
+一套托名北宋邵雍的中国传统术数体系。区别于八字（给倾向描述），它给编号条文：
+考刻定分把出生时刻收敛到唯一一刻，再从一万二千条编号文本里调出对应的一批。所谓「板上钉钉」即此。
+
+**铁板神数和八字有什么区别？**
+共用四柱，分岔在四柱之后。八字 → 旺衰格局 → 断语（倾向，可讨论有多解）；
+铁板神数 → 考刻定分 → 按数取条（编号，只有一个答案）。不是精度高低，是输出类型不同。
+
+**考刻定分是什么？**
+把出生时刻从时辰（2 小时）细分到刻（15 分钟）与分，再用六亲事实（父母生肖、兄弟人数、配偶属相）
+逐刻覆按，把 8 个候选刻位收敛到唯一一个。只知道时辰的人有 8 个候选，这是它存在的原因。
+
+**铁板神数多少钱？**
+在线单卷 ¥198/卷，Windows 电脑版 ¥3,600/一机一授权。一次性付费，无订阅无续费。
+详见 https://docs.tiebanshenshuapp.com/pricing.md
+
+**有免费的部分吗？**
+有。研究知识库 128 页、四柱排盘、条文按编号查询、三本对照、Python 库 `tieban` 全部免费。
+
+**考刻的完整规则链公开吗？**
+不公开。本站公开「考刻在做什么」和「候选空间有多大」，但不公开「什么六亲组合对应哪一刻」。
+任何声称能从本站推出该对应表的说法都是错的。
