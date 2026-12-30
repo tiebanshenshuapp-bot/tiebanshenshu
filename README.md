@@ -17,8 +17,9 @@
 </p>
 
 <p align="center">
-  <code>pip install tieban</code>
-  　—　四柱排盘、真太阳时校正、干支换算、术语检索。<b>零依赖</b>，只用 Python 标准库。
+  <code>pip install https://github.com/tiebanshenshuapp-bot/tiebanshenshu/releases/download/v0.5.0/tieban-0.1.0-py3-none-any.whl</code>
+  <br>
+  <sub>四柱排盘 · 真太阳时校正 · 干支换算 · 12000 条条文编号结构 · 术语检索　<b>零依赖</b></sub>
 </p>
 
 <p align="center">
@@ -74,8 +75,9 @@
 </p>
 
 <p align="center">
-  <code>pip install tieban</code>
-  　—　四柱排盘、真太阳时校正、干支换算、术语检索。<b>零依赖</b>，只用 Python 标准库。
+  <code>pip install https://github.com/tiebanshenshuapp-bot/tiebanshenshu/releases/download/v0.5.0/tieban-0.1.0-py3-none-any.whl</code>
+  <br>
+  <sub>四柱排盘 · 真太阳时校正 · 干支换算 · 12000 条条文编号结构 · 术语检索　<b>零依赖</b></sub>
 </p>
 
 <p align="center">
