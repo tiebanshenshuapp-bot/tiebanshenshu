@@ -168,6 +168,7 @@ export default defineConfig({
         {
           icon: 'external',
           label: '官方网站 · 完整版',
+          translations: { 'zh-HK': '官方網站 · 完整版', 'zh-TW': '官方網站 · 完整版', en: 'Official site · full version' },
           href: 'https://tiebanshenshuapp.com?utm_source=docs&utm_medium=header&utm_campaign=tieban_community',
         },
       ],
