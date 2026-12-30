@@ -109,6 +109,19 @@ export default defineConfig({
             { label: '三大体系对比', translations: { 'zh-HK': '三大體系對比', 'zh-TW': '三大體系對比', en: 'System comparison' }, slug: 'comparison' },
             { label: '古籍名段选读', translations: { 'zh-HK': '古籍名段選讀', 'zh-TW': '古籍名段選讀', en: 'Classical readings' }, slug: 'gujimingduan' },
         {
+          label: '问题指南',
+          translations: { 'zh-HK': '問題指南', 'zh-TW': '問題指南', en: 'Problem guides' },
+          items: [
+            { label: '指南总目', translations: { 'zh-HK': '指南總目', 'zh-TW': '指南總目', en: 'Index' }, slug: 'guides' },
+            { label: '出生时间不确定怎么办', translations: { 'zh-HK': '出生時間不確定怎麼辦', 'zh-TW': '出生時間不確定怎麼辦', en: 'Unknown birth time' }, slug: 'guides/unknown-birth-time' },
+            { label: '排盘前要准备什么', translations: { 'zh-HK': '排盤前要準備什麼', 'zh-TW': '排盤前要準備什麼', en: 'Before you start' }, slug: 'guides/paipan-checklist' },
+            { label: '为什么各站结果不同', translations: { 'zh-HK': '為什麼各站結果不同', 'zh-TW': '為什麼各站結果不同', en: 'Why results differ' }, slug: 'guides/why-different-results' },
+            { label: '六亲怎么对', translations: { 'zh-HK': '六親怎麼對', 'zh-TW': '六親怎麼對', en: 'Checking kin' }, slug: 'guides/liuqin-how-to-check' },
+            { label: '条文到底是什么', translations: { 'zh-HK': '條文到底是什麼', 'zh-TW': '條文到底是什麼', en: 'What is a verse' }, slug: 'guides/what-is-tiaowen' },
+            { label: '与八字怎么选', translations: { 'zh-HK': '與八字怎麼選', 'zh-TW': '與八字怎麼選', en: 'Tieban vs BaZi' }, slug: 'guides/tieban-vs-bazi' },
+          ],
+        },
+        {
           label: '古籍导读',
           translations: { 'zh-HK': '古籍導讀', 'zh-TW': '古籍導讀', en: 'Classics guide' },
           items: [
