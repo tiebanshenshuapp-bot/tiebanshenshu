@@ -17,7 +17,9 @@
 </p>
 
 <p align="center">
-  <code>pip install https://github.com/tiebanshenshuapp-bot/tiebanshenshu/releases/download/v0.5.0/tieban-0.1.0-py3-none-any.whl</code>
+  <code>pip install git+https://github.com/tiebanshenshuapp-bot/tiebanshenshu.git</code>
+  <br>
+  <code>tieban cast 1984 6 15 0 0 --lon 114.17</code>
   <br>
   <sub>四柱排盘 · 真太阳时校正 · 干支换算 · 12000 条条文编号结构 · 术语检索　<b>零依赖</b></sub>
 </p>
@@ -75,7 +77,9 @@
 </p>
 
 <p align="center">
-  <code>pip install https://github.com/tiebanshenshuapp-bot/tiebanshenshu/releases/download/v0.5.0/tieban-0.1.0-py3-none-any.whl</code>
+  <code>pip install git+https://github.com/tiebanshenshuapp-bot/tiebanshenshu.git</code>
+  <br>
+  <code>tieban cast 1984 6 15 0 0 --lon 114.17</code>
   <br>
   <sub>四柱排盘 · 真太阳时校正 · 干支换算 · 12000 条条文编号结构 · 术语检索　<b>零依赖</b></sub>
 </p>
